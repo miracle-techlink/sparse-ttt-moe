@@ -1,0 +1,5 @@
+python: 3.12.16
+interpreter: /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/.venv/bin/python
+torch: 2.9.0+cu128 torch CUDA: 12.8
+tilelang: 0.1.15
+device: NVIDIA A100-SXM4-80GB capability: (8, 0)

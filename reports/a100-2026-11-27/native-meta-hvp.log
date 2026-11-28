@@ -1,0 +1,1482 @@
+2026-11-26 17:02:20  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[3]`
+2026-11-26 17:02:21  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:02:22  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[4]`
+2026-11-26 17:02:23  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:02:23  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-26 17:02:24  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:02:25  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[4]`
+2026-11-26 17:02:26  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:02:26  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-26 17:02:27  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:02:28  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-26 17:02:29  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:02:29  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[1]`
+2026-11-26 17:02:30  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:02:30  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[1]`
+2026-11-26 17:02:31  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:02:32  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[1]`
+2026-11-26 17:02:32  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:02:33  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[1, 2]`
+2026-11-26 17:02:34  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:02:34  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[1]`
+2026-11-26 17:02:35  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:02:35  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-26 17:02:37  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:02:37  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[1]`
+2026-11-26 17:02:38  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:02:39  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-26 17:02:40  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:02:40  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[5]`
+2026-11-26 17:02:41  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:02:41  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-26 17:02:42  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:02:43  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[5, 6]`
+2026-11-26 17:02:44  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:02:44  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[4]`
+2026-11-26 17:02:45  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:02:46  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-26 17:02:47  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:02:47  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[1]`
+2026-11-26 17:02:48  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:02:49  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-26 17:02:50  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:02:50  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-26 17:02:51  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:02:52  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[5, 6]`
+2026-11-26 17:02:53  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:02:53  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[4]`
+2026-11-26 17:02:54  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:02:55  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[7, 8, 9, 10]`
+2026-11-26 17:02:57  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:02:57  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[4]`
+2026-11-26 17:02:58  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:02:59  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-26 17:03:00  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:03:00  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-26 17:03:02  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:03:02  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[5, 6, 7, 8]`
+2026-11-26 17:03:03  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:03:04  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[11, 12, 13, 14, 15, 16]`
+2026-11-26 17:03:06  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:03:06  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[3, 4]`
+2026-11-26 17:03:07  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:03:08  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[3, 4, 5]`
+2026-11-26 17:03:09  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:03:09  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[3, 4]`
+2026-11-26 17:03:10  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:03:10  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[4]`
+2026-11-26 17:03:11  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:03:12  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-26 17:03:13  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:03:13  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[5, 6, 7]`
+2026-11-26 17:03:15  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:03:15  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[6, 7, 8]`
+2026-11-26 17:03:16  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:03:17  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[8, 9, 10, 11]`
+2026-11-26 17:03:18  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:03:19  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[3, 4]`
+2026-11-26 17:03:20  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:03:20  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[8, 9, 10, 11]`
+2026-11-26 17:03:21  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:03:21  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[4]`
+2026-11-26 17:03:22  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:03:23  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[5, 6, 7]`
+2026-11-26 17:03:24  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+{
+  "status": "pass",
+  "failed_checks": [],
+  "purpose": "synthetic sequential-event differential verification, not training or speed",
+  "configuration": {
+    "device": "cuda",
+    "backend": "tilelang_native",
+    "dtype": "float32",
+    "compute_dtype": "bfloat16",
+    "batch": 2,
+    "experts": 4,
+    "topk": 2,
+    "width": 32,
+    "hidden": 64,
+    "sensor_dim": 8,
+    "flow_steps": 2,
+    "events": 2,
+    "min_route_margin": 0.001,
+    "check_meta_hvp": true,
+    "seed": 123,
+    "atol": 0.005,
+    "rtol": 0.01,
+    "grad_max_rel_l2": 0.1,
+    "grad_min_cos": 0.98,
+    "grad_norm_floor": 1e-06,
+    "fd_atol": 1e-07,
+    "fd_rtol": 0.0001,
+    "output": "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/run-logs/final-run/native-meta-hvp.json"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-5.10.134-013.9.kangaroo.al8.x86_64-x86_64-with-glibc2.35",
+    "torch": "2.9.0+cu128",
+    "torch_cuda": "12.8",
+    "tilelang": "0.1.15",
+    "device": "cuda",
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "compute_capability": [
+      8,
+      0
+    ],
+    "gpu_total_bytes": 85095874560,
+    "driver": "570.133.20",
+    "is_a100_name_and_sm80": true
+  },
+  "route_margins": {
+    "same_dtype_eager": {
+      "has_boundary": true,
+      "values_per_event_session": [
+        [
+          0.06666667759418488,
+          0.06666667759418488
+        ],
+        [
+          0.06666667759418488,
+          0.06666667759418488
+        ],
+        [
+          0.06666667759418488,
+          0.06666667759418488
+        ]
+      ],
+      "scope": "event write routes followed by final action read route",
+      "minimum": 0.06666667759418488,
+      "required_exclusive": 0.001,
+      "valid": true
+    },
+    "candidate": {
+      "has_boundary": true,
+      "values_per_event_session": [
+        [
+          0.06666667759418488,
+          0.06666667759418488
+        ],
+        [
+          0.06666667759418488,
+          0.06666667759418488
+        ],
+        [
+          0.06666667759418488,
+          0.06666667759418488
+        ]
+      ],
+      "scope": "event write routes followed by final action read route",
+      "minimum": 0.06666667759418488,
+      "required_exclusive": 0.001,
+      "valid": true
+    },
+    "fp64_diagnostic": {
+      "has_boundary": true,
+      "values_per_event_session": [
+        [
+          0.06666667759418488,
+          0.06666667759418488
+        ],
+        [
+          0.06666667759418488,
+          0.06666667759418488
+        ],
+        [
+          0.06666667759418488,
+          0.06666667759418488
+        ]
+      ],
+      "scope": "event write routes followed by final action read route",
+      "minimum": 0.06666667759418488,
+      "required_exclusive": 0.001,
+      "valid": true
+    }
+  },
+  "fixed_route_match": true,
+  "candidate_hvp_checked": true,
+  "candidate_meta_hvp_checked": true,
+  "fp64_diagnostic_routes_match": true,
+  "candidate_vs_same_state_and_compute_dtype_eager": {
+    "action_before": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 1.1920928955078125e-07,
+      "relative_l2": 2.2374688361407872e-08,
+      "reference_l2": 10.149414257000183,
+      "candidate_l2": 10.149414211326572,
+      "cosine": 0.9999999999999999
+    },
+    "event0:gate": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 1.5572431143600693,
+      "candidate_l2": 1.5572431143600693,
+      "cosine": 1.0
+    },
+    "event0:physical_prediction": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 8.195638656616211e-08,
+      "relative_l2": 1.6648504490991797e-07,
+      "reference_l2": 0.6236796283556457,
+      "candidate_l2": 0.6236796168945734,
+      "cosine": 0.9999999999999865
+    },
+    "event0:physical_loss": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 2.9802322387695312e-08,
+      "relative_l2": 3.5409190632654345e-08,
+      "reference_l2": 0.8416550012925633,
+      "candidate_l2": 0.8416550139135659,
+      "cosine": 0.9999999999999996
+    },
+    "event0:state1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 2.9802322387695312e-08,
+      "relative_l2": 2.3903810551301883e-09,
+      "reference_l2": 22.49371706802543,
+      "candidate_l2": 22.493717068676336,
+      "cosine": 0.9999999999999933
+    },
+    "event0:state2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 1.4901161193847656e-08,
+      "relative_l2": 1.3189253289544766e-09,
+      "reference_l2": 15.984381955913312,
+      "candidate_l2": 15.98438195595194,
+      "cosine": 0.9999999999999956
+    },
+    "event0:delta1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 2.9802322387695312e-08,
+      "relative_l2": 2.10984323753919e-06,
+      "reference_l2": 0.025484635035924644,
+      "candidate_l2": 0.025484635253761052,
+      "cosine": 0.9999999999977744
+    },
+    "event0:delta2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 1.4901161193847656e-08,
+      "relative_l2": 6.602685913187161e-07,
+      "reference_l2": 0.03192971072313675,
+      "candidate_l2": 0.03192971069787073,
+      "cosine": 0.9999999999997822
+    },
+    "event0:inner_grad1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.5096927261462548,
+      "candidate_l2": 0.5096927261462548,
+      "cosine": 0.9999999999999998
+    },
+    "event0:inner_grad2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.6385941749779515,
+      "candidate_l2": 0.6385941749779515,
+      "cosine": 0.9999999999999999
+    },
+    "event0:inner_hvp1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.023466224522998586,
+      "candidate_l2": 0.023466224522998586,
+      "cosine": 1.0000000000000002
+    },
+    "event0:inner_hvp2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.023369073579823825,
+      "candidate_l2": 0.023369073579823825,
+      "cosine": 1.0
+    },
+    "event1:gate": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 1.5595272264716806,
+      "candidate_l2": 1.5595272264716806,
+      "cosine": 1.0
+    },
+    "event1:physical_prediction": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 4.470348358154297e-08,
+      "relative_l2": 1.4163825234518996e-07,
+      "reference_l2": 0.6090643985794102,
+      "candidate_l2": 0.6090644095518492,
+      "cosine": 0.9999999999999902
+    },
+    "event1:physical_loss": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 5.960464477539063e-08,
+      "relative_l2": 7.340684903571762e-08,
+      "reference_l2": 0.8119766146942059,
+      "candidate_l2": 0.8119765609264272,
+      "cosine": 0.9999999999999994
+    },
+    "event1:state1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 2.9802322387695312e-08,
+      "relative_l2": 2.4134026300952138e-09,
+      "reference_l2": 22.49355594179103,
+      "candidate_l2": 22.4935559424021,
+      "cosine": 0.9999999999999929
+    },
+    "event1:state2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 1.4901161193847656e-08,
+      "relative_l2": 1.4764691007142447e-09,
+      "reference_l2": 15.984141089606936,
+      "candidate_l2": 15.984141089707078,
+      "cosine": 0.9999999999999963
+    },
+    "event1:delta1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 7.450580596923828e-09,
+      "relative_l2": 2.985264284018502e-07,
+      "reference_l2": 0.025023560633611688,
+      "candidate_l2": 0.025023560625398338,
+      "cosine": 0.9999999999999554
+    },
+    "event1:delta2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 7.450580596923828e-09,
+      "relative_l2": 3.3735165961311307e-07,
+      "reference_l2": 0.031437643601882864,
+      "candidate_l2": 0.031437643598967356,
+      "cosine": 0.9999999999999429
+    },
+    "event1:inner_grad1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.5004711562553088,
+      "candidate_l2": 0.5004711562553088,
+      "cosine": 0.9999999999999998
+    },
+    "event1:inner_grad2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.6287527760335822,
+      "candidate_l2": 0.6287527760335822,
+      "cosine": 0.9999999999999999
+    },
+    "event1:inner_hvp1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.02304120557668304,
+      "candidate_l2": 0.02304120557668304,
+      "cosine": 1.0
+    },
+    "event1:inner_hvp2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.02297481017267129,
+      "candidate_l2": 0.02297481017267129,
+      "cosine": 1.0
+    },
+    "action_after": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 1.1920928955078125e-07,
+      "relative_l2": 1.445781039625074e-08,
+      "reference_l2": 10.150874417187412,
+      "candidate_l2": 10.150874406629322,
+      "cosine": 1.0
+    },
+    "outer_loss": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 1.2814358472824097,
+      "candidate_l2": 1.2814358472824097,
+      "cosine": 1.0
+    },
+    "outer_grad:w0_1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 1.9073486328125e-06,
+      "relative_l2": 1.612235005362265e-05,
+      "reference_l2": 0.29320885387220624,
+      "candidate_l2": 0.293208866034223,
+      "cosine": 0.9999999998700373
+    },
+    "outer_grad:w0_2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 4.656612873077393e-10,
+      "relative_l2": 3.036123364986139e-09,
+      "reference_l2": 0.42438377674652933,
+      "candidate_l2": 0.4243837767461603,
+      "cosine": 1.0000000000000038
+    },
+    "outer_grad:router.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 1.6763806343078613e-07,
+      "relative_l2": 4.361377319889709e-06,
+      "reference_l2": 0.03862067530983383,
+      "candidate_l2": 0.038620510983633234,
+      "cosine": 0.9999999999995414
+    },
+    "outer_grad:router.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 5.681067705154419e-08,
+      "relative_l2": 4.260347259676113e-06,
+      "reference_l2": 0.013384160283436752,
+      "candidate_l2": 0.013384104456259453,
+      "cosine": 0.999999999999624
+    },
+    "outer_grad:query_action.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 1.537241041660309e-05,
+      "relative_l2": 5.092962603091229e-05,
+      "reference_l2": 0.6872059124994662,
+      "candidate_l2": 0.6872088324361797,
+      "cosine": 0.9999999987121195
+    },
+    "outer_grad:query_action.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 5.0906091928482056e-06,
+      "relative_l2": 5.3188588541629026e-05,
+      "reference_l2": 0.09570867236296517,
+      "candidate_l2": 0.0957097137085848,
+      "cosine": 0.9999999986446929
+    },
+    "outer_grad:query_physical.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 3.5762059269472957e-07,
+      "relative_l2": 6.694174090279676e-05,
+      "reference_l2": 0.011332973610243881,
+      "candidate_l2": 0.01133300835886663,
+      "cosine": 0.9999999977641097
+    },
+    "outer_grad:query_physical.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 1.1920928955078125e-07,
+      "relative_l2": 8.163305933962511e-05,
+      "reference_l2": 0.0016269729702443113,
+      "candidate_l2": 0.0016269785861781365,
+      "cosine": 0.9999999966739904
+    },
+    "outer_grad:base_action.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 9.387731552124023e-07,
+      "relative_l2": 5.155896927680379e-06,
+      "reference_l2": 1.4000746354436857,
+      "candidate_l2": 1.4000741477230092,
+      "cosine": 0.99999999998677
+    },
+    "outer_grad:base_action.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 3.129243850708008e-07,
+      "relative_l2": 5.072344918931947e-06,
+      "reference_l2": 0.2263389418941582,
+      "candidate_l2": 0.22633892412216616,
+      "cosine": 0.9999999999871387
+    },
+    "outer_grad:action_head.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 2.4586915969848633e-07,
+      "relative_l2": 5.486932067389217e-06,
+      "reference_l2": 0.4859095804047412,
+      "candidate_l2": 0.4859093774174269,
+      "cosine": 0.9999999999850344
+    },
+    "outer_grad:physical_head.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 5.602487362921238e-09,
+      "relative_l2": 2.260004623811769e-06,
+      "reference_l2": 0.004380196578278178,
+      "candidate_l2": 0.004380195939311466,
+      "cosine": 0.9999999999974567
+    },
+    "outer_grad:physical_head.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 5.238689482212067e-10,
+      "relative_l2": 3.4681518008607898e-06,
+      "reference_l2": 0.00034826513584634134,
+      "candidate_l2": 0.00034826544966970203,
+      "cosine": 0.9999999999943919
+    },
+    "outer_hvp:w0_1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 4.76837158203125e-07,
+      "relative_l2": 6.013588910025969e-06,
+      "reference_l2": 0.1977111606168253,
+      "candidate_l2": 0.1977111771428509,
+      "cosine": 0.9999999999819223
+    },
+    "outer_hvp:w0_2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 2.384185791015625e-07,
+      "relative_l2": 2.251276762852169e-06,
+      "reference_l2": 0.2717827003537692,
+      "candidate_l2": 0.27178270617809563,
+      "cosine": 0.9999999999974684
+    },
+    "outer_hvp:router.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 1.448206603527069e-07,
+      "relative_l2": 3.4568409702688447e-06,
+      "reference_l2": 0.0422038285751116,
+      "candidate_l2": 0.042203813206173876,
+      "cosine": 0.9999999999940915
+    },
+    "outer_hvp:router.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 4.842877388000488e-08,
+      "relative_l2": 4.119705861001061e-06,
+      "reference_l2": 0.011827079541064111,
+      "candidate_l2": 0.011827125755494144,
+      "cosine": 0.9999999999991483
+    },
+    "outer_hvp:query_action.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 1.8030405044555664e-06,
+      "relative_l2": 1.582834136936635e-05,
+      "reference_l2": 0.293394146887183,
+      "candidate_l2": 0.2933943500654637,
+      "cosine": 0.999999999874972
+    },
+    "outer_hvp:query_action.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 5.969195626676083e-07,
+      "relative_l2": 1.3812217354792367e-05,
+      "reference_l2": 0.04321683288538473,
+      "candidate_l2": 0.043216844917475725,
+      "cosine": 0.9999999999046503
+    },
+    "outer_hvp:query_physical.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 1.3874960131943226e-06,
+      "relative_l2": 0.00021188772334774337,
+      "reference_l2": 0.02082798240134029,
+      "candidate_l2": 0.02082811267077325,
+      "cosine": 0.9999999775714982
+    },
+    "outer_hvp:query_physical.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 4.6251079766079783e-07,
+      "relative_l2": 0.0002639398191719974,
+      "reference_l2": 0.0029278679399149564,
+      "candidate_l2": 0.0029280529652999424,
+      "cosine": 0.9999999671667383
+    },
+    "outer_hvp:base_action.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 2.7101486921310425e-07,
+      "relative_l2": 7.998815579780715e-06,
+      "reference_l2": 0.2746515328336995,
+      "candidate_l2": 0.27465095728136346,
+      "cosine": 0.999999999970206
+    },
+    "outer_hvp:base_action.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 8.987262845039368e-08,
+      "relative_l2": 7.635385458506489e-06,
+      "reference_l2": 0.04558180092777085,
+      "candidate_l2": 0.045581483449044335,
+      "cosine": 0.999999999995106
+    },
+    "outer_hvp:action_head.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 1.1082738637924194e-07,
+      "relative_l2": 3.971582880035168e-06,
+      "reference_l2": 0.28889676978224205,
+      "candidate_l2": 0.28889671370029724,
+      "cosine": 0.9999999999921331
+    },
+    "outer_hvp:physical_head.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 1.7730053514242172e-07,
+      "relative_l2": 2.3129273805589965e-05,
+      "reference_l2": 0.015325408209209945,
+      "candidate_l2": 0.01532541660994258,
+      "cosine": 0.9999999997326688
+    },
+    "outer_hvp:physical_head.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 2.89292074739933e-08,
+      "relative_l2": 2.8612419019931735e-05,
+      "reference_l2": 0.0016877216266269635,
+      "candidate_l2": 0.0016876990631012909,
+      "cosine": 0.9999999996800285
+    }
+  },
+  "candidate_vs_quantized_inputs_full_fp64_compute_diagnostic": {
+    "action_before": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0017796809948955605,
+      "relative_l2": 0.000605472720882485,
+      "reference_l2": 10.149394985893155,
+      "candidate_l2": 10.149414211326572,
+      "cosine": 0.9999998167035333
+    },
+    "event0:gate": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 4.466955005888451e-08,
+      "relative_l2": 4.3615391737865865e-08,
+      "reference_l2": 1.557243126908152,
+      "candidate_l2": 1.5572431143600693,
+      "cosine": 0.9999999999999991
+    },
+    "event0:physical_prediction": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0026952305889671457,
+      "relative_l2": 0.006638462733748593,
+      "reference_l2": 0.6239065071445475,
+      "candidate_l2": 0.6236796168945734,
+      "cosine": 0.9999780235388287
+    },
+    "event0:physical_loss": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0002853545104559707,
+      "relative_l2": 0.00038441992172323663,
+      "reference_l2": 0.8418489066706343,
+      "candidate_l2": 0.8416550139135659,
+      "cosine": 0.9999999526228863
+    },
+    "event0:state1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 1.344267039798952e-05,
+      "relative_l2": 4.950981440801262e-06,
+      "reference_l2": 22.493716561530412,
+      "candidate_l2": 22.493717068676336,
+      "cosine": 0.9999999999877394
+    },
+    "event0:state2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 1.597338030039086e-05,
+      "relative_l2": 8.585796701924395e-06,
+      "reference_l2": 15.984382734173163,
+      "candidate_l2": 15.98438195595194,
+      "cosine": 0.99999999996314
+    },
+    "event0:delta1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 1.344267039798952e-05,
+      "relative_l2": 0.0043679925042143745,
+      "reference_l2": 0.025495916632474323,
+      "candidate_l2": 0.025484635253761052,
+      "cosine": 0.9999905540344407
+    },
+    "event0:delta2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 1.597338030039086e-05,
+      "relative_l2": 0.004296512281991473,
+      "reference_l2": 0.031941875605203736,
+      "candidate_l2": 0.03192971069787073,
+      "cosine": 0.9999908390236939
+    },
+    "event0:inner_grad1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.00026891301260441314,
+      "relative_l2": 0.004367767872476442,
+      "reference_l2": 0.5099183326494865,
+      "candidate_l2": 0.5096927261462548,
+      "cosine": 0.9999905549981388
+    },
+    "event0:inner_grad2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0003195272106524816,
+      "relative_l2": 0.004296594646149276,
+      "reference_l2": 0.638837512104075,
+      "candidate_l2": 0.6385941749779515,
+      "cosine": 0.9999908386923655
+    },
+    "event0:inner_hvp1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 1.1613342809030673e-05,
+      "relative_l2": 0.004817030885390169,
+      "reference_l2": 0.02344545765238266,
+      "candidate_l2": 0.023466224522998586,
+      "cosine": 0.9999888003055463
+    },
+    "event0:inner_hvp2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 1.0793876566662398e-05,
+      "relative_l2": 0.004606439423399847,
+      "reference_l2": 0.02335664939097164,
+      "candidate_l2": 0.023369073579823825,
+      "cosine": 0.9999895374000581
+    },
+    "event1:gate": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 7.952849367942605e-08,
+      "relative_l2": 6.533059300225509e-08,
+      "reference_l2": 1.5595273183589993,
+      "candidate_l2": 1.5595272264716806,
+      "cosine": 0.9999999999999997
+    },
+    "event1:physical_prediction": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0014412803355453863,
+      "relative_l2": 0.0045732462047848865,
+      "reference_l2": 0.6092921629483035,
+      "candidate_l2": 0.6090644095518492,
+      "cosine": 0.9999896086885146
+    },
+    "event1:physical_loss": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.00033159698728202347,
+      "relative_l2": 0.0004102053323669689,
+      "reference_l2": 0.8122898073436681,
+      "candidate_l2": 0.8119765609264272,
+      "cosine": 0.9999999902187402
+    },
+    "event1:state1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 1.9645877198215533e-05,
+      "relative_l2": 7.361103665853696e-06,
+      "reference_l2": 22.493555302216592,
+      "candidate_l2": 22.4935559424021,
+      "cosine": 0.9999999999729026
+    },
+    "event1:state2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 2.326815394324e-05,
+      "relative_l2": 1.2775496766334349e-05,
+      "reference_l2": 15.98414060999805,
+      "candidate_l2": 15.984141089707078,
+      "cosine": 0.9999999999183911
+    },
+    "event1:delta1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 1.353700046274886e-05,
+      "relative_l2": 0.004265578065241276,
+      "reference_l2": 0.02504224395423771,
+      "candidate_l2": 0.025023560625398338,
+      "cosine": 0.9999911741492267
+    },
+    "event1:delta2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 1.5788153916479475e-05,
+      "relative_l2": 0.004315388982240927,
+      "reference_l2": 0.031453294398660535,
+      "candidate_l2": 0.031437643598967356,
+      "cosine": 0.9999908079322893
+    },
+    "event1:inner_grad1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.00027062079996548194,
+      "relative_l2": 0.004265418730640634,
+      "reference_l2": 0.5008448790847536,
+      "candidate_l2": 0.5004711562553088,
+      "cosine": 0.9999911749122485
+    },
+    "event1:inner_grad2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0003157332760070977,
+      "relative_l2": 0.004315243944913849,
+      "reference_l2": 0.6290658879732107,
+      "candidate_l2": 0.6287527760335822,
+      "cosine": 0.9999908086330224
+    },
+    "event1:inner_hvp1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 1.1774448965092303e-05,
+      "relative_l2": 0.004867698703987846,
+      "reference_l2": 0.023046818248732455,
+      "candidate_l2": 0.02304120557668304,
+      "cosine": 0.9999881795302635
+    },
+    "event1:inner_hvp2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 1.2165652365682487e-05,
+      "relative_l2": 0.005198056089467569,
+      "reference_l2": 0.022979878672628434,
+      "candidate_l2": 0.02297481017267129,
+      "cosine": 0.99998651145529
+    },
+    "action_after": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0017669096562603626,
+      "relative_l2": 0.0005846457494932851,
+      "reference_l2": 10.150526794380246,
+      "candidate_l2": 10.150874406629322,
+      "cosine": 0.9999998296868916
+    },
+    "outer_loss": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.00025816789430743725,
+      "relative_l2": 0.00020150826732381077,
+      "reference_l2": 1.2811776793881022,
+      "candidate_l2": 1.2814358472824097,
+      "cosine": 1.0
+    },
+    "outer_grad:w0_1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.00011054698703131388,
+      "relative_l2": 0.0032573888346247816,
+      "reference_l2": 0.2931475840741296,
+      "candidate_l2": 0.293208866034223,
+      "cosine": 0.9999947176638173
+    },
+    "outer_grad:w0_2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.00010334458909012564,
+      "relative_l2": 0.0030052559030474403,
+      "reference_l2": 0.42441771580452414,
+      "candidate_l2": 0.4243837767461603,
+      "cosine": 0.9999954870548918
+    },
+    "outer_grad:router.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 8.593506039261461e-05,
+      "relative_l2": 0.002365530209356895,
+      "reference_l2": 0.03861757499984732,
+      "candidate_l2": 0.038620510983633234,
+      "cosine": 0.9999972052359553
+    },
+    "outer_grad:router.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 2.5510290102344346e-05,
+      "relative_l2": 0.0020466216827874253,
+      "reference_l2": 0.013357586592378243,
+      "candidate_l2": 0.013384104456259453,
+      "cosine": 0.9999998764814946
+    },
+    "outer_grad:query_action.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0005249472857380248,
+      "relative_l2": 0.003407708241809183,
+      "reference_l2": 0.6867969526151131,
+      "candidate_l2": 0.6872088324361797,
+      "cosine": 0.9999943769612278
+    },
+    "outer_grad:query_action.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.00012059823332268883,
+      "relative_l2": 0.0033570780487380877,
+      "reference_l2": 0.09570003358563199,
+      "candidate_l2": 0.0957097137085848,
+      "cosine": 0.9999943706986246
+    },
+    "outer_grad:query_physical.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 3.262738046299284e-06,
+      "relative_l2": 0.0022806996166678042,
+      "reference_l2": 0.011318223997680699,
+      "candidate_l2": 0.01133300835886663,
+      "cosine": 0.999998254621098
+    },
+    "outer_grad:query_physical.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 1.7953501096317891e-06,
+      "relative_l2": 0.0024511278704103323,
+      "reference_l2": 0.0016251198198143516,
+      "candidate_l2": 0.0016269785861781365,
+      "cosine": 0.9999976527778333
+    },
+    "outer_grad:base_action.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 9.912304344908418e-05,
+      "relative_l2": 0.0005525030742040588,
+      "reference_l2": 1.3998851290414838,
+      "candidate_l2": 1.4000741477230092,
+      "cosine": 0.9999998565053494
+    },
+    "outer_grad:base_action.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 4.6513365322936595e-05,
+      "relative_l2": 0.00048269900296092866,
+      "reference_l2": 0.22632054752869366,
+      "candidate_l2": 0.22633892412216616,
+      "cosine": 0.9999998868065194
+    },
+    "outer_grad:action_head.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.00017097092146842532,
+      "relative_l2": 0.003381858405016813,
+      "reference_l2": 0.48531488610690515,
+      "candidate_l2": 0.4859093774174269,
+      "cosine": 0.9999950378587583
+    },
+    "outer_grad:physical_head.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 5.302533459674978e-06,
+      "relative_l2": 0.005198849799209303,
+      "reference_l2": 0.004398682837605464,
+      "candidate_l2": 0.004380195939311466,
+      "cosine": 0.9999952980919867
+    },
+    "outer_grad:physical_head.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 1.5515848397074236e-06,
+      "relative_l2": 0.007698478585994634,
+      "reference_l2": 0.00035061367018844277,
+      "candidate_l2": 0.00034826544966970203,
+      "cosine": 0.9999927461065098
+    },
+    "outer_hvp:w0_1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 6.904852543278446e-05,
+      "relative_l2": 0.003610302587119833,
+      "reference_l2": 0.19756735815176818,
+      "candidate_l2": 0.1977111771428509,
+      "cosine": 0.9999937523605641
+    },
+    "outer_hvp:w0_2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.00012287544103574757,
+      "relative_l2": 0.0035668455622668753,
+      "reference_l2": 0.2716561806552498,
+      "candidate_l2": 0.27178270617809563,
+      "cosine": 0.999993750181632
+    },
+    "outer_hvp:router.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 8.23094125596488e-05,
+      "relative_l2": 0.001995689581108626,
+      "reference_l2": 0.042280044178262664,
+      "candidate_l2": 0.042203813206173876,
+      "cosine": 0.9999996333572265
+    },
+    "outer_hvp:router.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 2.8778267840208482e-05,
+      "relative_l2": 0.0024766849059014474,
+      "reference_l2": 0.011853967321620156,
+      "candidate_l2": 0.011827125755494144,
+      "cosine": 0.9999994955208087
+    },
+    "outer_hvp:query_action.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.00022461396070602366,
+      "relative_l2": 0.004400107457361189,
+      "reference_l2": 0.2932839508509372,
+      "candidate_l2": 0.2933943500654637,
+      "cosine": 0.9999903939907543
+    },
+    "outer_hvp:query_action.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 7.842521757673356e-05,
+      "relative_l2": 0.004521530851266255,
+      "reference_l2": 0.04319326547937127,
+      "candidate_l2": 0.043216844917475725,
+      "cosine": 0.9999899323817165
+    },
+    "outer_hvp:query_physical.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 1.5403701482079226e-05,
+      "relative_l2": 0.0037461050581923355,
+      "reference_l2": 0.02077100136821923,
+      "candidate_l2": 0.02082811267077325,
+      "cosine": 0.9999967722882507
+    },
+    "outer_hvp:query_physical.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 4.506986700051892e-06,
+      "relative_l2": 0.003767333815649394,
+      "reference_l2": 0.002920281269210476,
+      "candidate_l2": 0.0029280529652999424,
+      "cosine": 0.9999964542488989
+    },
+    "outer_hvp:base_action.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 4.717384516753076e-05,
+      "relative_l2": 0.001495239920997086,
+      "reference_l2": 0.2746859611600164,
+      "candidate_l2": 0.27465095728136346,
+      "cosine": 0.999998890106855
+    },
+    "outer_hvp:base_action.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 1.532107851258402e-05,
+      "relative_l2": 0.0011732988234704543,
+      "reference_l2": 0.04558112662455229,
+      "candidate_l2": 0.045581483449044335,
+      "cosine": 0.999999311720965
+    },
+    "outer_hvp:action_head.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.00016237327153129782,
+      "relative_l2": 0.003751506447136127,
+      "reference_l2": 0.2885352645677065,
+      "candidate_l2": 0.28889671370029724,
+      "cosine": 0.999993755555142
+    },
+    "outer_hvp:physical_head.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 6.9250340416055454e-06,
+      "relative_l2": 0.002239813074161474,
+      "reference_l2": 0.015322047149112072,
+      "candidate_l2": 0.01532541660994258,
+      "cosine": 0.9999975163449277
+    },
+    "outer_hvp:physical_head.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 1.427029379303486e-06,
+      "relative_l2": 0.0012705710209198863,
+      "reference_l2": 0.0016878164144112588,
+      "candidate_l2": 0.0016876990631012909,
+      "cosine": 0.9999991951857877
+    }
+  },
+  "float64_meta_directional_finite_difference_diagnostic": {
+    "directional_autograd": 0.0016052179976171971,
+    "central_difference": 0.0016052180029646477,
+    "absolute_error": 5.347450563950029e-12,
+    "relative_error": 3.331292418895079e-09,
+    "reference": "FP64 eager; fixed route away from top-k ties",
+    "passed": true
+  },
+  "semantic_checks": {
+    "no_feedback_noop": true,
+    "unselected_experts_unchanged": true,
+    "independent_sessions": true,
+    "replay_rejected": true,
+    "session_isolation_exercised": true
+  },
+  "coverage_warnings": [],
+  "limitations": [
+    "finite difference tests FP64 eager, not TileLang kernel directly",
+    "short fixed-route synthetic chain; no route ties, long rollout, distributed or real robot",
+    "diagnostic tolerances must be set and agreed for the actual workload"
+  ]
+}

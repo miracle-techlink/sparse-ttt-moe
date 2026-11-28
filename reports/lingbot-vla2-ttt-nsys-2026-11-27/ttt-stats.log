@@ -1,0 +1,7 @@
+Generating SQLite file ttt.sqlite from ttt.nsys-rep
+Processing [ttt.sqlite] with [/opt/nvidia/nsight-systems/2025.1.3/host-linux-x64/reports/cuda_gpu_kern_sum.py] to [ttt-stats_cuda_gpu_kern_sum.csv]... PROCESSED
+
+Processing [ttt.sqlite] with [/opt/nvidia/nsight-systems/2025.1.3/host-linux-x64/reports/cuda_api_sum.py] to [ttt-stats_cuda_api_sum.csv]... PROCESSED
+
+Processing [ttt.sqlite] with [/opt/nvidia/nsight-systems/2025.1.3/host-linux-x64/reports/nvtx_sum.py] to [ttt-stats_nvtx_sum.csv]... PROCESSED
+

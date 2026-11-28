@@ -1,0 +1,119 @@
+{
+  "status": "ok",
+  "checkpoint": "/mnt/oss/liuyue/LingBotVLA_10000step_20260920/final_checkpoint/global_step_10000/hf_ckpt",
+  "plugin": null,
+  "plugin_args": {},
+  "configured_attention": {
+    "root": "flash_attention_2",
+    "text": "flash_attention_2",
+    "vision": "flash_attention_2",
+    "joint": "eager"
+  },
+  "compile_requested": true,
+  "dynamo_limits": {
+    "recompile_limit": 32,
+    "accumulated_recompile_limit": 256
+  },
+  "compile_details": {
+    "entrypoint": "server.sample_actions_fn",
+    "entrypoint_wrapped": true,
+    "joint_optimized_module": true,
+    "predict_velocity_requested": true,
+    "predict_velocity_compiled_object_created": true,
+    "dynamo_suppress_errors": false,
+    "dynamo_graph_break_counts_processwide": {
+      "Skip inlining `torch.compiler.disable()`d function\n  Explanation: Skip inlining function <function preprcess_grid_thw at 0x7ff967b3d120> since it was wrapped with `torch.compiler.disable` (reason: None)\n  Hint: Remove the `torch.compiler.disable` call\n\n  Developer debug context: <function preprcess_grid_thw at 0x7ff967b3d120>\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0099.html": 5,
+      "Data dependent operator\n  Explanation: Operator `aten._local_scalar_dense.default` has a non-Tensor output whose value is dependent on the data of Tensor inputs.\n  Hint: Enable tracing of data-dependent output operators with `torch._dynamo.config.capture_scalar_outputs = True`\n\n  Developer debug context: aten._local_scalar_dense.default\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0033.html": 1,
+      "Could not guard on data-dependent expression Eq(u1, u0) (unhinted: Eq(u1, u0)).  (Size-like symbols: u1, u0)\n\nconsider using data-dependent friendly APIs such as guard_or_false, guard_or_true and statically_known_trueCaused by: image_embeds = torch.stack(image_chunks, dim=0)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:244 in torch_dynamo_resume_in_get_image_features_at_228 (_refs/__init__.py:4024 in _check_stack_inputs)\nFor more information, run with TORCH_LOGS=\"dynamic\"\nFor extended logs when we create symbols, also add TORCHDYNAMO_EXTENDED_DEBUG_CREATE_SYMBOL=\"u1,u0\"\nIf you suspect the guard was triggered from C++, add TORCHDYNAMO_EXTENDED_DEBUG_CPP=1\nFor more debugging help, see https://docs.google.com/document/d/1HSuTTVvYH1pTew89Rtpeu84Ht3nQEFTYhAX3Ypa_xJs/edit?usp=sharing\n\nUser Stack (most recent call last):\n  (snipped, see stack below for prefix)\n  File \"/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py\", line 244, in torch_dynamo_resume_in_get_image_features_at_228\n    image_embeds = torch.stack(image_chunks, dim=0)\n\nFor C++ stack trace, run with TORCHDYNAMO_EXTENDED_DEBUG_CPP=1\nFor more information about this error, see: https://pytorch.org/docs/main/generated/exportdb/index.html#constrain-as-size-example": 1,
+      "Dynamic shape operator\n  Explanation: Operator `aten.nonzero.default`'s output shape depends on input Tensor data.\n  Hint: Enable tracing of dynamic shape operators with `torch._dynamo.config.capture_dynamic_output_shape_ops = True`\n\n  Developer debug context: aten.nonzero.default\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0036.html": 8
+    },
+    "dynamo_stats_processwide": {
+      "calls_captured": 12374,
+      "unique_graphs": 21
+    }
+  },
+  "vision_patch": "linear",
+  "moe_implementation_modes": [
+    "fused"
+  ],
+  "robby_available": true,
+  "robby_fallback_forbidden": true,
+  "flow_steps": 10,
+  "batch": 1,
+  "images": 3,
+  "image_size": 224,
+  "image_mode": "zeros",
+  "prompt": "pick up the object",
+  "lang_tokens": 4,
+  "pixel_shape": [
+    1,
+    3,
+    256,
+    1536
+  ],
+  "state_shape": [
+    1,
+    55
+  ],
+  "action_shape": [
+    1,
+    50,
+    55
+  ],
+  "image_sha256": "b71d4ced2797a1c29f5ea886ab72f02ac8e4be1b2f2da685126b5add072dc1cb",
+  "noise_sha256": "fa619df66c1ddef8dcf8cdb887f18e138a6bb281ec2c7b02438d57dd279e56a2",
+  "seed": 2026,
+  "torch": "2.9.0+cu128",
+  "cuda_runtime": "12.8",
+  "cudnn": 91002,
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "model_load_s": 57.63647497911006,
+  "cold_model_ms": 40976.98524640873,
+  "warmup_ms": [
+    373.8462128676474,
+    311.8175999261439,
+    309.8383662290871
+  ],
+  "warm_model": {
+    "n": 2,
+    "p50_ms": 401.69077436439693,
+    "p95_ms": 409.54935697373,
+    "p99_ms": 410.2478976501152,
+    "min_ms": 392.9590159095824,
+    "max_ms": 410.4225328192115,
+    "samples_ms": [
+      392.9590159095824,
+      410.4225328192115
+    ]
+  },
+  "cold_processor_and_h2d_ms": 28.15940696746111,
+  "warm_pipeline": null,
+  "pipeline_warmup_ms": [],
+  "pipeline_dynamo_delta": [],
+  "pipeline_diagnostic": null,
+  "gpu_ready_inputs_is_inference": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "pipeline_inputs_is_inference": [],
+  "comparison": null,
+  "self_comparison": null,
+  "peak_allocated_bytes_during_model_samples": 12964683776,
+  "peak_reserved_bytes_during_model_samples": 12991856640,
+  "phase_sample_instrumented_ms": null,
+  "kernel_check": null,
+  "synthetic_feedback": null,
+  "limitations": [
+    "synthetic inputs and fixed session; no robot data; optional feedback is separately timed synthetic latent target",
+    "model timing uses synchronized host wall time, excludes noise clone and reset",
+    "pipeline timing includes CPU image/token processor,H2D,model,D2H; excludes sensor, unnormalization and robot transport",
+    "single synchronized phase rollout is instrumentation-perturbed, not an additive timing decomposition",
+    "attention backend reported from configuration does not prove GPU kernels used",
+    "compile wrappers are not evidence every operation compiled; graph breaks and eager paths may remain",
+    "plugin correctness and update/causality require independent verification"
+  ]
+}

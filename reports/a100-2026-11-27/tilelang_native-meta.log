@@ -1,0 +1,100 @@
+2026-11-26 17:04:17  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[3, 4]`
+2026-11-26 17:04:18  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:04:19  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[4]`
+2026-11-26 17:04:20  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:04:20  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[3]`
+2026-11-26 17:04:21  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:04:22  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[3, 4, 5]`
+2026-11-26 17:04:23  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:04:23  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-26 17:04:24  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:04:24  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[3, 4]`
+2026-11-26 17:04:24  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:04:24  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[4]`
+2026-11-26 17:04:25  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:04:26  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-26 17:04:28  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:04:28  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[3, 4]`
+2026-11-26 17:04:29  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:04:29  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-26 17:04:31  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:04:32  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-26 17:04:33  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:04:33  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[5, 6, 7]`
+2026-11-26 17:04:35  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-26 17:04:35  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[7, 8, 9, 10]`
+2026-11-26 17:04:37  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+{
+  "status": "ok",
+  "purpose": "synthetic reference layer; not end-to-end model or robot latency",
+  "configuration": {
+    "device": "cuda",
+    "backend": "tilelang_native",
+    "mode": "meta",
+    "dtype": "float32",
+    "compute_dtype": "bfloat16",
+    "batch": 2,
+    "experts": 16,
+    "topk": 2,
+    "width": 128,
+    "hidden": 256,
+    "sensor_dim": 8,
+    "flow_steps": 4,
+    "events": 2,
+    "seed": 123,
+    "warmup": 30,
+    "repeat": 100,
+    "threads": 1,
+    "nvtx": false,
+    "trace": null,
+    "output": "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/run-logs/final-run/tilelang_native-meta.json"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-5.10.134-013.9.kangaroo.al8.x86_64-x86_64-with-glibc2.35",
+    "torch": "2.9.0+cu128",
+    "torch_cuda": "12.8",
+    "tilelang": "0.1.15",
+    "device": "cuda",
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "compute_capability": [
+      8,
+      0
+    ],
+    "gpu_total_bytes": 85095874560,
+    "driver": "570.133.20",
+    "is_a100_name_and_sm80": true
+  },
+  "cold_first_execution_wall_ms": 21757.626596372575,
+  "cold_measurement_scope": "first workload execution after model/input construction; includes any lazy JIT",
+  "additional_warmup_iterations": 30,
+  "steady_state_note": "additional warmup was run; convergence still requires inspection",
+  "host_synchronized_wall_ms": {
+    "p50": 34.854315454140306,
+    "p95": 40.94226609449833,
+    "p99": 62.617842112667866,
+    "min": 33.69397111237049,
+    "max": 63.516801688820124
+  },
+  "cuda_event_current_stream_ms": {
+    "p50": 35.11628723144531,
+    "p95": 37.14082069396972,
+    "p99": 43.954895172119144,
+    "min": 33.243038177490234,
+    "max": 45.065216064453125
+  },
+  "fast_state_bytes_all_trajectories": 8388608,
+  "fast_state_bytes_per_trajectory": 4194304,
+  "cuda_peak_allocated_bytes": 45760512,
+  "cuda_peak_reserved_bytes": 52428800,
+  "limitations": [
+    "each timed iteration resets to W0, then carries state through events sequentially",
+    "synthetic logged actions/outcomes; generates one action block only after the final event",
+    "functional dense scatter, finite/version checks can synchronize; not production kernel efficiency",
+    "no real vision, sensor transport, data loader, distributed/FSDP or optimizer",
+    "instrumented Python/record_function ranges included; profiler trace measured separately",
+    "CUDA events cover only current stream and run in a separate unsynchronized loop",
+    "cold first execution and profiler iteration excluded from reported latency",
+    "first execution is not full process/model-construction cold-start time"
+  ]
+}

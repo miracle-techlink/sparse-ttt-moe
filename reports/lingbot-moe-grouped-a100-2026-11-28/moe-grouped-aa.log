@@ -1,0 +1,357 @@
+Overwriting feature type 'VideoFrame' (VideoFrame -> VideoFrame)
+{
+  "status": "completed",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "torch": "2.9.0+cu128",
+  "shape": {
+    "experts": 32,
+    "tokens": 51,
+    "hidden": 768,
+    "intermediate": 512,
+    "topk": 4,
+    "dtype": "bfloat16"
+  },
+  "seed": 971,
+  "warmup_per_mode": 3,
+  "timing": {
+    "forward": {
+      "original": {
+        "n": 20,
+        "p50_ms": 6.443643476814032,
+        "p95_ms": 7.049377425573772,
+        "samples_ms": [
+          6.643467117100954,
+          6.424101069569588,
+          6.558339111506939,
+          6.535607855767012,
+          6.531552877277136,
+          14.761673286557198,
+          6.478047929704189,
+          6.516723893582821,
+          6.448626052588224,
+          6.449219770729542,
+          6.434286013245583,
+          6.491281092166901,
+          6.3588572666049,
+          6.374554242938757,
+          6.385537795722485,
+          6.426328793168068,
+          6.39923894777894,
+          6.419859826564789,
+          6.392572075128555,
+          6.438660901039839
+        ]
+      },
+      "grouped": {
+        "n": 20,
+        "p50_ms": 4.7035845927894115,
+        "p95_ms": 4.823692119680345,
+        "samples_ms": [
+          4.718793090432882,
+          4.720126744359732,
+          4.760475363582373,
+          4.676483105868101,
+          4.785901866853237,
+          5.011941306293011,
+          4.758614115417004,
+          4.783024080097675,
+          4.741215147078037,
+          4.683296196162701,
+          4.670595750212669,
+          4.6621449291706085,
+          4.813784267753363,
+          4.7287060879170895,
+          4.660877864807844,
+          4.627159330993891,
+          4.667485132813454,
+          4.654172342270613,
+          4.686390981078148,
+          4.688376095145941
+        ]
+      }
+    },
+    "vjp": {
+      "original": {
+        "n": 20,
+        "p50_ms": 16.725892666727304,
+        "p95_ms": 18.392678047530353,
+        "samples_ms": [
+          16.26883028075099,
+          16.366503667086363,
+          16.96751592680812,
+          16.371221747249365,
+          16.41345489770174,
+          17.517896834760904,
+          16.907429788261652,
+          16.834708862006664,
+          16.855441965162754,
+          16.985317692160606,
+          16.811002977192402,
+          18.443926237523556,
+          16.268637962639332,
+          18.389980774372816,
+          16.98516821488738,
+          16.640782356262207,
+          16.27095928415656,
+          16.2522722966969,
+          16.19943417608738,
+          16.627738252282143
+        ]
+      },
+      "grouped": {
+        "n": 20,
+        "p50_ms": 14.907021075487137,
+        "p95_ms": 16.066780942492187,
+        "samples_ms": [
+          14.734845142811537,
+          15.146874822676182,
+          14.727569185197353,
+          14.64990433305502,
+          14.699693769216537,
+          14.698120299726725,
+          15.225139912217855,
+          15.114000998437405,
+          15.095929149538279,
+          15.143943019211292,
+          15.031740069389343,
+          15.107272192835808,
+          16.80797105655074,
+          16.027770936489105,
+          14.764228835701942,
+          14.824387151747942,
+          14.59993189200759,
+          14.460379723459482,
+          14.622075017541647,
+          14.989654999226332
+        ]
+      }
+    },
+    "hvp": {
+      "original": {
+        "n": 20,
+        "p50_ms": 35.70585954003036,
+        "p95_ms": 36.22325919568539,
+        "samples_ms": [
+          33.974704798310995,
+          34.06523121520877,
+          34.15307309478521,
+          34.052104223519564,
+          35.31371196731925,
+          35.932048223912716,
+          35.959647968411446,
+          36.118991672992706,
+          36.05862380936742,
+          35.77292896807194,
+          35.71065329015255,
+          35.60707112774253,
+          35.48046387732029,
+          36.38131031766534,
+          35.61422601342201,
+          35.62370175495744,
+          35.70919018238783,
+          35.79887794330716,
+          35.70252889767289,
+          36.21494071558118
+        ]
+      },
+      "grouped": {
+        "n": 20,
+        "p50_ms": 33.66622468456626,
+        "p95_ms": 34.88048536237329,
+        "samples_ms": [
+          33.30454742535949,
+          33.17429590970278,
+          32.2972871363163,
+          32.331536058336496,
+          33.116999082267284,
+          33.40910514816642,
+          35.87240306660533,
+          34.39634293317795,
+          33.88845035806298,
+          33.65232003852725,
+          33.67064520716667,
+          33.71457476168871,
+          33.66180416196585,
+          33.73405011370778,
+          33.603336196392775,
+          34.82827916741371,
+          34.159424249082804,
+          34.205781761556864,
+          33.48885476589203,
+          33.677457831799984
+        ]
+      }
+    }
+  },
+  "memory": {
+    "forward": {
+      "original": {
+        "baseline_bytes": 92866560,
+        "peak_bytes": 93291008,
+        "peak_delta_bytes": 424448
+      },
+      "grouped": {
+        "baseline_bytes": 92866560,
+        "peak_bytes": 93297152,
+        "peak_delta_bytes": 430592
+      }
+    },
+    "vjp": {
+      "original": {
+        "baseline_bytes": 92945408,
+        "peak_bytes": 94988800,
+        "peak_delta_bytes": 2043392
+      },
+      "grouped": {
+        "baseline_bytes": 92945408,
+        "peak_bytes": 94976512,
+        "peak_delta_bytes": 2031104
+      }
+    },
+    "hvp": {
+      "original": {
+        "baseline_bytes": 93892608,
+        "peak_bytes": 97947648,
+        "peak_delta_bytes": 4055040
+      },
+      "grouped": {
+        "baseline_bytes": 93892608,
+        "peak_bytes": 97935360,
+        "peak_delta_bytes": 4042752
+      }
+    }
+  },
+  "numerical": {
+    "forward": {
+      "bitwise_equal": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "finite": true
+    },
+    "vjp": {
+      "output": {
+        "bitwise_equal": true,
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "finite": true
+      },
+      "hidden_vjp": {
+        "bitwise_equal": true,
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "finite": true
+      },
+      "gate_vjp": {
+        "bitwise_equal": true,
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "finite": true
+      }
+    },
+    "hvp": {
+      "output": {
+        "bitwise_equal": true,
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "finite": true
+      },
+      "hidden_vjp": {
+        "bitwise_equal": true,
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "finite": true
+      },
+      "gate_vjp": {
+        "bitwise_equal": true,
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "finite": true
+      },
+      "hidden_hvp": {
+        "bitwise_equal": false,
+        "max_abs": 0.00048828125,
+        "relative_l2": 0.00032113673331028725,
+        "finite": true
+      },
+      "gate_hvp": {
+        "bitwise_equal": true,
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "finite": true
+      }
+    }
+  },
+  "hvp_same_method_aa": {
+    "original": {
+      "output": {
+        "bitwise_equal": true,
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "finite": true
+      },
+      "hidden_vjp": {
+        "bitwise_equal": true,
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "finite": true
+      },
+      "gate_vjp": {
+        "bitwise_equal": true,
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "finite": true
+      },
+      "hidden_hvp": {
+        "bitwise_equal": false,
+        "max_abs": 0.0009765625,
+        "relative_l2": 0.0031183594847444046,
+        "finite": true
+      },
+      "gate_hvp": {
+        "bitwise_equal": true,
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "finite": true
+      }
+    },
+    "grouped": {
+      "output": {
+        "bitwise_equal": true,
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "finite": true
+      },
+      "hidden_vjp": {
+        "bitwise_equal": true,
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "finite": true
+      },
+      "gate_vjp": {
+        "bitwise_equal": true,
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "finite": true
+      },
+      "hidden_hvp": {
+        "bitwise_equal": false,
+        "max_abs": 0.000244140625,
+        "relative_l2": 0.00046556674042427473,
+        "finite": true
+      },
+      "gate_hvp": {
+        "bitwise_equal": true,
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "finite": true
+      }
+    }
+  },
+  "limitations": [
+    "single synthetic block and frozen experts; no model or task-quality conclusion",
+    "grouped transfers 32 expert counts to CPU once; sorting/allocator may add synchronizations",
+    "BF16 cast derivative is PyTorch autograd surrogate; not derivative of rounding",
+    "top-k routes have distinct valid experts; no validation cost is included",
+    "GPU process sampling may miss short interference; check recorded monitor"
+  ]
+}

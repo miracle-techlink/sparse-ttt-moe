@@ -1,0 +1,215 @@
+test_analytic_tilelang_does_not_fallback_to_cpu (test_analytic_layer_integration.AnalyticLayerIntegrationTests.test_analytic_tilelang_does_not_fallback_to_cpu) ... ok
+test_gated_loss_rejects_wrong_shape_before_backend_dispatch (test_analytic_layer_integration.AnalyticLayerIntegrationTests.test_gated_loss_rejects_wrong_shape_before_backend_dispatch) ... ok
+test_invalid_nan_feedback_has_zero_head_loss_hessian (test_analytic_layer_integration.AnalyticLayerIntegrationTests.test_invalid_nan_feedback_has_zero_head_loss_hessian) ... ok
+test_two_event_all_parameter_meta_matches_eager_and_emulated (test_analytic_layer_integration.AnalyticLayerIntegrationTests.test_two_event_all_parameter_meta_matches_eager_and_emulated) ... ok
+test_cuda_backprojection_hvp (test_backprojection_higher.BackprojectionHigherTests.test_cuda_backprojection_hvp) ... ok
+test_first_vjp_and_second_vjp_with_invalid_target (test_backprojection_higher.BackprojectionHigherTests.test_first_vjp_and_second_vjp_with_invalid_target) ... ok
+test_nan_upstream_in_invalid_lane_cannot_pollute_shared_head (test_backprojection_higher.BackprojectionHigherTests.test_nan_upstream_in_invalid_lane_cannot_pollute_shared_head) ... ok
+test_mocked_kernel_vjp_and_higher_vjp_noncontiguous_invalid_nan (test_backprojection_stage.BackprojectionStageTests.test_mocked_kernel_vjp_and_higher_vjp_noncontiguous_invalid_nan) ... ok
+test_cuda_merge_second_vjp (test_expert_read_native.NativeReadTests.test_cuda_merge_second_vjp) ... ok
+test_cuda_mixed_read_and_vjp (test_expert_read_native.NativeReadTests.test_cuda_mixed_read_and_vjp) ... ok
+test_merge_gradcheck_and_gradgradcheck (test_expert_read_native.NativeReadTests.test_merge_gradcheck_and_gradgradcheck) ... ok
+test_no_cpu_fallback (test_expert_read_native.NativeReadTests.test_no_cpu_fallback) ... ok
+test_read_values_and_vjps_match_eager (test_expert_read_native.NativeReadTests.test_read_values_and_vjps_match_eager) ... ok
+test_emulated_update_and_all_vjps_match_same_rounding_eager (test_full_update_validation.FullUpdateValidationTests.test_emulated_update_and_all_vjps_match_same_rounding_eager) ... ok
+test_every_meta_vjp_input_against_finite_difference (test_full_update_validation.FullUpdateValidationTests.test_every_meta_vjp_input_against_finite_difference) ... ok
+test_feedback_target_is_stop_gradient (test_full_update_validation.FullUpdateValidationTests.test_feedback_target_is_stop_gradient) ... ok
+test_no_valid_feedback_is_noop_with_finite_vjp (test_full_update_validation.FullUpdateValidationTests.test_no_valid_feedback_is_noop_with_finite_vjp) ... ok
+test_shared_residual_couples_selected_experts (test_full_update_validation.FullUpdateValidationTests.test_shared_residual_couples_selected_experts) ... ok
+test_gated_loss_vjp_gradcheck_and_gradgradcheck (test_higher_order_kernel.HigherOrderCpuTests.test_gated_loss_vjp_gradcheck_and_gradgradcheck) ... ok
+test_invalid_nan_loss_cotangent_does_not_pollute_gated_vjp (test_higher_order_kernel.HigherOrderCpuTests.test_invalid_nan_loss_cotangent_does_not_pollute_gated_vjp) ... ok
+test_state_first_vjp_gradcheck_and_gradgradcheck (test_higher_order_kernel.HigherOrderCpuTests.test_state_first_vjp_gradcheck_and_gradgradcheck) ... ok
+test_tanh_vjp_and_complete_activation_gradgrad (test_higher_order_kernel.HigherOrderCpuTests.test_tanh_vjp_and_complete_activation_gradgrad) ... ok
+test_gated_loss_hvp_mixed_valid (test_higher_order_kernel.HigherOrderCudaTests.test_gated_loss_hvp_mixed_valid) ... ok
+test_state_two_weights_learnable_lr_hvp (test_higher_order_kernel.HigherOrderCudaTests.test_state_two_weights_learnable_lr_hvp) ... ok
+test_tanh_and_product_hvp (test_higher_order_kernel.HigherOrderCudaTests.test_tanh_and_product_hvp) ... ok
+test_gated_vjp_and_second_order_with_invalid_nan_target (test_kernel_vjp_cpu.KernelVjpCpuTests.test_gated_vjp_and_second_order_with_invalid_nan_target) ... ok
+test_invalid_feedback_loss_is_zero_to_second_order (test_kernel_vjp_cpu.KernelVjpCpuTests.test_invalid_feedback_loss_is_zero_to_second_order) ... ok
+test_product_vjp_and_double_backward (test_kernel_vjp_cpu.KernelVjpCpuTests.test_product_vjp_and_double_backward) ... ok
+test_tanh_slope_vjp_and_double_backward (test_kernel_vjp_cpu.KernelVjpCpuTests.test_tanh_slope_vjp_and_double_backward) ... ok
+test_update_vjp_and_double_backward (test_kernel_vjp_cpu.KernelVjpCpuTests.test_update_vjp_and_double_backward) ... ok
+test_default_retains_runtime_default (test_lingbot_bench_cli.DynamoLimitTests.test_default_retains_runtime_default) ... ok
+test_explicit_limit_only_changes_requested_setting (test_lingbot_bench_cli.DynamoLimitTests.test_explicit_limit_only_changes_requested_setting) ... ok
+test_invalid_limit_rejected (test_lingbot_bench_cli.DynamoLimitTests.test_invalid_limit_rejected) ... usage: bench [-h] --checkpoint CHECKPOINT --output OUTPUT [--plugin PLUGIN]
+             [--plugin-args PLUGIN_ARGS] [--paired] [--paired-pipeline]
+             [--paired-max-warmup PAIRED_MAX_WARMUP]
+             [--paired-stable-warmups PAIRED_STABLE_WARMUPS] [--compile]
+             [--dynamo-recompile-limit DYNAMO_RECOMPILE_LIMIT]
+             [--flow-steps FLOW_STEPS] [--images IMAGES]
+             [--image-size IMAGE_SIZE] [--image-mode {zeros,random}]
+             [--prompt PROMPT] [--seed SEED] [--threads THREADS]
+             [--warmup WARMUP] [--repeat REPEAT]
+             [--pipeline-repeat PIPELINE_REPEAT]
+             [--pipeline-warmup PIPELINE_WARMUP] [--pipeline-diagnostic]
+             [--phase-sample] [--kernel-check]
+             [--feedback-repeat FEEDBACK_REPEAT] [--feedback-lr FEEDBACK_LR]
+             [--reset-each] [--self-check]
+             [--reference-output REFERENCE_OUTPUT] [--save-output SAVE_OUTPUT]
+             [--expect-match] [--atol ATOL] [--rtol RTOL] [--require-robby]
+             [--require-flash-vision] [--vision-patch {original,linear}]
+bench: error: --dynamo-recompile-limit must be positive
+ok
+test_direct_lingbot_shape_no_gather_and_private_route (test_lingbot_gpu.TokenRoutedGpuTests.test_direct_lingbot_shape_no_gather_and_private_route) ... 2026-11-27 04:01:00  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[3]`
+2026-11-27 04:01:01  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-27 04:01:01  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-27 04:01:02  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+ok
+test_full_lingbot_shape_shared_expert_and_session_isolation (test_lingbot_gpu.TokenRoutedGpuTests.test_full_lingbot_shape_shared_expert_and_session_isolation) ... 2026-11-27 04:01:02  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-27 04:01:04  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-27 04:01:04  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-27 04:01:06  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+ok
+test_gpu_feedback_matches_autograd (test_lingbot_gpu.TokenRoutedGpuTests.test_gpu_feedback_matches_autograd) ... ok
+test_invalid_token_nan_does_not_contaminate_other_sessions (test_lingbot_gpu.TokenRoutedGpuTests.test_invalid_token_nan_does_not_contaminate_other_sessions) ... ok
+test_tilelang_token_read_same_state_per_session (test_lingbot_gpu.TokenRoutedGpuTests.test_tilelang_token_read_same_state_per_session) ... 2026-11-27 04:01:07  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-27 04:01:08  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-27 04:01:09  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-27 04:01:10  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+ok
+test_bad_or_inactive_feedback_and_sessions (test_lingbot_integration.IntegrationTests.test_bad_or_inactive_feedback_and_sessions) ... ok
+test_direct_external_route_is_checked_and_no_gather (test_lingbot_integration.IntegrationTests.test_direct_external_route_is_checked_and_no_gather) ... ok
+test_direct_hook_uses_private_topk_and_checks_expert_domain (test_lingbot_integration.IntegrationTests.test_direct_hook_uses_private_topk_and_checks_expert_domain) ... ok
+test_feedback_mean_matches_autograd_repeated_across_tokens (test_lingbot_integration.IntegrationTests.test_feedback_mean_matches_autograd_repeated_across_tokens) ... ok
+test_original_topk_route_and_gate_semantics (test_lingbot_integration.IntegrationTests.test_original_topk_route_and_gate_semantics) ... ok
+test_synthetic_feedback_is_explicit_and_transactional (test_lingbot_integration.IntegrationTests.test_synthetic_feedback_is_explicit_and_transactional) ... ok
+test_zero_and_nonzero_frozen_state (test_lingbot_integration.IntegrationTests.test_zero_and_nonzero_frozen_state) ... ok
+test_pair_rebind_diagnostic_detects_visible_vs_stale_state (test_lingbot_pair_harness.PairedSamplerDynamoCpuTests.test_pair_rebind_diagnostic_detects_visible_vs_stale_state) ... 2026-11-27T04:01:11.616649+00:00 paired baseline_no_hook_before 1/1: 0.003ms graph_delta=0
+2026-11-27T04:01:11.617193+00:00 paired plugin_installed_scale_zero 1/1: 0.002ms graph_delta=0
+2026-11-27T04:01:11.617552+00:00 paired plugin_nonzero 1/1: 0.015ms graph_delta=0
+2026-11-27T04:01:11.618545+00:00 paired baseline_no_hook_after 1/1: 0.002ms graph_delta=0
+2026-11-27T04:01:11.618952+00:00 paired baseline_no_hook_before 1/1: 0.002ms graph_delta=0
+2026-11-27T04:01:11.619173+00:00 paired plugin_installed_scale_zero 1/1: 0.002ms graph_delta=0
+2026-11-27T04:01:11.619391+00:00 paired plugin_nonzero 1/1: 0.007ms graph_delta=0
+ok
+test_paired_pipeline_preprocesses_only_requested_stages (test_lingbot_pair_harness.PairedSamplerDynamoCpuTests.test_paired_pipeline_preprocesses_only_requested_stages) ... 2026-11-27T04:01:11.620888+00:00 paired baseline_no_hook_before 1/1: 0.002ms graph_delta=0
+2026-11-27T04:01:11.620958+00:00 paired_pipeline baseline_no_hook_before 1: 0.020ms warmup=True graph_delta=0
+2026-11-27T04:01:11.621023+00:00 paired_pipeline baseline_no_hook_before 2: 0.017ms warmup=True graph_delta=0
+2026-11-27T04:01:11.621076+00:00 paired_pipeline baseline_no_hook_before 3: 0.014ms warmup=False graph_delta=0
+2026-11-27T04:01:11.621118+00:00 paired_pipeline baseline_no_hook_before 4: 0.012ms warmup=False graph_delta=0
+2026-11-27T04:01:11.621160+00:00 paired_pipeline baseline_no_hook_before 5: 0.012ms warmup=False graph_delta=0
+2026-11-27T04:01:11.621199+00:00 paired_pipeline baseline_no_hook_before 6: 0.011ms warmup=False graph_delta=0
+2026-11-27T04:01:11.621238+00:00 paired_pipeline baseline_no_hook_before 7: 0.011ms warmup=False graph_delta=0
+2026-11-27T04:01:11.621482+00:00 paired plugin_installed_scale_zero 1/1: 0.003ms graph_delta=0
+2026-11-27T04:01:11.621756+00:00 paired plugin_nonzero 1/1: 0.014ms graph_delta=0
+2026-11-27T04:01:11.621831+00:00 paired_pipeline plugin_nonzero 1: 0.034ms warmup=True graph_delta=0
+2026-11-27T04:01:11.621889+00:00 paired_pipeline plugin_nonzero 2: 0.027ms warmup=True graph_delta=0
+2026-11-27T04:01:11.621946+00:00 paired_pipeline plugin_nonzero 3: 0.025ms warmup=False graph_delta=0
+2026-11-27T04:01:11.621998+00:00 paired_pipeline plugin_nonzero 4: 0.024ms warmup=False graph_delta=0
+2026-11-27T04:01:11.622065+00:00 paired_pipeline plugin_nonzero 5: 0.027ms warmup=False graph_delta=0
+2026-11-27T04:01:11.622119+00:00 paired_pipeline plugin_nonzero 6: 0.025ms warmup=False graph_delta=0
+2026-11-27T04:01:11.622170+00:00 paired_pipeline plugin_nonzero 7: 0.023ms warmup=False graph_delta=0
+2026-11-27T04:01:11.622880+00:00 paired baseline_no_hook_after 1/1: 0.002ms graph_delta=0
+2026-11-27T04:01:11.622942+00:00 paired_pipeline baseline_no_hook_after 1: 0.017ms warmup=True graph_delta=0
+2026-11-27T04:01:11.622984+00:00 paired_pipeline baseline_no_hook_after 2: 0.012ms warmup=True graph_delta=0
+2026-11-27T04:01:11.623035+00:00 paired_pipeline baseline_no_hook_after 3: 0.011ms warmup=False graph_delta=0
+2026-11-27T04:01:11.623081+00:00 paired_pipeline baseline_no_hook_after 4: 0.012ms warmup=False graph_delta=0
+2026-11-27T04:01:11.623119+00:00 paired_pipeline baseline_no_hook_after 5: 0.010ms warmup=False graph_delta=0
+2026-11-27T04:01:11.623156+00:00 paired_pipeline baseline_no_hook_after 6: 0.010ms warmup=False graph_delta=0
+2026-11-27T04:01:11.623192+00:00 paired_pipeline baseline_no_hook_after 7: 0.010ms warmup=False graph_delta=0
+ok
+test_real_dynamo_resume_after_rewrap_and_hook_change (test_lingbot_pair_harness.PairedSamplerDynamoCpuTests.test_real_dynamo_resume_after_rewrap_and_hook_change) ... W1127 04:01:11.832000 3061201 site-packages/torch/_dynamo/variables/tensor.py:1048] [0/0] Graph break from `Tensor.item()`, consider setting:
+W1127 04:01:11.832000 3061201 site-packages/torch/_dynamo/variables/tensor.py:1048] [0/0]     torch._dynamo.config.capture_scalar_outputs = True
+W1127 04:01:11.832000 3061201 site-packages/torch/_dynamo/variables/tensor.py:1048] [0/0] or:
+W1127 04:01:11.832000 3061201 site-packages/torch/_dynamo/variables/tensor.py:1048] [0/0]     env TORCHDYNAMO_CAPTURE_SCALAR_OUTPUTS=1
+W1127 04:01:11.832000 3061201 site-packages/torch/_dynamo/variables/tensor.py:1048] [0/0] to include these operations in the captured graph.
+W1127 04:01:11.832000 3061201 site-packages/torch/_dynamo/variables/tensor.py:1048] [0/0] 
+W1127 04:01:11.832000 3061201 site-packages/torch/_dynamo/variables/tensor.py:1048] [0/0] Graph break: from user code at:
+W1127 04:01:11.832000 3061201 site-packages/torch/_dynamo/variables/tensor.py:1048] [0/0]   File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-final-tests/tests/test_lingbot_pair_harness.py", line 78, in sample_actions
+W1127 04:01:11.832000 3061201 site-packages/torch/_dynamo/variables/tensor.py:1048] [0/0]     while x.sum().item()<2:
+W1127 04:01:11.832000 3061201 site-packages/torch/_dynamo/variables/tensor.py:1048] [0/0] 
+W1127 04:01:11.832000 3061201 site-packages/torch/_dynamo/variables/tensor.py:1048] [0/0] 
+ok
+test_registered_forward_hook_runs_after_recompile_and_stops_after_removal (test_lingbot_pair_harness.PairedSamplerDynamoCpuTests.test_registered_forward_hook_runs_after_recompile_and_stops_after_removal) ... ok
+test_uncompiled_stage_does_not_reuse_compiled_velocity (test_lingbot_pair_harness.PairedSamplerLifecycleTests.test_uncompiled_stage_does_not_reuse_compiled_velocity) ... ok
+test_velocity_wrapper_exists_before_each_outer_compile (test_lingbot_pair_harness.PairedSamplerLifecycleTests.test_velocity_wrapper_exists_before_each_outer_compile) ... ok
+/home/liuyue/miniconda3/envs/robottt/lib/python3.12/site-packages/torch/backends/cuda/__init__.py:131: UserWarning: Please use the new API settings to control TF32 behavior, such as torch.backends.cudnn.conv.fp32_precision = 'tf32' or torch.backends.cuda.matmul.fp32_precision = 'ieee'. Old settings, e.g, torch.backends.cuda.matmul.allow_tf32 = True, torch.backends.cudnn.allow_tf32 = True, allowTF32CuDNN() and allowTF32CuBLAS() will be deprecated after Pytorch 2.9. Please see https://pytorch.org/docs/main/notes/cuda.html#tensorfloat-32-tf32-on-ampere-and-later-devices (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:80.)
+  return torch._C._get_cublas_allow_tf32()
+test_backprojection_vjp_mixed_valid (test_meta_vjp_gpu.TileLangMetaVjpGpuTests.test_backprojection_vjp_mixed_valid) ... ok
+test_gated_loss_vjp_mixed_valid (test_meta_vjp_gpu.TileLangMetaVjpGpuTests.test_gated_loss_vjp_mixed_valid) ... ok
+test_higher_order_fails_explicitly (test_meta_vjp_gpu.TileLangMetaVjpGpuTests.test_higher_order_fails_explicitly) ... ok
+test_tanh_product_state_vjps (test_meta_vjp_gpu.TileLangMetaVjpGpuTests.test_tanh_product_state_vjps) ... ok
+test_ambiguous_topk_returns_invalid_instead_of_passing (test_native_a100_harness.NativeHarnessTests.test_ambiguous_topk_returns_invalid_instead_of_passing) ... ok
+test_native_cuda_candidate_never_falls_back_on_cpu (test_native_a100_harness.NativeHarnessTests.test_native_cuda_candidate_never_falls_back_on_cpu) ... ok
+test_native_cuda_two_event_meta_hvp_candidate (test_native_a100_harness.NativeHarnessTests.test_native_cuda_two_event_meta_hvp_candidate) ... ok
+test_no_hvp_path_still_checks_first_outer_meta_gradient (test_native_a100_harness.NativeHarnessTests.test_no_hvp_path_still_checks_first_outer_meta_gradient) ... ok
+test_route_margin_uses_active_backend_projection (test_native_a100_harness.NativeHarnessTests.test_route_margin_uses_active_backend_projection) ... ok
+test_two_event_meta_hvp_checks_all_parameters_on_cpu (test_native_a100_harness.NativeHarnessTests.test_two_event_meta_hvp_checks_all_parameters_on_cpu) ... ok
+test_two_events_all_named_grads_route_and_semantics (test_native_a100_harness.NativeHarnessTests.test_two_events_all_named_grads_route_and_semantics) ... ok
+test_invalid_feedback_only_updates_other_session (test_native_layer_integration.NativeLayerIntegrationTests.test_invalid_feedback_only_updates_other_session) ... ok
+test_two_event_full_meta_gradients_match (test_native_layer_integration.NativeLayerIntegrationTests.test_two_event_full_meta_gradients_match) ... ok
+test_cast_special_values_and_validation (test_packing_kernel.PackingCpuTests.test_cast_special_values_and_validation) ... ok
+test_cast_values_and_two_derivatives_match_torch (test_packing_kernel.PackingCpuTests.test_cast_values_and_two_derivatives_match_torch) ... ok
+test_four_inputs_are_masked_and_sessions_remain_independent (test_packing_kernel.PackingCpuTests.test_four_inputs_are_masked_and_sessions_remain_independent) ... ok
+test_fused_physical_mask_gradcheck_and_partial_use (test_packing_kernel.PackingCpuTests.test_fused_physical_mask_gradcheck_and_partial_use) ... ok
+test_invalid_nan_does_not_affect_values_or_derivatives (test_packing_kernel.PackingCpuTests.test_invalid_nan_does_not_affect_values_or_derivatives) ... ok
+test_mask_gradcheck_gradgradcheck_noncontiguous (test_packing_kernel.PackingCpuTests.test_mask_gradcheck_gradgradcheck_noncontiguous) ... ok
+test_metadata_cast_requires_validation_and_preserves_noncontiguous (test_packing_kernel.PackingCpuTests.test_metadata_cast_requires_validation_and_preserves_noncontiguous) ... ok
+test_no_silent_tilelang_cpu_fallback_and_input_validation (test_packing_kernel.PackingCpuTests.test_no_silent_tilelang_cpu_fallback_and_input_validation) ... ok
+test_pack_and_validity_with_noncontiguous_inputs (test_packing_kernel.PackingCpuTests.test_pack_and_validity_with_noncontiguous_inputs) ... ok
+test_pack_stop_gradient_and_mask (test_packing_kernel.PackingCpuTests.test_pack_stop_gradient_and_mask) ... ok
+test_cast_value_and_first_second_derivatives (test_packing_kernel.PackingCudaTests.test_cast_value_and_first_second_derivatives) ... ok
+test_fused_physical_mask_values_and_two_derivatives (test_packing_kernel.PackingCudaTests.test_fused_physical_mask_values_and_two_derivatives) ... ok
+test_mask_pack_and_higher_order_against_torch (test_packing_kernel.PackingCudaTests.test_mask_pack_and_higher_order_against_torch) ... ok
+test_metadata_conversion (test_packing_kernel.PackingCudaTests.test_metadata_conversion) ... ok
+test_validity_and_noncontiguous_target (test_packing_kernel.PackingCudaTests.test_validity_and_noncontiguous_target) ... ok
+test_analytic_inner_grads_and_meta_vjp (test_reference.AnalyticUpdateTests.test_analytic_inner_grads_and_meta_vjp) ... ok
+test_chunk_is_sum_at_frozen_state_not_sequential (test_reference.AnalyticUpdateTests.test_chunk_is_sum_at_frozen_state_not_sequential) ... ok
+test_emulated_two_event_meta_matches_analytic (test_reference.AnalyticUpdateTests.test_emulated_two_event_meta_matches_analytic) ... ok
+test_invalid_nan_lane_and_zero_grad (test_reference.AnalyticUpdateTests.test_invalid_nan_lane_and_zero_grad) ... ok
+test_commit_rejects_inference_mode (test_reference.SparseTTTTests.test_commit_rejects_inference_mode) ... ok
+test_exact_meta_gradient_matches_finite_difference (test_reference.SparseTTTTests.test_exact_meta_gradient_matches_finite_difference) ... ok
+test_exact_meta_requires_tracked_begin_even_with_frozen_router (test_reference.SparseTTTTests.test_exact_meta_requires_tracked_begin_even_with_frozen_router) ... ok
+test_flow_is_read_only_and_top1_router_has_gradient (test_reference.SparseTTTTests.test_flow_is_read_only_and_top1_router_has_gradient) ... ok
+test_inactive_nan_action_inputs_do_not_pollute_outputs_or_gradients (test_reference.SparseTTTTests.test_inactive_nan_action_inputs_do_not_pollute_outputs_or_gradients) ... ok
+test_inactive_nan_inputs_and_targets_are_masked (test_reference.SparseTTTTests.test_inactive_nan_inputs_and_targets_are_masked) ... ok
+test_invalid_feedback_does_not_change_state_even_with_nan (test_reference.SparseTTTTests.test_invalid_feedback_does_not_change_state_even_with_nan) ... ok
+test_no_feedback_is_a_true_noop (test_reference.SparseTTTTests.test_no_feedback_is_a_true_noop) ... ok
+test_online_inside_outer_no_grad_and_meta_gate_guard (test_reference.SparseTTTTests.test_online_inside_outer_no_grad_and_meta_gate_guard) ... ok
+test_replayed_successful_lane_rejected_and_other_lane_can_arrive_later (test_reference.SparseTTTTests.test_replayed_successful_lane_rejected_and_other_lane_can_arrive_later) ... ok
+test_reset_in_nonconsumed_lane_does_not_block_valid_lane (test_reference.SparseTTTTests.test_reset_in_nonconsumed_lane_does_not_block_valid_lane) ... ok
+test_sparse_write_and_session_independence (test_reference.SparseTTTTests.test_sparse_write_and_session_independence) ... ok
+test_stale_transition_and_reset_generation_are_rejected (test_reference.SparseTTTTests.test_stale_transition_and_reset_generation_are_rejected) ... ok
+test_two_consecutive_events_exact_meta_matches_finite_difference (test_reference.SparseTTTTests.test_two_consecutive_events_exact_meta_matches_finite_difference) ... ok
+test_zero_fast_state_leaves_slow_base_action_field (test_reference.SparseTTTTests.test_zero_fast_state_leaves_slow_base_action_field) ... ok
+test_cuda_projection_and_routing_first_vjp (test_route_kernel.RouteTests.test_cuda_projection_and_routing_first_vjp) ... ok
+test_cuda_projection_and_routing_second_vjp (test_route_kernel.RouteTests.test_cuda_projection_and_routing_second_vjp) ... ok
+test_equal_route_and_gate_and_tie_policy (test_route_kernel.RouteTests.test_equal_route_and_gate_and_tie_policy) ... ok
+test_gradcheck_and_gradgradcheck_away_from_ties (test_route_kernel.RouteTests.test_gradcheck_and_gradgradcheck_away_from_ties) ... ok
+test_projection_rejects_tilelang_cpu (test_route_kernel.RouteTests.test_projection_rejects_tilelang_cpu) ... ok
+test_projection_vjp_and_double_backward (test_route_kernel.RouteTests.test_projection_vjp_and_double_backward) ... ok
+test_tilelang_never_silent_cpu_fallback_and_bad_k (test_route_kernel.RouteTests.test_tilelang_never_silent_cpu_fallback_and_bad_k) ... ok
+test_cuda_forward_vjp (test_state_io.StateIOCudaTests.test_cuda_forward_vjp) ... ok
+test_cuda_paired_state_io (test_state_io.StateIOCudaTests.test_cuda_paired_state_io) ... ok
+test_correctness_session_mask_nan_and_vjp (test_state_io.StateIOTests.test_correctness_session_mask_nan_and_vjp) ... ok
+test_gather_scatter_gradcheck_and_double_backward (test_state_io.StateIOTests.test_gather_scatter_gradcheck_and_double_backward) ... ok
+test_invalid_lane_nan_state_stays_local (test_state_io.StateIOTests.test_invalid_lane_nan_state_stays_local) ... ok
+test_paired_state_io_checks_once_and_matches_single_ops (test_state_io.StateIOTests.test_paired_state_io_checks_once_and_matches_single_ops) ... ok
+test_reject_bad_inputs_and_never_fallback (test_state_io.StateIOTests.test_reject_bad_inputs_and_never_fallback) ... ok
+test_bmm_gradcheck_and_gradgradcheck_noncontiguous (test_tilelang.EmulatedAutogradTests.test_bmm_gradcheck_and_gradgradcheck_noncontiguous) ... ok
+test_expert_forward_and_meta_match_native (test_tilelang.EmulatedAutogradTests.test_expert_forward_and_meta_match_native) ... ok
+test_invalid_input_types_are_rejected (test_tilelang.EmulatedAutogradTests.test_invalid_input_types_are_rejected) ... ok
+test_physical_layout_dispatch_and_nonzero_offset (test_tilelang.EmulatedAutogradTests.test_physical_layout_dispatch_and_nonzero_offset) ... ok
+test_tilelang_never_falls_back_on_cpu (test_tilelang.EmulatedAutogradTests.test_tilelang_never_falls_back_on_cpu) ... ok
+test_bmm_tile_boundaries (test_tilelang.TileLangCudaTests.test_bmm_tile_boundaries) ... ok
+test_forward_backward_and_double_backward (test_tilelang.TileLangCudaTests.test_forward_backward_and_double_backward) ... ok
+test_general_strides_fallback (test_tilelang.TileLangCudaTests.test_general_strides_fallback) ... ok
+test_transpose_layouts_odd_offset_and_double_backward (test_tilelang.TileLangCudaTests.test_transpose_layouts_odd_offset_and_double_backward) ... ok
+test_irregular_shapes_and_repeated_experts_across_tokens (test_token_routed_direct.DirectBankReadTests.test_irregular_shapes_and_repeated_experts_across_tokens) ... ok
+test_selected_nan_propagates_and_zero_gate_does_not_hide_it (test_token_routed_direct.DirectBankReadTests.test_selected_nan_propagates_and_zero_gate_does_not_hide_it) ... ok
+test_training_rejected_and_state_not_mutated (test_token_routed_direct.DirectBankReadTests.test_training_rejected_and_state_not_mutated) ... ok
+test_unselected_nan_and_sessions_do_not_mix (test_token_routed_direct.DirectBankReadTests.test_unselected_nan_and_sessions_do_not_mix) ... ok
+test_all_parameter_grads_and_final_read_route_are_checked (test_validation_coverage.VerificationCoverageTests.test_all_parameter_grads_and_final_read_route_are_checked) ... ok
+test_nonfinite_actual_router_logits_are_invalid_even_when_k_equals_e (test_validation_coverage.VerificationCoverageTests.test_nonfinite_actual_router_logits_are_invalid_even_when_k_equals_e) ... ok
+test_cuda_status_against_eager_including_int64_overflow (test_validation_kernel.ValidationCudaTests.test_cuda_status_against_eager_including_int64_overflow) ... ok
+test_finite_checks_invalid_inputs_and_no_implicit_fallback (test_validation_kernel.ValidationKernelTests.test_finite_checks_invalid_inputs_and_no_implicit_fallback) ... ok
+test_finite_session_checks_active_only_for_two_or_three_inputs (test_validation_kernel.ValidationKernelTests.test_finite_session_checks_active_only_for_two_or_three_inputs) ... ok
+test_index_bits_integer_width_and_rows (test_validation_kernel.ValidationKernelTests.test_index_bits_integer_width_and_rows) ... ok
+test_index_status_matches_bruteforce_random_rows (test_validation_kernel.ValidationKernelTests.test_index_status_matches_bruteforce_random_rows) ... ok
+test_nonfinite_valid_outcomes_are_all_rejected (test_validation_kernel.ValidationKernelTests.test_nonfinite_valid_outcomes_are_all_rejected) ... ok
+test_reject_inputs_without_gpu_fallback (test_validation_kernel.ValidationKernelTests.test_reject_inputs_without_gpu_fallback) ... ok
+test_transition_stale_nan_and_noop (test_validation_kernel.ValidationKernelTests.test_transition_stale_nan_and_noop) ... ok
+
+----------------------------------------------------------------------
+Ran 135 tests in 20.655s
+
+OK

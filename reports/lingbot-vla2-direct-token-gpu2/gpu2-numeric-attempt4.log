@@ -1,0 +1,48 @@
+GPU2_HANDSHAKE_COMPLETE
+test_irregular_shapes_and_repeated_experts_across_tokens (test_token_routed_direct.DirectBankReadTests.test_irregular_shapes_and_repeated_experts_across_tokens) ... 2026-11-27 03:27:52  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[3]`
+2026-11-27 03:27:53  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-27 03:27:53  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[3]`
+2026-11-27 03:27:54  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-27 03:27:55  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-27 03:27:56  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-27 03:27:56  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[3]`
+2026-11-27 03:27:57  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-27 03:27:58  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[3]`
+2026-11-27 03:27:59  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-27 03:27:59  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-27 03:28:00  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+ok
+test_selected_nan_propagates_and_zero_gate_does_not_hide_it (test_token_routed_direct.DirectBankReadTests.test_selected_nan_propagates_and_zero_gate_does_not_hide_it) ... 2026-11-27 03:28:01  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[3]`
+2026-11-27 03:28:02  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-27 03:28:02  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[3]`
+2026-11-27 03:28:03  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-27 03:28:03  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-27 03:28:04  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+ok
+test_training_rejected_and_state_not_mutated (test_token_routed_direct.DirectBankReadTests.test_training_rejected_and_state_not_mutated) ... 2026-11-27 03:28:05  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[3]`
+2026-11-27 03:28:06  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-27 03:28:06  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[3]`
+2026-11-27 03:28:07  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-27 03:28:07  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-27 03:28:08  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+ok
+test_unselected_nan_and_sessions_do_not_mix (test_token_routed_direct.DirectBankReadTests.test_unselected_nan_and_sessions_do_not_mix) ... 2026-11-27 03:28:09  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[3]`
+2026-11-27 03:28:10  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-27 03:28:10  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[3]`
+2026-11-27 03:28:11  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-27 03:28:11  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-27 03:28:12  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 21.324s
+
+OK
+2026-11-27 03:28:13  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[3]`
+2026-11-27 03:28:14  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-27 03:28:14  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[3]`
+2026-11-27 03:28:15  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+2026-11-27 03:28:15  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang begins to compile kernel `main` with `out_idx=[2]`
+2026-11-27 03:28:16  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:145): TileLang completes to compile kernel `main`
+TARGET_ERROR {"max_absolute": 2.0265579223632812e-05, "relative_l2": 3.4441523894201964e-05, "cosine": 1.0, "shape": [1, 51, 128]}
+TARGET_RESULT {"target": "B1,T51,E32,K4,D128,H256 BF16 state FP32", "numeric": {"max_absolute": 2.0265579223632812e-05, "relative_l2": 3.4441523894201964e-05, "cosine": 1.0}, "direct": {"samples_ms": [0.07815007120370865, 0.06922706961631775, 0.08158432319760323, 0.06660772487521172, 0.06889505311846733, 0.0665830448269844, 0.06572483107447624, 0.0914628617465496, 0.0699642114341259, 0.0749579630792141], "p50_ms": 0.06959564052522182}, "torch": {"samples_ms": [0.37367595359683037, 0.3428598865866661, 0.33742934465408325, 0.34724315628409386, 0.3441278822720051, 0.33801933750510216, 0.34802965819835663, 0.34032389521598816, 0.3369078040122986, 0.35164598375558853], "p50_ms": 0.3434938844293356}, "warning": "single session microbenchmark; no end-to-end, training or stable isolated GPU performance claim"}

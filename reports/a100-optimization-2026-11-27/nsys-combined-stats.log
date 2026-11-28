@@ -1,0 +1,7 @@
+Generating SQLite file /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/run-logs/opt-20261127/nsys-combined-meta.sqlite from /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/run-logs/opt-20261127/nsys-combined-meta.nsys-rep
+Processing [/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/run-logs/opt-20261127/nsys-combined-meta.sqlite] with [/opt/nvidia/nsight-systems/2025.1.3/host-linux-x64/reports/cuda_gpu_kern_sum.py] to [/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/run-logs/opt-20261127/nsys-combined-summary_cuda_gpu_kern_sum.csv]... PROCESSED
+
+Processing [/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/run-logs/opt-20261127/nsys-combined-meta.sqlite] with [/opt/nvidia/nsight-systems/2025.1.3/host-linux-x64/reports/cuda_api_sum.py] to [/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/run-logs/opt-20261127/nsys-combined-summary_cuda_api_sum.csv]... PROCESSED
+
+Processing [/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/run-logs/opt-20261127/nsys-combined-meta.sqlite] with [/opt/nvidia/nsight-systems/2025.1.3/host-linux-x64/reports/nvtx_sum.py] to [/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/run-logs/opt-20261127/nsys-combined-summary_nvtx_sum.csv]... PROCESSED
+

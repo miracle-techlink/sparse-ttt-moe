@@ -1,0 +1,88 @@
+[
+  {
+    "source": "reports/a100-optimization-2026-11-27/nsys-eager-meta.sqlite",
+    "rollouts": 20,
+    "skipped": 6,
+    "ranges": {
+      "ttt_state_init": {
+        "range_count": 20,
+        "host_range_p50_ms": 0.1730095,
+        "launches_per_rollout": 3.0,
+        "syncs_per_rollout": 0.0,
+        "copies_per_rollout": 0.0
+      },
+      "ttt_router_and_begin": {
+        "range_count": 40,
+        "host_range_p50_ms": 0.791629,
+        "launches_per_rollout": 60.0,
+        "syncs_per_rollout": 2.0,
+        "copies_per_rollout": 14.0
+      },
+      "ttt_physical_inner_grad_and_commit": {
+        "range_count": 40,
+        "host_range_p50_ms": 3.588514,
+        "launches_per_rollout": 296.0,
+        "syncs_per_rollout": 12.0,
+        "copies_per_rollout": 16.0
+      },
+      "ttt_action_flow_all_steps": {
+        "range_count": 20,
+        "host_range_p50_ms": 8.930833,
+        "launches_per_rollout": 393.0,
+        "syncs_per_rollout": 13.0,
+        "copies_per_rollout": 15.0
+      },
+      "ttt_outer_meta_backward": {
+        "range_count": 20,
+        "host_range_p50_ms": 11.263382,
+        "launches_per_rollout": 446.0,
+        "syncs_per_rollout": 0.0,
+        "copies_per_rollout": 19.0
+      }
+    },
+    "note": "API calls from threads in the NVTX process during each range; background work can be included. Host ranges include waits; counts cover instrumented ranges only."
+  },
+  {
+    "source": "reports/a100-2026-11-27/nsys-meta.sqlite",
+    "rollouts": 20,
+    "skipped": 6,
+    "ranges": {
+      "ttt_state_init": {
+        "range_count": 20,
+        "host_range_p50_ms": 0.1745315,
+        "launches_per_rollout": 3.0,
+        "syncs_per_rollout": 0.0,
+        "copies_per_rollout": 0.0
+      },
+      "ttt_router_and_begin": {
+        "range_count": 40,
+        "host_range_p50_ms": 0.5702735,
+        "launches_per_rollout": 14.0,
+        "syncs_per_rollout": 2.0,
+        "copies_per_rollout": 10.0
+      },
+      "ttt_physical_inner_grad_and_commit": {
+        "range_count": 40,
+        "host_range_p50_ms": 4.143948,
+        "launches_per_rollout": 154.0,
+        "syncs_per_rollout": 12.0,
+        "copies_per_rollout": 20.0
+      },
+      "ttt_action_flow_all_steps": {
+        "range_count": 20,
+        "host_range_p50_ms": 9.3350555,
+        "launches_per_rollout": 166.0,
+        "syncs_per_rollout": 13.0,
+        "copies_per_rollout": 21.0
+      },
+      "ttt_outer_meta_backward": {
+        "range_count": 20,
+        "host_range_p50_ms": 22.682369,
+        "launches_per_rollout": 520.0,
+        "syncs_per_rollout": 0.0,
+        "copies_per_rollout": 1.0
+      }
+    },
+    "note": "API calls from threads in the NVTX process during each range; background work can be included. Host ranges include waits; counts cover instrumented ranges only."
+  }
+]

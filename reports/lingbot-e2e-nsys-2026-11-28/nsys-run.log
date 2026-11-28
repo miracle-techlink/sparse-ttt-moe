@@ -1,0 +1,129 @@
+WARNING: Device-side CUDA Event completion trace is currently enabled.
+         This may increase runtime overhead and the likelihood of false
+         dependencies across CUDA Streams. If you wish to avoid this, please
+         disable the feature with --cuda-event-trace=false.
+Overwriting feature type 'VideoFrame' (VideoFrame -> VideoFrame)
+[INFO][lingbotvla.models.vla.lingbot_vla.qwen3vl_in_vla:114] 11/28/2026 12:44:47 >> apply Qwen3-VL Lingbot patch
+loading model from: /mnt/oss/liuyue/LingBotVLA_10000step_20260920/final_checkpoint/global_step_10000/hf_ckpt
+✅ Merged Qwen3-VL text: num_hidden_layers = 36
+✅ Merged Qwen3-VL text: vocab_size = 151936
+✅ Merged Qwen3-VL text: max_position_embeddings = 262144
+✅ Merged Qwen3-VL text: tie_word_embeddings = True
+✅ Merged Qwen3-VL text: hidden_act = silu
+✅ Merged Qwen3-VL text: hidden_size = 2560
+✅ Merged Qwen3-VL text: num_attention_heads = 32
+✅ Merged Qwen3-VL text: num_key_value_heads = 8
+✅ Merged Qwen3-VL text: rope_theta = 5000000
+✅ Merged Qwen3-VL text: intermediate_size = 9728
+✅ Merged Qwen3-VL text: rms_norm_eps = 1e-06
+Initializing model ... 
+=====Action Expert V2 init 36 Layers, hidden=768, q_heads=32, kv_heads=8, head_dim=128.=====
+You are attempting to use Flash Attention 2 without specifying a torch dtype. This might lead to unexpected behaviour
+=====Using Eager Attn=====
+/home/liuyue/miniconda3/envs/robottt/lib/python3.12/site-packages/torch/__init__.py:1617: UserWarning: Please use the new API settings to control TF32 behavior, such as torch.backends.cudnn.conv.fp32_precision = 'tf32' or torch.backends.cuda.matmul.fp32_precision = 'ieee'. Old settings, e.g, torch.backends.cuda.matmul.allow_tf32 = True, torch.backends.cudnn.allow_tf32 = True, allowTF32CuDNN() and allowTF32CuBLAS() will be deprecated after Pytorch 2.9. Please see https://pytorch.org/docs/main/notes/cuda.html#tensorfloat-32-tf32-on-ampere-and-later-devices (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:80.)
+  _C._set_float32_matmul_precision(precision)
+  0%|          | 0/3 [00:00<?, ?it/s]100%|██████████| 3/3 [00:00<00:00, 81.40it/s]
+Model initialized ... 
+start inner derivative
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/tmp/nsys-report-0fa2.qdstrm'
+[1/1] [0%                          ] nine-feedback.nsys-repProcessing events...
+[1/1] [0%                          ] nine-feedback.nsys-rep[1/1] [7%                          ] nine-feedback.nsys-rep[1/1] [====25%                     ] nine-feedback.nsys-rep[1/1] [=========45%                ] nine-feedback.nsys-rep[1/1] [===============66%          ] nine-feedback.nsys-rep[1/1] [=================74%        ] nine-feedback.nsys-rep[1/1] [==================76%       ] nine-feedback.nsys-rep[1/1] [========================100%] nine-feedback.nsys-rep[1/1] [========================100%] nine-feedback.nsys-rep
+{
+  "status": "ok",
+  "kind": "ttt",
+  "layers": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32
+  ],
+  "seed": 2026,
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "torch": "2.9.0+cu128",
+  "checkpoint": "/mnt/oss/liuyue/LingBotVLA_10000step_20260920/final_checkpoint/global_step_10000/hf_ckpt",
+  "dtype": "BF16 backbone, FP32 sidecar/physical head",
+  "state_elements_per_layer": 2097152,
+  "flow_steps": 10,
+  "input_scope": "RH20T frame100 real images/raw state and relabelled action, frame101 raw state; diagnostic raw-first-7 padding, one missing camera, no checkpoint normalization; action not verified executed and timestamp alignment not verified",
+  "rh20t_source": {
+    "archive": "/mnt/oss/liuyue/RoboInter-Data/Annotation_with_action_lerobotv21/lerobot_rh20t_anno/data/chunk-000.tar",
+    "member": "chunk-000/episode_000119.parquet",
+    "member_sha256": "f3da6926c48115877a6c5c95809f44452dca27d2557c34b040abf5523f84267c",
+    "nominal_hz": 10,
+    "timestamp_source": "frame_index/fps (dataset README)"
+  },
+  "feedback_valid_timesteps": 1,
+  "scope": "synthetic CPU image preprocessing excluded; frozen cached vision/language prefix for feedback; eager MoE + eager joint attention; no robot execution",
+  "numerical": {
+    "inner_loss": 0.8235405087471008,
+    "initial_feedback_wall_ms": 609.8328288644552,
+    "state_delta_norms": {
+      "0": [
+        1.8670494682737626e-05,
+        1.847240491770208e-05
+      ],
+      "4": [
+        1.6395388229284436e-05,
+        1.639476431591902e-05
+      ],
+      "8": [
+        4.85491800645832e-05,
+        4.777305730385706e-05
+      ],
+      "12": [
+        2.0292111003072932e-05,
+        2.086089261865709e-05
+      ],
+      "16": [
+        1.9381621314096265e-05,
+        1.9400193195906468e-05
+      ],
+      "20": [
+        1.030240127875004e-05,
+        9.933302862918936e-06
+      ],
+      "24": [
+        6.91532250129967e-06,
+        7.103153166099219e-06
+      ],
+      "28": [
+        6.6015718402923085e-06,
+        6.667185971309664e-06
+      ],
+      "32": [
+        4.242230261297664e-06,
+        4.500740487856092e-06
+      ]
+    },
+    "native_gdn_write_only_ms": null,
+    "meta": "skipped"
+  },
+  "timing": {
+    "baseline_no_sidecar_sampling": null,
+    "note": "instrumented single event; do not use as latency"
+  },
+  "memory": {
+    "allocated_before_feedback_bytes": 13080701952,
+    "feedback_and_meta_peak_allocated_bytes": 14069483520,
+    "timed_rollout_peak_allocated_bytes": 14155142144
+  },
+  "limitations": [
+    "not a training run, no checkpoint updates",
+    "random sidecar and physical head; no task quality claim",
+    "outer future action labels and noise are synthetic; no task success evaluation",
+    "RH20T diagnostic pads unknown future action tokens with zero while action attention is bidirectional",
+    "cached frozen prefix; original backbone frozen except an explicitly reported optional subset; full slow-parameter meta gradient not covered",
+    "eager reference MoE changes inference backend from fused deployment",
+    "discrete top-k is piecewise fixed; BF16 rounding and routing boundary affect finite differences",
+    "gdn kind is linear state with task-gradient update; gdn_native is a routed gated-delta research reference, not a production GDN kernel"
+  ]
+}
+Generated:
+	/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/e2e-profile-study-20261128/nine-feedback.nsys-rep

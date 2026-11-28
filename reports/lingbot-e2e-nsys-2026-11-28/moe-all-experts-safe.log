@@ -1,0 +1,381 @@
+Overwriting feature type 'VideoFrame' (VideoFrame -> VideoFrame)
+{
+  "status": "completed",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "torch": "2.9.0+cu128",
+  "shape": {
+    "experts": 32,
+    "tokens": 51,
+    "hidden": 768,
+    "intermediate": 512,
+    "topk": 4,
+    "dtype": "bfloat16"
+  },
+  "seed": 971,
+  "warmup_per_mode": 3,
+  "timing": {
+    "forward": {
+      "against_routed": {
+        "routed_eager": {
+          "n": 10,
+          "p50_ms": 6.929330062121153,
+          "p95_ms": 7.901937188580631,
+          "samples_ms": [
+            7.167634088546038,
+            7.027948275208473,
+            7.169956807047129,
+            7.268886081874371,
+            6.770470645278692,
+            6.8307118490338326,
+            6.672760937362909,
+            8.419888094067574,
+            6.763139273971319,
+            6.749821361154318
+          ]
+        },
+        "all_experts_prevalidated": {
+          "n": 10,
+          "p50_ms": 0.29811542481184006,
+          "p95_ms": 0.32440877985209227,
+          "samples_ms": [
+            0.29714079573750496,
+            0.3134380094707012,
+            0.3072521649301052,
+            0.27569616213440895,
+            0.29909005388617516,
+            0.2764738164842129,
+            0.3150962293148041,
+            0.2734200097620487,
+            0.3320281393826008,
+            0.28358399868011475
+          ]
+        }
+      },
+      "validation_cost": {
+        "all_experts_prevalidated": {
+          "n": 10,
+          "p50_ms": 0.2793273888528347,
+          "p95_ms": 0.29301850590854883,
+          "samples_ms": [
+            0.29564183205366135,
+            0.28981221839785576,
+            0.27020182460546494,
+            0.28538377955555916,
+            0.26532309129834175,
+            0.2870280295610428,
+            0.2652169205248356,
+            0.2870350144803524,
+            0.26965420693159103,
+            0.27327099815011024
+          ]
+        },
+        "all_experts_checked": {
+          "n": 10,
+          "p50_ms": 0.7111500017344952,
+          "p95_ms": 0.7392460014671087,
+          "samples_ms": [
+            0.7523540407419205,
+            0.7076449692249298,
+            0.7044156081974506,
+            0.7060952484607697,
+            0.7109520956873894,
+            0.702946912497282,
+            0.711347907781601,
+            0.7232250645756721,
+            0.7122079841792583,
+            0.7206341251730919
+          ]
+        }
+      }
+    },
+    "vjp": {
+      "against_routed": {
+        "routed_eager": {
+          "n": 10,
+          "p50_ms": 17.23796990700066,
+          "p95_ms": 17.73792919702828,
+          "samples_ms": [
+            17.18598883599043,
+            16.67290460318327,
+            17.86030875518918,
+            17.289950978010893,
+            17.58835418149829,
+            17.29616615921259,
+            17.474018968641758,
+            17.14211516082287,
+            17.021643929183483,
+            16.895990818738937
+          ]
+        },
+        "all_experts_prevalidated": {
+          "n": 10,
+          "p50_ms": 0.9101286996155977,
+          "p95_ms": 1.0425972752273083,
+          "samples_ms": [
+            1.0020188055932522,
+            0.8734450675547123,
+            1.0469667613506317,
+            0.8838856592774391,
+            1.0372567921876907,
+            0.8729011751711369,
+            1.034627202898264,
+            0.8777529001235962,
+            0.9363717399537563,
+            0.8060326799750328
+          ]
+        }
+      },
+      "validation_cost": {
+        "all_experts_prevalidated": {
+          "n": 10,
+          "p50_ms": 0.7375606801360846,
+          "p95_ms": 0.8391284383833407,
+          "samples_ms": [
+            0.9039607830345631,
+            0.7517789490520954,
+            0.739281065762043,
+            0.7428210228681564,
+            0.7261908613145351,
+            0.7076538167893887,
+            0.7347390055656433,
+            0.7358402945101261,
+            0.759888906031847,
+            0.7271463982760906
+          ]
+        },
+        "all_experts_checked": {
+          "n": 10,
+          "p50_ms": 1.1407244019210339,
+          "p95_ms": 1.1991237988695502,
+          "samples_ms": [
+            1.2340648099780083,
+            1.1454648338258266,
+            1.1402610689401627,
+            1.1469097808003426,
+            1.1283289641141891,
+            1.113255973905325,
+            1.1564181186258793,
+            1.1147409677505493,
+            1.141187734901905,
+            1.1104298755526543
+          ]
+        }
+      }
+    },
+    "hvp": {
+      "against_routed": {
+        "routed_eager": {
+          "n": 10,
+          "p50_ms": 34.942248137667775,
+          "p95_ms": 36.88077540136874,
+          "samples_ms": [
+            35.9841869212687,
+            34.380896016955376,
+            37.38952800631523,
+            34.79646611958742,
+            34.95066100731492,
+            34.74585385993123,
+            35.88392399251461,
+            36.25896666198969,
+            34.93383526802063,
+            34.3660362996161
+          ]
+        },
+        "all_experts_prevalidated": {
+          "n": 10,
+          "p50_ms": 1.8081204034388065,
+          "p95_ms": 1.9361212383955717,
+          "samples_ms": [
+            1.867908053100109,
+            1.7119580879807472,
+            1.9271639175713062,
+            1.7156200483441353,
+            1.943449955433607,
+            1.6768439672887325,
+            1.9127298146486282,
+            1.695391722023487,
+            1.8806341104209423,
+            1.748332753777504
+          ]
+        }
+      },
+      "validation_cost": {
+        "all_experts_prevalidated": {
+          "n": 10,
+          "p50_ms": 1.5638705808669329,
+          "p95_ms": 1.6657083062455058,
+          "samples_ms": [
+            1.7133839428424835,
+            1.6074380837380886,
+            1.599868293851614,
+            1.569380983710289,
+            1.563031692057848,
+            1.5409779734909534,
+            1.5545007772743702,
+            1.55309634283185,
+            1.5638372860848904,
+            1.5639038756489754
+          ]
+        },
+        "all_experts_checked": {
+          "n": 10,
+          "p50_ms": 1.9577497150748968,
+          "p95_ms": 2.2241589613258834,
+          "samples_ms": [
+            2.37989891320467,
+            2.0028636790812016,
+            1.9612000323832035,
+            1.9396878778934479,
+            1.9368338398635387,
+            1.9461042247712612,
+            2.033810131251812,
+            1.9542993977665901,
+            1.9853785634040833,
+            1.922984141856432
+          ]
+        }
+      }
+    }
+  },
+  "memory": {
+    "forward": {
+      "routed_eager": {
+        "baseline_allocated_bytes": 93339136,
+        "peak_allocated_bytes": 93763584,
+        "peak_delta_bytes": 424448
+      },
+      "all_experts_prevalidated": {
+        "baseline_allocated_bytes": 93339136,
+        "peak_allocated_bytes": 109262848,
+        "peak_delta_bytes": 15923712
+      },
+      "all_experts_checked": {
+        "baseline_allocated_bytes": 93339136,
+        "peak_allocated_bytes": 156254720,
+        "peak_delta_bytes": 62915584
+      }
+    },
+    "vjp": {
+      "routed_eager": {
+        "baseline_allocated_bytes": 93417984,
+        "peak_allocated_bytes": 95461376,
+        "peak_delta_bytes": 2043392
+      },
+      "all_experts_prevalidated": {
+        "baseline_allocated_bytes": 93417984,
+        "peak_allocated_bytes": 112733184,
+        "peak_delta_bytes": 19315200
+      },
+      "all_experts_checked": {
+        "baseline_allocated_bytes": 93417984,
+        "peak_allocated_bytes": 156333568,
+        "peak_delta_bytes": 62915584
+      }
+    },
+    "hvp": {
+      "routed_eager": {
+        "baseline_allocated_bytes": 95171584,
+        "peak_allocated_bytes": 99226624,
+        "peak_delta_bytes": 4055040
+      },
+      "all_experts_prevalidated": {
+        "baseline_allocated_bytes": 95171584,
+        "peak_allocated_bytes": 124531200,
+        "peak_delta_bytes": 29359616
+      },
+      "all_experts_checked": {
+        "baseline_allocated_bytes": 95171584,
+        "peak_allocated_bytes": 158087168,
+        "peak_delta_bytes": 62915584
+      }
+    }
+  },
+  "numerical": {
+    "forward": {
+      "max_abs": 0.0001220703125,
+      "relative_l2": 0.0003764208748559418,
+      "reference_l2": 1.849686622619629,
+      "finite": true
+    },
+    "vjp": {
+      "output": {
+        "max_abs": 0.0001220703125,
+        "relative_l2": 0.0003764208748559418,
+        "reference_l2": 1.849686622619629,
+        "finite": true
+      },
+      "hidden_vjp": {
+        "max_abs": 0.0001220703125,
+        "relative_l2": 0.002871409456935759,
+        "reference_l2": 1.0452221632003784,
+        "finite": true
+      },
+      "gate_vjp": {
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "reference_l2": 1.3307394981384277,
+        "finite": true
+      }
+    },
+    "hvp": {
+      "output": {
+        "max_abs": 0.0001220703125,
+        "relative_l2": 0.0003764208748559418,
+        "reference_l2": 1.849686622619629,
+        "finite": true
+      },
+      "hidden_vjp": {
+        "max_abs": 0.0001220703125,
+        "relative_l2": 0.0029151231417928825,
+        "reference_l2": 1.0451782941818237,
+        "finite": true
+      },
+      "gate_vjp": {
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "reference_l2": 1.3307394981384277,
+        "finite": true
+      },
+      "hidden_hvp": {
+        "max_abs": 0.00048828125,
+        "relative_l2": 0.0030039107568960778,
+        "reference_l2": 4.662299633026123,
+        "finite": true
+      },
+      "gate_hvp": {
+        "max_abs": 0.0009765625,
+        "relative_l2": 0.00024981490123859987,
+        "reference_l2": 3.939566135406494,
+        "finite": true
+      }
+    }
+  },
+  "safety_checks": {
+    "nan_query": {
+      "matching_finite_pattern": true,
+      "other_rows_finite": true,
+      "other_rows_max_abs": 0.0001220703125
+    },
+    "inf_query": {
+      "matching_finite_pattern": true,
+      "other_rows_finite": true,
+      "other_rows_max_abs": 0.0001220703125
+    },
+    "huge_query": {
+      "matching_finite_pattern": true,
+      "other_rows_finite": true,
+      "other_rows_max_abs": 0.0001220703125
+    },
+    "unselected_nan_weight_rejected": true,
+    "reference_other_query_gradients_finite": true,
+    "candidate_other_query_gradients_finite": true
+  },
+  "limitations": [
+    "random synthetic single block; frozen expert weights; not full model",
+    "all-expert GEMM does ~E/K more expert multiplies and is not a sparse kernel",
+    "prevalidated path excludes one-time validation and is safe only while all checked expert weights stay immutable and finite",
+    "BF16 cast gradients are PyTorch autograd surrogates, not finite differences of rounding",
+    "no pretrained quality or real robot validation; no network-level speed claim",
+    "kernel launch/service times may overlap; separate profiler analysis required"
+  ]
+}

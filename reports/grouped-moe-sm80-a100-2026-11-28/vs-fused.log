@@ -1,0 +1,120 @@
+Overwriting feature type 'VideoFrame' (VideoFrame -> VideoFrame)
+[WARNING][lingbotvla.distributed.parallel_state:130] 11/28/2026 13:00:35 >> Parallel state has not been initialized. returning default Single-process state.
+seed 971 {"seed": 971, "grouped_vs_fused_forward": {"max_abs": 6.103515625e-05, "relative_l2": 3.3254367735935375e-05, "finite": true}, "grouped_vs_fused_hidden_vjp": {"max_abs": 0.00018310546875, "relative_l2": 0.004965881817042828, "finite": true}, "grouped_vs_fused_gate_vjp": {"max_abs": 0.0001220703125, "relative_l2": 9.173108992399648e-05, "finite": true}, "grouped_vs_eager_forward": {"max_abs": 0.0, "relative_l2": 0.0, "finite": true}, "grouped_vs_eager_hidden_vjp": {"max_abs": 0.0001220703125, "relative_l2": 0.003381019691005349, "finite": true}, "grouped_vs_eager_gate_vjp": {"max_abs": 0.0, "relative_l2": 0.0, "finite": true}, "native_fused_hvp_supported": false, "native_fused_hvp_error": "RuntimeError: first gradients do not retain a differentiable graph", "grouped_hvp_supported": true, "eager_hvp_supported": true, "grouped_vs_eager_hidden_hvp": {"max_abs": 0.0009765625, "relative_l2": 0.0030126459896564484, "finite": true}, "grouped_vs_eager_gate_hvp": {"max_abs": 0.0, "relative_l2": 0.0, "finite": true}}
+seed 1729 {"seed": 1729, "grouped_vs_fused_forward": {"max_abs": 3.0517578125e-05, "relative_l2": 1.9087010514340363e-05, "finite": true}, "grouped_vs_fused_hidden_vjp": {"max_abs": 0.00012969970703125, "relative_l2": 0.004931235685944557, "finite": true}, "grouped_vs_fused_gate_vjp": {"max_abs": 0.0, "relative_l2": 0.0, "finite": true}, "grouped_vs_eager_forward": {"max_abs": 0.0, "relative_l2": 0.0, "finite": true}, "grouped_vs_eager_hidden_vjp": {"max_abs": 0.0001220703125, "relative_l2": 0.0034434518311172724, "finite": true}, "grouped_vs_eager_gate_vjp": {"max_abs": 0.0, "relative_l2": 0.0, "finite": true}, "native_fused_hvp_supported": false, "native_fused_hvp_error": "RuntimeError: first gradients do not retain a differentiable graph", "grouped_hvp_supported": true, "eager_hvp_supported": true, "grouped_vs_eager_hidden_hvp": {"max_abs": 0.0009765625, "relative_l2": 0.003328881459310651, "finite": true}, "grouped_vs_eager_gate_hvp": {"max_abs": 0.0, "relative_l2": 0.0, "finite": true}}
+{
+  "status": "ok",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "torch": "2.9.0+cu128",
+  "shape": {
+    "experts": 32,
+    "tokens": 51,
+    "d": 768,
+    "h": 512,
+    "topk": 4,
+    "dtype": "bfloat16"
+  },
+  "scope": "single MoE synthetic fixed routing and frozen expert weights; no robot or training",
+  "limitations": [
+    "one random VJP/HVP direction per seed",
+    "BF16 backward is autograd rounding surrogate, not finite-difference derivative",
+    "native fused first gradient does not retain a usable graph in this environment",
+    "no claim of full LingBot equivalence"
+  ],
+  "results": [
+    {
+      "seed": 971,
+      "grouped_vs_fused_forward": {
+        "max_abs": 6.103515625e-05,
+        "relative_l2": 3.3254367735935375e-05,
+        "finite": true
+      },
+      "grouped_vs_fused_hidden_vjp": {
+        "max_abs": 0.00018310546875,
+        "relative_l2": 0.004965881817042828,
+        "finite": true
+      },
+      "grouped_vs_fused_gate_vjp": {
+        "max_abs": 0.0001220703125,
+        "relative_l2": 9.173108992399648e-05,
+        "finite": true
+      },
+      "grouped_vs_eager_forward": {
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "finite": true
+      },
+      "grouped_vs_eager_hidden_vjp": {
+        "max_abs": 0.0001220703125,
+        "relative_l2": 0.003381019691005349,
+        "finite": true
+      },
+      "grouped_vs_eager_gate_vjp": {
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "finite": true
+      },
+      "native_fused_hvp_supported": false,
+      "native_fused_hvp_error": "RuntimeError: first gradients do not retain a differentiable graph",
+      "grouped_hvp_supported": true,
+      "eager_hvp_supported": true,
+      "grouped_vs_eager_hidden_hvp": {
+        "max_abs": 0.0009765625,
+        "relative_l2": 0.0030126459896564484,
+        "finite": true
+      },
+      "grouped_vs_eager_gate_hvp": {
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "finite": true
+      }
+    },
+    {
+      "seed": 1729,
+      "grouped_vs_fused_forward": {
+        "max_abs": 3.0517578125e-05,
+        "relative_l2": 1.9087010514340363e-05,
+        "finite": true
+      },
+      "grouped_vs_fused_hidden_vjp": {
+        "max_abs": 0.00012969970703125,
+        "relative_l2": 0.004931235685944557,
+        "finite": true
+      },
+      "grouped_vs_fused_gate_vjp": {
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "finite": true
+      },
+      "grouped_vs_eager_forward": {
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "finite": true
+      },
+      "grouped_vs_eager_hidden_vjp": {
+        "max_abs": 0.0001220703125,
+        "relative_l2": 0.0034434518311172724,
+        "finite": true
+      },
+      "grouped_vs_eager_gate_vjp": {
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "finite": true
+      },
+      "native_fused_hvp_supported": false,
+      "native_fused_hvp_error": "RuntimeError: first gradients do not retain a differentiable graph",
+      "grouped_hvp_supported": true,
+      "eager_hvp_supported": true,
+      "grouped_vs_eager_hidden_hvp": {
+        "max_abs": 0.0009765625,
+        "relative_l2": 0.003328881459310651,
+        "finite": true
+      },
+      "grouped_vs_eager_gate_hvp": {
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "finite": true
+      }
+    }
+  ]
+}

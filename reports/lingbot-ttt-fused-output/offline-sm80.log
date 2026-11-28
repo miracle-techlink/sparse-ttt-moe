@@ -1,0 +1,4 @@
+parsed (2, 5, 4, 2, 7, 11, 'int64', 'float32', 0, (8, 0)) PrimFunc
+cuda compiled (2, 5, 4, 2, 7, 11, 'int64', 'float32', 0, (8, 0))
+parsed (1, 51, 32, 4, 128, 256, 'int64', 'bfloat16', 0, (8, 0)) PrimFunc
+cuda compiled (1, 51, 32, 4, 128, 256, 'int64', 'bfloat16', 0, (8, 0))

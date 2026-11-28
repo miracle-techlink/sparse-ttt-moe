@@ -1,0 +1,20 @@
+parsed (2, 3, 4, 2, 3, 4) _hidden PrimFunc
+compiled (2, 3, 4, 2, 3, 4) _hidden
+parsed (2, 3, 4, 2, 3, 4) _slot PrimFunc
+compiled (2, 3, 4, 2, 3, 4) _slot
+parsed (2, 3, 4, 2, 3, 4) _residual PrimFunc
+compiled (2, 3, 4, 2, 3, 4) _residual
+parsed (2, 3, 4, 2, 3, 4) _gradh PrimFunc
+compiled (2, 3, 4, 2, 3, 4) _gradh
+parsed (2, 3, 4, 2, 3, 4) _update PrimFunc
+compiled (2, 3, 4, 2, 3, 4) _update
+parsed (1, 51, 32, 4, 128, 256) _hidden PrimFunc
+compiled (1, 51, 32, 4, 128, 256) _hidden
+parsed (1, 51, 32, 4, 128, 256) _slot PrimFunc
+compiled (1, 51, 32, 4, 128, 256) _slot
+parsed (1, 51, 32, 4, 128, 256) _residual PrimFunc
+compiled (1, 51, 32, 4, 128, 256) _residual
+parsed (1, 51, 32, 4, 128, 256) _gradh PrimFunc
+compiled (1, 51, 32, 4, 128, 256) _gradh
+parsed (1, 51, 32, 4, 128, 256) _update PrimFunc
+compiled (1, 51, 32, 4, 128, 256) _update

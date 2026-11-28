@@ -1,0 +1,42 @@
+{
+  "source": "reports/lingbot-vla2-ttt-nsys-2026-11-27/ttt.sqlite",
+  "sections": {
+    "ttt_route": {
+      "calls": 180,
+      "cuda_launches": 1800,
+      "cuda_synchronizes": 0,
+      "gpu_kernels": 1800,
+      "host_range_p50_ms": 0.219082,
+      "gpu_kernel_service_ms_sum": 8.41979
+    },
+    "ttt_up_projection_and_add": {
+      "calls": 180,
+      "cuda_launches": 720,
+      "cuda_synchronizes": 0,
+      "gpu_kernels": 720,
+      "host_range_p50_ms": 0.11284649999999999,
+      "gpu_kernel_service_ms_sum": 2.355805
+    },
+    "ttt_direct_bank_read": {
+      "calls": 180,
+      "cuda_launches": 540,
+      "cuda_synchronizes": 0,
+      "gpu_kernels": 540,
+      "host_range_p50_ms": 0.1390315,
+      "gpu_kernel_service_ms_sum": 7.566194
+    },
+    "ttt_down_projection": {
+      "calls": 180,
+      "cuda_launches": 180,
+      "cuda_synchronizes": 0,
+      "gpu_kernels": 180,
+      "host_range_p50_ms": 0.0400745,
+      "gpu_kernel_service_ms_sum": 1.517373
+    }
+  },
+  "limitations": [
+    "NVTX-instrumented hooks force a graph break; no performance claims from these timings",
+    "GPU kernels assigned by launch API time, not GPU completion; service sums may overlap",
+    "CPU ranges include enqueue and synchronization, do not add them to kernel service times"
+  ]
+}

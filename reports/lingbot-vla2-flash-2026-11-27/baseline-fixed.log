@@ -1,0 +1,433 @@
+Overwriting feature type 'VideoFrame' (VideoFrame -> VideoFrame)
+[INFO][lingbotvla.models.vla.lingbot_vla.qwen3vl_in_vla:114] 11/27/2026 02:43:03 >> apply Qwen3-VL Lingbot patch
+loading model from: /mnt/oss/liuyue/LingBotVLA_10000step_20260920/final_checkpoint/global_step_10000/hf_ckpt
+✅ Merged Qwen3-VL text: num_hidden_layers = 36
+✅ Merged Qwen3-VL text: tie_word_embeddings = True
+✅ Merged Qwen3-VL text: intermediate_size = 9728
+✅ Merged Qwen3-VL text: num_key_value_heads = 8
+✅ Merged Qwen3-VL text: rope_theta = 5000000
+✅ Merged Qwen3-VL text: num_attention_heads = 32
+✅ Merged Qwen3-VL text: rms_norm_eps = 1e-06
+✅ Merged Qwen3-VL text: vocab_size = 151936
+✅ Merged Qwen3-VL text: hidden_act = silu
+✅ Merged Qwen3-VL text: hidden_size = 2560
+✅ Merged Qwen3-VL text: max_position_embeddings = 262144
+Initializing model ... 
+=====Action Expert V2 init 36 Layers, hidden=768, q_heads=32, kv_heads=8, head_dim=128.=====
+You are attempting to use Flash Attention 2 without specifying a torch dtype. This might lead to unexpected behaviour
+=====Using Eager Attn=====
+/home/liuyue/miniconda3/envs/robottt/lib/python3.12/site-packages/torch/__init__.py:1617: UserWarning: Please use the new API settings to control TF32 behavior, such as torch.backends.cudnn.conv.fp32_precision = 'tf32' or torch.backends.cuda.matmul.fp32_precision = 'ieee'. Old settings, e.g, torch.backends.cuda.matmul.allow_tf32 = True, torch.backends.cudnn.allow_tf32 = True, allowTF32CuDNN() and allowTF32CuBLAS() will be deprecated after Pytorch 2.9. Please see https://pytorch.org/docs/main/notes/cuda.html#tensorfloat-32-tf32-on-ampere-and-later-devices (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:80.)
+  _C._set_float32_matmul_precision(precision)
+  0%|          | 0/3 [00:00<?, ?it/s]100%|██████████| 3/3 [00:00<00:00, 87.05it/s]
+Model initialized ... 
+W1127 02:44:06.694000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_1] Backend compiler exception
+W1127 02:44:06.694000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_1]   Explanation: Backend compiler `inductor` failed with aten._local_scalar_dense.default
+W1127 02:44:06.694000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 02:44:06.694000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     While executing %item : [num_users=8] = call_method[target=item](args = (%getitem,), kwargs = {})
+W1127 02:44:06.694000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Original traceback:
+W1127 02:44:06.694000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_1]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 238, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 02:44:06.694000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_1]         split_sizes = (image_grid_thw.prod(-1) // self.qwenvl.visual.spatial_merge_size**2).tolist()
+W1127 02:44:06.694000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 02:44:06.694000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Use tlparse to see full graph. (https://github.com/pytorch/tlparse?tab=readme-ov-file#tlparse-parse-structured-pt2-logs). Adding a graph break.
+W1127 02:44:06.694000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_1]   Hint: Report an issue to the backend compiler repo.
+W1127 02:44:06.694000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 02:44:06.694000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_1]   Developer debug context: Backend: inductor
+W1127 02:44:06.694000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Exception:aten._local_scalar_dense.default
+W1127 02:44:06.694000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 02:44:06.694000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     While executing %item : [num_users=8] = call_method[target=item](args = (%getitem,), kwargs = {})
+W1127 02:44:06.694000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Original traceback:
+W1127 02:44:06.694000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_1]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 238, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 02:44:06.694000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_1]         split_sizes = (image_grid_thw.prod(-1) // self.qwenvl.visual.spatial_merge_size**2).tolist()
+W1127 02:44:06.694000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 02:44:06.694000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Use tlparse to see full graph. (https://github.com/pytorch/tlparse?tab=readme-ov-file#tlparse-parse-structured-pt2-logs)
+W1127 02:44:06.694000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Traceback:
+W1127 02:44:06.694000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_1]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 244, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 02:44:06.694000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_1]         image_embeds = torch.stack(image_chunks, dim=0)
+W1127 02:44:06.694000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 02:44:06.694000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 02:44:06.694000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_1]  For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0219.html
+W1127 02:44:06.777000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_2] Backend compiler exception
+W1127 02:44:06.777000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_2]   Explanation: Backend compiler `inductor` failed with aten._local_scalar_dense.default
+W1127 02:44:06.777000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 02:44:06.777000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     While executing %item : [num_users=8] = call_method[target=item](args = (%getitem,), kwargs = {})
+W1127 02:44:06.777000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Original traceback:
+W1127 02:44:06.777000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_2]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 238, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 02:44:06.777000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_2]         split_sizes = (image_grid_thw.prod(-1) // self.qwenvl.visual.spatial_merge_size**2).tolist()
+W1127 02:44:06.777000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 02:44:06.777000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Use tlparse to see full graph. (https://github.com/pytorch/tlparse?tab=readme-ov-file#tlparse-parse-structured-pt2-logs). Adding a graph break.
+W1127 02:44:06.777000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_2]   Hint: Report an issue to the backend compiler repo.
+W1127 02:44:06.777000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 02:44:06.777000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_2]   Developer debug context: Backend: inductor
+W1127 02:44:06.777000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Exception:aten._local_scalar_dense.default
+W1127 02:44:06.777000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 02:44:06.777000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     While executing %item : [num_users=8] = call_method[target=item](args = (%getitem,), kwargs = {})
+W1127 02:44:06.777000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Original traceback:
+W1127 02:44:06.777000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_2]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 238, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 02:44:06.777000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_2]         split_sizes = (image_grid_thw.prod(-1) // self.qwenvl.visual.spatial_merge_size**2).tolist()
+W1127 02:44:06.777000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 02:44:06.777000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Use tlparse to see full graph. (https://github.com/pytorch/tlparse?tab=readme-ov-file#tlparse-parse-structured-pt2-logs)
+W1127 02:44:06.777000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Traceback:
+W1127 02:44:06.777000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_2]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 244, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 02:44:06.777000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_2]         image_embeds = torch.stack(image_chunks, dim=0)
+W1127 02:44:06.777000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 02:44:06.777000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 02:44:06.777000 2970830 site-packages/torch/_dynamo/exc.py:593] [8/0_2]  For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0219.html
+V1127 02:44:08.450000 2970830 site-packages/torch/_dynamo/guards.py:4181] [19/1] [__recompiles] Recompiling function __call__ in /home/liuyue/miniconda3/envs/robottt/lib/python3.12/site-packages/transformers/modeling_layers.py:60
+V1127 02:44:08.450000 2970830 site-packages/torch/_dynamo/guards.py:4181] [19/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 02:44:08.450000 2970830 site-packages/torch/_dynamo/guards.py:4181] [19/1] [__recompiles]     - 19/0: len(args) == 1                                           # return super().__call__(*args, **kwargs)  # transformers/modeling_layers.py:94 in __call__
+V1127 02:44:08.691000 2970830 site-packages/torch/_dynamo/guards.py:4181] [23/1] [__recompiles] Recompiling function _apply_deepstack in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:298
+V1127 02:44:08.691000 2970830 site-packages/torch/_dynamo/guards.py:4181] [23/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 02:44:08.691000 2970830 site-packages/torch/_dynamo/guards.py:4181] [23/1] [__recompiles]     - 23/0: layer_idx == 0                                           # and layer_idx < len(deepstack_visual_embeds)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:302 in _apply_deepstack
+V1127 02:44:11.732000 2970830 site-packages/torch/_dynamo/guards.py:4181] [23/2] [__recompiles] Recompiling function _apply_deepstack in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:298
+V1127 02:44:11.732000 2970830 site-packages/torch/_dynamo/guards.py:4181] [23/2] [__recompiles]     triggered by the following guard failure(s):
+V1127 02:44:11.732000 2970830 site-packages/torch/_dynamo/guards.py:4181] [23/2] [__recompiles]     - 23/1: layer_idx == 1  # deepstack_visual_embeds[layer_idx],  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:307 in _apply_deepstack (_dynamo/variables/lists.py:126 in getitem_const)
+V1127 02:44:11.732000 2970830 site-packages/torch/_dynamo/guards.py:4181] [23/2] [__recompiles]     - 23/0: layer_idx == 0                                           # and layer_idx < len(deepstack_visual_embeds)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:302 in _apply_deepstack
+V1127 02:44:11.823000 2970830 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles] Recompiling function _apply_deepstack in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:298
+V1127 02:44:11.823000 2970830 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles]     triggered by the following guard failure(s):
+V1127 02:44:11.823000 2970830 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles]     - 23/2: layer_idx == 2  # deepstack_visual_embeds[layer_idx],  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:307 in _apply_deepstack (_dynamo/variables/lists.py:126 in getitem_const)
+V1127 02:44:11.823000 2970830 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles]     - 23/1: layer_idx == 1  # deepstack_visual_embeds[layer_idx],  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:307 in _apply_deepstack (_dynamo/variables/lists.py:126 in getitem_const)
+V1127 02:44:11.823000 2970830 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles]     - 23/0: layer_idx == 0                                           # and layer_idx < len(deepstack_visual_embeds)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:302 in _apply_deepstack
+V1127 02:44:29.489000 2970830 site-packages/torch/_dynamo/guards.py:4181] [30/1] [__recompiles] Recompiling function predict_velocity in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:1004
+V1127 02:44:29.489000 2970830 site-packages/torch/_dynamo/guards.py:4181] [30/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 02:44:29.489000 2970830 site-packages/torch/_dynamo/guards.py:4181] [30/1] [__recompiles]     - 30/0: self._modules['qwenvl_with_expert']._orig_mod._modules['qwen_expert']._modules['model']._modules['layers']._modules['0']._modules['mlp']._modules['experts']._robby_moe_workspace is None  # if self._robby_moe_workspace is None or self._robby_moe_workspace_key != key:  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/qwen2_action_expert.py:164 in _get_robby_moe_workspace
+V1127 02:44:40.027000 2970830 site-packages/torch/_dynamo/guards.py:4181] [28/1] [__recompiles] Recompiling function torch_dynamo_resume_in_sample_actions_at_959 in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:959
+V1127 02:44:40.027000 2970830 site-packages/torch/_dynamo/guards.py:4181] [28/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 02:44:40.027000 2970830 site-packages/torch/_dynamo/guards.py:4181] [28/1] [__recompiles]     - 28/0: self._compiled_predict_velocity is None                  # predict_velocity_fn = getattr(self, "_compiled_predict_velocity", None)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:977 in torch_dynamo_resume_in_sample_actions_at_959
+model_sample 1/30: 252.753 ms
+model_sample 2/30: 263.159 ms
+model_sample 3/30: 261.349 ms
+model_sample 4/30: 267.928 ms
+model_sample 5/30: 272.380 ms
+model_sample 6/30: 261.529 ms
+model_sample 7/30: 262.111 ms
+model_sample 8/30: 271.439 ms
+model_sample 9/30: 257.380 ms
+model_sample 10/30: 269.396 ms
+model_sample 11/30: 249.088 ms
+model_sample 12/30: 249.980 ms
+model_sample 13/30: 244.439 ms
+model_sample 14/30: 243.226 ms
+model_sample 15/30: 250.478 ms
+model_sample 16/30: 270.618 ms
+model_sample 17/30: 237.748 ms
+model_sample 18/30: 237.920 ms
+model_sample 19/30: 244.431 ms
+model_sample 20/30: 236.419 ms
+model_sample 21/30: 234.711 ms
+model_sample 22/30: 235.989 ms
+model_sample 23/30: 239.709 ms
+model_sample 24/30: 237.556 ms
+model_sample 25/30: 244.146 ms
+model_sample 26/30: 258.913 ms
+model_sample 27/30: 265.349 ms
+model_sample 28/30: 245.648 ms
+model_sample 29/30: 234.644 ms
+model_sample 30/30: 233.488 ms
+pipeline 1: 240.795 ms warmup=True stats_delta={}
+pipeline 2: 252.322 ms warmup=True stats_delta={}
+pipeline 3: 252.761 ms warmup=False stats_delta={}
+pipeline 4: 255.987 ms warmup=False stats_delta={}
+pipeline 5: 252.407 ms warmup=False stats_delta={}
+pipeline 6: 248.323 ms warmup=False stats_delta={}
+pipeline 7: 247.212 ms warmup=False stats_delta={}
+{
+  "status": "ok",
+  "checkpoint": "/mnt/oss/liuyue/LingBotVLA_10000step_20260920/final_checkpoint/global_step_10000/hf_ckpt",
+  "plugin": null,
+  "plugin_args": {},
+  "configured_attention": {
+    "root": "flash_attention_2",
+    "text": "flash_attention_2",
+    "vision": "flash_attention_2",
+    "joint": "eager"
+  },
+  "compile_requested": true,
+  "compile_details": {
+    "entrypoint": "server.sample_actions_fn",
+    "entrypoint_wrapped": true,
+    "joint_optimized_module": true,
+    "predict_velocity_requested": true,
+    "predict_velocity_compiled_object_created": true,
+    "dynamo_suppress_errors": false,
+    "dynamo_graph_break_counts_processwide": {
+      "Skip inlining `torch.compiler.disable()`d function\n  Explanation: Skip inlining function <function preprcess_grid_thw at 0x7f16bdb01080> since it was wrapped with `torch.compiler.disable` (reason: None)\n  Hint: Remove the `torch.compiler.disable` call\n\n  Developer debug context: <function preprcess_grid_thw at 0x7f16bdb01080>\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0099.html": 5,
+      "Data dependent operator\n  Explanation: Operator `aten._local_scalar_dense.default` has a non-Tensor output whose value is dependent on the data of Tensor inputs.\n  Hint: Enable tracing of data-dependent output operators with `torch._dynamo.config.capture_scalar_outputs = True`\n\n  Developer debug context: aten._local_scalar_dense.default\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0033.html": 1,
+      "Could not guard on data-dependent expression Eq(u1, u0) (unhinted: Eq(u1, u0)).  (Size-like symbols: u1, u0)\n\nconsider using data-dependent friendly APIs such as guard_or_false, guard_or_true and statically_known_trueCaused by: image_embeds = torch.stack(image_chunks, dim=0)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:244 in torch_dynamo_resume_in_get_image_features_at_228 (_refs/__init__.py:4024 in _check_stack_inputs)\nFor more information, run with TORCH_LOGS=\"dynamic\"\nFor extended logs when we create symbols, also add TORCHDYNAMO_EXTENDED_DEBUG_CREATE_SYMBOL=\"u1,u0\"\nIf you suspect the guard was triggered from C++, add TORCHDYNAMO_EXTENDED_DEBUG_CPP=1\nFor more debugging help, see https://docs.google.com/document/d/1HSuTTVvYH1pTew89Rtpeu84Ht3nQEFTYhAX3Ypa_xJs/edit?usp=sharing\n\nUser Stack (most recent call last):\n  (snipped, see stack below for prefix)\n  File \"/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py\", line 244, in torch_dynamo_resume_in_get_image_features_at_228\n    image_embeds = torch.stack(image_chunks, dim=0)\n\nFor C++ stack trace, run with TORCHDYNAMO_EXTENDED_DEBUG_CPP=1\nFor more information about this error, see: https://pytorch.org/docs/main/generated/exportdb/index.html#constrain-as-size-example": 1,
+      "Dynamic shape operator\n  Explanation: Operator `aten.nonzero.default`'s output shape depends on input Tensor data.\n  Hint: Enable tracing of dynamic shape operators with `torch._dynamo.config.capture_dynamic_output_shape_ops = True`\n\n  Developer debug context: aten.nonzero.default\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0036.html": 8
+    },
+    "dynamo_stats_processwide": {
+      "calls_captured": 12374,
+      "unique_graphs": 21
+    }
+  },
+  "vision_patch": "linear",
+  "moe_implementation_modes": [
+    "fused"
+  ],
+  "robby_available": true,
+  "robby_fallback_forbidden": true,
+  "flow_steps": 10,
+  "batch": 1,
+  "images": 3,
+  "image_size": 224,
+  "image_mode": "zeros",
+  "prompt": "pick up the object",
+  "lang_tokens": 4,
+  "pixel_shape": [
+    1,
+    3,
+    256,
+    1536
+  ],
+  "state_shape": [
+    1,
+    55
+  ],
+  "action_shape": [
+    1,
+    50,
+    55
+  ],
+  "image_sha256": "b71d4ced2797a1c29f5ea886ab72f02ac8e4be1b2f2da685126b5add072dc1cb",
+  "noise_sha256": "fa619df66c1ddef8dcf8cdb887f18e138a6bb281ec2c7b02438d57dd279e56a2",
+  "seed": 2026,
+  "torch": "2.9.0+cu128",
+  "cuda_runtime": "12.8",
+  "cudnn": 91002,
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "model_load_s": 58.651605960913,
+  "cold_model_ms": 37703.126050997525,
+  "warmup_ms": [
+    370.0470640324056,
+    251.7688712105155,
+    277.8650070540607,
+    256.3278297893703,
+    255.72579307481647
+  ],
+  "warm_model": {
+    "n": 30,
+    "p50_ms": 249.5341496542096,
+    "p95_ms": 271.0694265551865,
+    "p99_ms": 272.10678385104984,
+    "min_ms": 233.48765494301915,
+    "max_ms": 272.37960509955883,
+    "samples_ms": [
+      252.75335321202874,
+      263.15878983587027,
+      261.3489218056202,
+      267.92834093794227,
+      272.37960509955883,
+      261.52861630544066,
+      262.11097184568644,
+      271.43884217366576,
+      257.3797688819468,
+      269.3960112519562,
+      249.0884424187243,
+      249.97985688969493,
+      244.43883635103703,
+      243.22570208460093,
+      250.47773029655218,
+      270.6179185770452,
+      237.74787271395326,
+      237.9198200069368,
+      244.4311799481511,
+      236.41910403966904,
+      234.71061931923032,
+      235.98914593458176,
+      239.70876913517714,
+      237.55577811971307,
+      244.14562014862895,
+      258.9125782251358,
+      265.34946681931615,
+      245.64822297543287,
+      234.64438412338495,
+      233.48765494301915
+    ]
+  },
+  "cold_processor_and_h2d_ms": 18.06729007512331,
+  "warm_pipeline": {
+    "n": 5,
+    "p50_ms": 252.40737991407514,
+    "p95_ms": 255.34211322665215,
+    "p99_ms": 255.85824742913246,
+    "min_ms": 247.21185257658362,
+    "max_ms": 255.98728097975254,
+    "samples_ms": [
+      252.76144221425056,
+      255.98728097975254,
+      252.40737991407514,
+      248.32274997606874,
+      247.21185257658362
+    ]
+  },
+  "pipeline_warmup_ms": [
+    240.7953799702227,
+    252.32204888015985
+  ],
+  "pipeline_dynamo_delta": [
+    {
+      "iteration": 0,
+      "warmup": true,
+      "delta": {
+        "stats": {},
+        "graph_break": {}
+      }
+    },
+    {
+      "iteration": 1,
+      "warmup": true,
+      "delta": {
+        "stats": {},
+        "graph_break": {}
+      }
+    },
+    {
+      "iteration": 2,
+      "warmup": false,
+      "delta": {
+        "stats": {},
+        "graph_break": {}
+      }
+    },
+    {
+      "iteration": 3,
+      "warmup": false,
+      "delta": {
+        "stats": {},
+        "graph_break": {}
+      }
+    },
+    {
+      "iteration": 4,
+      "warmup": false,
+      "delta": {
+        "stats": {},
+        "graph_break": {}
+      }
+    },
+    {
+      "iteration": 5,
+      "warmup": false,
+      "delta": {
+        "stats": {},
+        "graph_break": {}
+      }
+    },
+    {
+      "iteration": 6,
+      "warmup": false,
+      "delta": {
+        "stats": {},
+        "graph_break": {}
+      }
+    }
+  ],
+  "pipeline_diagnostic": {
+    "processor_ms": 2.875475212931633,
+    "h2d_and_state_ms": 0.6856340914964676,
+    "model_ms": 242.36474372446537,
+    "d2h_ms": 0.05545280873775482,
+    "note": "one separately synchronized diagnostic rollout; not an additive p95 breakdown"
+  },
+  "gpu_ready_inputs_is_inference": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "pipeline_inputs_is_inference": [
+    [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  ],
+  "comparison": {
+    "max_abs": 0.03125,
+    "relative_l2": 0.003607362974435091,
+    "cosine": 0.9999937415122986,
+    "allclose": false,
+    "atol": 0.0,
+    "rtol": 0.0
+  },
+  "self_comparison": {
+    "max_abs": 0.015625,
+    "relative_l2": 0.0035856531467288733,
+    "cosine": 0.9999939799308777,
+    "bitwise_equal": false
+  },
+  "peak_allocated_bytes_during_model_samples": 13028981248,
+  "peak_reserved_bytes_during_model_samples": 13067354112,
+  "phase_sample_instrumented_ms": null,
+  "kernel_check": {
+    "cuda_event_count": 17420,
+    "matching_flash_or_fmha_kernel_names": [
+      "triton_poi_fused__flash_attn_varlen_forward__to_copy_add_cat_mul_neg_permute_slice_transpose_unbind_unsqueeze_view_1",
+      "void flash::flash_fwd_kernel<Flash_fwd_kernel_traits<64, 128, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<64, 128, 128, 4, cutlass::bfloat16_t> >, false, false, false, false, false, true, false, false>(flash::Flash_fwd_params)"
+    ],
+    "note": "Separate instrumented rollout; names must be inspected, absence is not proof without trace audit"
+  },
+  "synthetic_feedback": null,
+  "limitations": [
+    "synthetic inputs and fixed session; no robot data; optional feedback is separately timed synthetic latent target",
+    "model timing uses synchronized host wall time, excludes noise clone and reset",
+    "pipeline timing includes CPU image/token processor,H2D,model,D2H; excludes sensor, unnormalization and robot transport",
+    "single synchronized phase rollout is instrumentation-perturbed, not an additive timing decomposition",
+    "attention backend reported from configuration does not prove GPU kernels used",
+    "compile wrappers are not evidence every operation compiled; graph breaks and eager paths may remain",
+    "plugin correctness and update/causality require independent verification"
+  ]
+}

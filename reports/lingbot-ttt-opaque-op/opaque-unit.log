@@ -1,0 +1,9 @@
+test_compiled_and_eager_match_direct_and_observe_new_state (test_token_routed_op.OpaqueGpuTests.test_compiled_and_eager_match_direct_and_observe_new_state) ... ok
+test_meta_fullgraph_compilation (test_token_routed_op.OpaqueOpTests.test_meta_fullgraph_compilation) ... ok
+test_meta_shape_and_reject_bad_dimensions (test_token_routed_op.OpaqueOpTests.test_meta_shape_and_reject_bad_dimensions) ... ok
+test_requires_grad_rejected (test_token_routed_op.OpaqueOpTests.test_requires_grad_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 3.985s
+
+OK

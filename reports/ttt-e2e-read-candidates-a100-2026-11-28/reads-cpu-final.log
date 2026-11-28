@@ -1,0 +1,9 @@
+test_cross_token_unselected_overflow_does_not_contaminate (test_ttt_e2e_read_candidates.CandidateTests.test_cross_token_unselected_overflow_does_not_contaminate) ... ok
+test_dense_rejects_nonfinite_selected_state_on_cpu (test_ttt_e2e_read_candidates.CandidateTests.test_dense_rejects_nonfinite_selected_state_on_cpu) ... ok
+test_inactive_nan_bank_does_not_contaminate (test_ttt_e2e_read_candidates.CandidateTests.test_inactive_nan_bank_does_not_contaminate) ... ok
+test_values_vjp_hvp_against_gather (test_ttt_e2e_read_candidates.CandidateTests.test_values_vjp_hvp_against_gather) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.170s
+
+OK

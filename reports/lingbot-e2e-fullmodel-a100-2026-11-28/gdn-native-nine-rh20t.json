@@ -1,0 +1,337 @@
+{
+  "status": "ok",
+  "kind": "gdn_native",
+  "layers": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32
+  ],
+  "seed": 2026,
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "torch": "2.9.0+cu128",
+  "checkpoint": "/mnt/oss/liuyue/LingBotVLA_10000step_20260920/final_checkpoint/global_step_10000/hf_ckpt",
+  "dtype": "BF16 backbone, FP32 sidecar/physical head",
+  "state_elements_per_layer": 2097152,
+  "flow_steps": 10,
+  "input_scope": "RH20T frame100 real images/raw state and relabelled action, frame101 raw state; diagnostic raw-first-7 padding, one missing camera, no checkpoint normalization; action not verified executed and timestamp alignment not verified",
+  "rh20t_source": {
+    "archive": "/mnt/oss/liuyue/RoboInter-Data/Annotation_with_action_lerobotv21/lerobot_rh20t_anno/data/chunk-000.tar",
+    "member": "chunk-000/episode_000119.parquet",
+    "member_sha256": "f3da6926c48115877a6c5c95809f44452dca27d2557c34b040abf5523f84267c",
+    "nominal_hz": 10,
+    "timestamp_source": "frame_index/fps (dataset README)"
+  },
+  "feedback_valid_timesteps": 1,
+  "scope": "synthetic CPU image preprocessing excluded; frozen cached vision/language prefix for feedback; eager MoE + eager joint attention; no robot execution",
+  "numerical": {
+    "inner_loss": null,
+    "initial_feedback_wall_ms": 323.60444217920303,
+    "state_delta_norms": {
+      "0": [
+        15.011905670166016
+      ],
+      "4": [
+        13.775012016296387
+      ],
+      "8": [
+        12.61397647857666
+      ],
+      "12": [
+        11.366402626037598
+      ],
+      "16": [
+        15.293773651123047
+      ],
+      "20": [
+        13.735288619995117
+      ],
+      "24": [
+        15.069154739379883
+      ],
+      "28": [
+        11.691991806030273
+      ],
+      "32": [
+        13.092987060546875
+      ]
+    },
+    "native_gdn_write_only_ms": 66.38750806450844,
+    "outer_loss": 0.36781516671180725,
+    "meta_grad_norms": [
+      0.0005197145510464907,
+      0.00030879417317919433,
+      0.0002577640407253057,
+      0.00017624773317947984,
+      0.00015097649884410203,
+      0.00017792741709854454,
+      0.00016719727136660367,
+      0.00018328966689296067,
+      0.00019235163927078247
+    ],
+    "side_and_head_grad_norms": [
+      0.0008018756052479148,
+      0.00038110019522719085,
+      0.0001985087728826329,
+      0.00020064653654117137,
+      9.134614811046049e-05,
+      0.00020237680291756988,
+      0.00018874657689593732,
+      0.00017762489733286202,
+      0.00026984457508660853,
+      0.00013656221562996507,
+      6.717188080074266e-05,
+      5.908660023123957e-05,
+      5.1140112191205844e-05,
+      3.963640483561903e-05,
+      5.862259058631025e-05,
+      4.7029989218572155e-05,
+      4.300714863347821e-05,
+      6.51919690426439e-05,
+      0.0002699082251638174,
+      0.00011548261682037264,
+      7.136203930713236e-05,
+      6.0825561376987025e-05,
+      3.504013875499368e-05,
+      6.179790943861008e-05,
+      5.942157804383896e-05,
+      5.997243715682998e-05,
+      8.411967428401113e-05,
+      0.0001814584102248773,
+      0.00010156705684494227,
+      8.484212594339624e-05,
+      7.073117012623698e-05,
+      5.603461977443658e-05,
+      8.18756889202632e-05,
+      6.264817056944594e-05,
+      6.159848999232054e-05,
+      8.646283095004037e-05,
+      0.0004677648830693215,
+      3.589468542486429e-05,
+      0.00011240695312153548,
+      8.625727787148207e-06,
+      1.2209153283038177e-05,
+      9.368889664074231e-07,
+      3.132233177893795e-05,
+      2.403569169473485e-06,
+      0.0001773475087247789,
+      1.6867061276570894e-05,
+      3.4134125598939136e-05,
+      3.246407914048177e-06,
+      1.5352911759691779e-06,
+      1.4601755538024008e-07,
+      4.431669822224649e-06,
+      4.214845716887794e-07,
+      6.831567588960752e-05,
+      5.59601949134958e-06,
+      2.0452216631383635e-05,
+      1.6753256204538047e-06,
+      7.780688974889927e-06,
+      6.373483643073996e-07,
+      2.777914914986468e-06,
+      2.275504868975986e-07,
+      8.604973118053749e-05,
+      8.60568616189994e-06,
+      6.199951894814149e-05,
+      6.20046557742171e-06,
+      5.1143319979019e-06,
+      5.114755481372413e-07,
+      8.446904757875018e-06,
+      8.447605068795383e-07,
+      2.0864528778474778e-05,
+      1.7151803604065208e-06,
+      3.2444135285913944e-05,
+      2.667088665475603e-06,
+      2.651012891874416e-06,
+      2.1792803295284102e-07,
+      6.423476861527888e-06,
+      5.280455752654234e-07,
+      9.692954336060211e-05,
+      8.03206603450235e-06,
+      8.887234434951097e-05,
+      7.364406428678194e-06,
+      6.532205588882789e-06,
+      5.4129117188495e-07,
+      8.390215953113511e-06,
+      6.952552098482556e-07,
+      9.063051402335986e-05,
+      6.584023594768951e-06,
+      3.986334922956303e-05,
+      2.895947773140506e-06,
+      6.976697477512062e-06,
+      5.068352493253769e-07,
+      7.416394964820938e-06,
+      5.387778969634383e-07,
+      7.10495951352641e-05,
+      7.309999091376085e-06,
+      2.324568049516529e-05,
+      2.3916520603961544e-06,
+      2.5734802875376772e-06,
+      2.6477476922082133e-07,
+      1.340327344223624e-06,
+      1.3790074149255815e-07,
+      0.00013158508227206767,
+      1.2359133506834041e-05,
+      7.613515481352806e-05,
+      7.1509971348859835e-06,
+      5.9773869907076005e-06,
+      5.614263045572443e-07,
+      7.072535026964033e-06,
+      6.642881089646835e-07,
+      0.20703125,
+      0.0026092529296875,
+      0.0002574920654296875,
+      0.0021820068359375,
+      0.005706787109375,
+      0.0020904541015625,
+      0.01007080078125,
+      0.000629425048828125,
+      0.0033111572265625,
+      0.0169677734375
+    ],
+    "explicit_hvp_max_abs_errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "explicit_hvp_relative_l2_errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "update_vjp_minus_identity_l2": [
+      7.347398059209809e-05,
+      9.812546340981498e-05,
+      5.579508433584124e-05,
+      5.201024760026485e-05,
+      6.982638296904042e-05,
+      5.0387279770802706e-05,
+      3.89795568480622e-05,
+      4.272487058187835e-05,
+      8.204277401091531e-05
+    ],
+    "eta_meta_gradient": null,
+    "eta_meta_abs_error": null,
+    "trainable_backbone_subset": [
+      "action_out_proj.weight",
+      "action_moe.0.gate.weight",
+      "action_moe.4.gate.weight",
+      "action_moe.8.gate.weight",
+      "action_moe.12.gate.weight",
+      "action_moe.16.gate.weight",
+      "action_moe.20.gate.weight",
+      "action_moe.24.gate.weight",
+      "action_moe.28.gate.weight",
+      "action_moe.32.gate.weight"
+    ],
+    "backbone_subset_meta_grad_norms": [
+      0.20703125,
+      0.0026092529296875,
+      0.0002574920654296875,
+      0.0021820068359375,
+      0.005706787109375,
+      0.0020904541015625,
+      0.01007080078125,
+      0.000629425048828125,
+      0.0033111572265625,
+      0.0169677734375
+    ],
+    "meta_backward_ms": 614.307714626193,
+    "meta_scope": "one physical update to initial fast tensors, sidecar/update parameters and optional backbone subset; prefix frozen"
+  },
+  "timing": {
+    "baseline_no_sidecar_sampling": {
+      "n": 5,
+      "p50_ms": 2798.08805976063,
+      "p95_ms": 2886.2972682341933,
+      "samples_ms": [
+        2810.8391063287854,
+        2798.08805976063,
+        2759.459192864597,
+        2781.8795032799244,
+        2905.1618087105453
+      ]
+    },
+    "physical_feedback_cached_prefix": {
+      "n": 5,
+      "p50_ms": 192.52711394801736,
+      "p95_ms": 232.38973123952746,
+      "samples_ms": [
+        185.37572491914034,
+        204.20616073533893,
+        192.52711394801736,
+        186.28205778077245,
+        239.4356238655746
+      ]
+    },
+    "sampling_after_feedback": {
+      "n": 5,
+      "p50_ms": 2940.742375794798,
+      "p95_ms": 2990.0231014937162,
+      "samples_ms": [
+        2886.307362932712,
+        2940.742375794798,
+        2891.7650091461837,
+        2993.771471083164,
+        2975.0296231359243
+      ]
+    },
+    "feedback_then_sampling": {
+      "n": 5,
+      "p50_ms": 3124.22766815871,
+      "p95_ms": 3199.2520791478455,
+      "samples_ms": [
+        3213.7931790202856,
+        3141.087679658085,
+        3056.2781798653305,
+        3124.22766815871,
+        3078.488023020327
+      ]
+    },
+    "baseline_no_sidecar_after_sampling": {
+      "n": 5,
+      "p50_ms": 2739.293152000755,
+      "p95_ms": 2887.844644021243,
+      "samples_ms": [
+        2865.8862630836666,
+        2893.334239255637,
+        2739.293152000755,
+        2696.0693509317935,
+        2664.123597089201
+      ]
+    }
+  },
+  "memory": {
+    "allocated_before_feedback_bytes": 13086043648,
+    "feedback_and_meta_peak_allocated_bytes": 15331210240,
+    "timed_rollout_peak_allocated_bytes": 13429571584
+  },
+  "limitations": [
+    "not a training run, no checkpoint updates",
+    "random sidecar and physical head; no task quality claim",
+    "outer future action labels and noise are synthetic; no task success evaluation",
+    "RH20T diagnostic pads unknown future action tokens with zero while action attention is bidirectional",
+    "cached frozen prefix; original backbone frozen except an explicitly reported optional subset; full slow-parameter meta gradient not covered",
+    "eager reference MoE changes inference backend from fused deployment",
+    "discrete top-k is piecewise fixed; BF16 rounding and routing boundary affect finite differences",
+    "gdn kind is linear state with task-gradient update; gdn_native is a routed gated-delta research reference, not a production GDN kernel"
+  ],
+  "native_gdn_projector_slow_parameters": 741312
+}

@@ -1,0 +1,165 @@
+{
+  "configuration": {
+    "backend": "emulated",
+    "device": "cpu",
+    "dtype": "float32",
+    "compute_dtype": "bfloat16",
+    "valid": "none",
+    "batch": 3,
+    "experts": 2,
+    "width": 7,
+    "hidden": 9,
+    "sensor_dim": 5,
+    "warmup": 10,
+    "repeat": 30,
+    "output": "reports/cpu-analytic-update-fp32-bf16-none.json"
+  },
+  "status": "pass",
+  "gpu": null,
+  "torch": "2.8.0",
+  "torch_cuda": null,
+  "python": "3.11.17",
+  "tilelang": null,
+  "capability": null,
+  "is_a100_name_and_sm80": false,
+  "same_rounding_oracle": "tiled torch.bmm eager",
+  "comparisons": {
+    "w1_new": {
+      "passed": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "cosine": 1.0000000000000004,
+      "reference_norm": 3.9369296937770817,
+      "candidate_norm": 3.9369296937770817
+    },
+    "w2_new": {
+      "passed": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "cosine": 1.0000000000000004,
+      "reference_norm": 3.6627757547695956,
+      "candidate_norm": 3.6627757547695956
+    },
+    "prediction": {
+      "passed": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "cosine": 1.0,
+      "reference_norm": 0.4227561251982377,
+      "candidate_norm": 0.4227561251982377
+    },
+    "loss": {
+      "passed": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "cosine": null,
+      "reference_norm": 0.0,
+      "candidate_norm": 0.0
+    },
+    "vjp_q": {
+      "passed": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "cosine": null,
+      "reference_norm": 0.0,
+      "candidate_norm": 0.0
+    },
+    "vjp_w1": {
+      "passed": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "cosine": 1.0000000000000004,
+      "reference_norm": 19.395050252728133,
+      "candidate_norm": 19.395050252728133
+    },
+    "vjp_w2": {
+      "passed": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "cosine": 1.0000000000000007,
+      "reference_norm": 19.186231371265315,
+      "candidate_norm": 19.186231371265315
+    },
+    "vjp_gates": {
+      "passed": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "cosine": null,
+      "reference_norm": 0.0,
+      "candidate_norm": 0.0
+    },
+    "vjp_head": {
+      "passed": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "cosine": null,
+      "reference_norm": 0.0,
+      "candidate_norm": 0.0
+    },
+    "vjp_bias": {
+      "passed": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "cosine": 1.0000000000000002,
+      "reference_norm": 4.995926927707712,
+      "candidate_norm": 4.995926927707712
+    },
+    "vjp_lr": {
+      "passed": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "cosine": null,
+      "reference_norm": 0.0,
+      "candidate_norm": 0.0
+    }
+  },
+  "fp64_finite_difference": {
+    "q": {
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "absolute_error": 0.0,
+      "passed": true
+    },
+    "w1": {
+      "autograd": 0.5224056984525527,
+      "finite_difference": 0.5224056983443859,
+      "absolute_error": 1.0816680884317975e-10,
+      "passed": true
+    },
+    "w2": {
+      "autograd": -0.45463382312028855,
+      "finite_difference": -0.4546338230104751,
+      "absolute_error": 1.0981343612215255e-10,
+      "passed": true
+    },
+    "gates": {
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "absolute_error": 0.0,
+      "passed": true
+    },
+    "head": {
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "absolute_error": 0.0,
+      "passed": true
+    },
+    "bias": {
+      "autograd": -0.8020499222700052,
+      "finite_difference": -0.8020499222771703,
+      "absolute_error": 7.165157356325835e-12,
+      "passed": true
+    },
+    "lr": {
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "absolute_error": 0.0,
+      "passed": true
+    }
+  },
+  "limitations": [
+    "FP64 finite difference is reference-only",
+    "short synthetic already-selected routes; not a VLA",
+    "mixed precision analytic gradients approximate full-precision update; cast semantics differ from old layer"
+  ]
+}

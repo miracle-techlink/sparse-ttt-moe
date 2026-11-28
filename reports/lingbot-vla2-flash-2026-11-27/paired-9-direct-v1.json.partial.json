@@ -1,0 +1,384 @@
+{
+  "status": "error",
+  "error_type": "RuntimeError",
+  "error": "compiled TTT state visibility not distinguishable from A/A noise",
+  "stages": [
+    {
+      "name": "baseline_no_hook_before",
+      "warmup_start_utc": "2026-11-27T03:35:41.926932+00:00",
+      "sampling_start_utc": "2026-11-27T03:36:23.133224+00:00",
+      "sampling_end_utc": "2026-11-27T03:36:25.909166+00:00",
+      "warmup_ms": [
+        40659.84870214015,
+        274.6943822130561,
+        269.3325178697705
+      ],
+      "warmup_dynamo_delta": [
+        {
+          "stats": {
+            "calls_captured": 12369,
+            "unique_graphs": 20
+          },
+          "graph_break": {
+            "Could not guard on data-dependent expression Eq(u1, u0) (unhinted: Eq(u1, u0)).  (Size-like symbols: u0, u1)\n\nconsider using data-dependent friendly APIs such as guard_or_false, guard_or_true and statically_known_trueCaused by: image_embeds = torch.stack(image_chunks, dim=0)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:244 in torch_dynamo_resume_in_get_image_features_at_228 (_refs/__init__.py:4024 in _check_stack_inputs)\nFor more information, run with TORCH_LOGS=\"dynamic\"\nFor extended logs when we create symbols, also add TORCHDYNAMO_EXTENDED_DEBUG_CREATE_SYMBOL=\"u0,u1\"\nIf you suspect the guard was triggered from C++, add TORCHDYNAMO_EXTENDED_DEBUG_CPP=1\nFor more debugging help, see https://docs.google.com/document/d/1HSuTTVvYH1pTew89Rtpeu84Ht3nQEFTYhAX3Ypa_xJs/edit?usp=sharing\n\nUser Stack (most recent call last):\n  (snipped, see stack below for prefix)\n  File \"/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py\", line 244, in torch_dynamo_resume_in_get_image_features_at_228\n    image_embeds = torch.stack(image_chunks, dim=0)\n\nFor C++ stack trace, run with TORCHDYNAMO_EXTENDED_DEBUG_CPP=1\nFor more information about this error, see: https://pytorch.org/docs/main/generated/exportdb/index.html#constrain-as-size-example": 1,
+            "Data dependent operator\n  Explanation: Operator `aten._local_scalar_dense.default` has a non-Tensor output whose value is dependent on the data of Tensor inputs.\n  Hint: Enable tracing of data-dependent output operators with `torch._dynamo.config.capture_scalar_outputs = True`\n\n  Developer debug context: aten._local_scalar_dense.default\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0033.html": 1,
+            "Dynamic shape operator\n  Explanation: Operator `aten.nonzero.default`'s output shape depends on input Tensor data.\n  Hint: Enable tracing of dynamic shape operators with `torch._dynamo.config.capture_dynamic_output_shape_ops = True`\n\n  Developer debug context: aten.nonzero.default\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0036.html": 8,
+            "Skip inlining `torch.compiler.disable()`d function\n  Explanation: Skip inlining function <function preprcess_grid_thw at 0x7fae38b30cc0> since it was wrapped with `torch.compiler.disable` (reason: None)\n  Hint: Remove the `torch.compiler.disable` call\n\n  Developer debug context: <function preprcess_grid_thw at 0x7fae38b30cc0>\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0099.html": 5
+          }
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        }
+      ],
+      "stable_graph_warmups": 2,
+      "timing": {
+        "n": 10,
+        "p50_ms": 277.2434880025685,
+        "p95_ms": 282.0385296130553,
+        "p99_ms": 282.2598284529522,
+        "min_ms": 269.20995488762856,
+        "max_ms": 282.31515316292644,
+        "samples_ms": [
+          269.20995488762856,
+          280.530015937984,
+          278.0262725427747,
+          277.1460101939738,
+          277.3409658111632,
+          281.7004341632128,
+          282.31515316292644,
+          276.9324826076627,
+          276.0899751447141,
+          273.75569893047214
+        ]
+      },
+      "sample_dynamo_delta": [
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        }
+      ],
+      "unique_graphs_during_samples": 0,
+      "timings_graph_stable": true
+    },
+    {
+      "name": "plugin_installed_scale_zero",
+      "warmup_start_utc": "2026-11-27T03:36:26.319178+00:00",
+      "sampling_start_utc": "2026-11-27T03:36:52.438185+00:00",
+      "sampling_end_utc": "2026-11-27T03:36:55.280272+00:00",
+      "warmup_ms": [
+        25534.476151689887,
+        308.1924617290497,
+        275.5950088612735
+      ],
+      "warmup_dynamo_delta": [
+        {
+          "stats": {
+            "calls_captured": 6906,
+            "unique_graphs": 19
+          },
+          "graph_break": {
+            "Dynamic shape operator\n  Explanation: Operator `aten.nonzero.default`'s output shape depends on input Tensor data.\n  Hint: Enable tracing of dynamic shape operators with `torch._dynamo.config.capture_dynamic_output_shape_ops = True`\n\n  Developer debug context: aten.nonzero.default\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0036.html": 8,
+            "Could not guard on data-dependent expression Eq(u1, u0) (unhinted: Eq(u1, u0)).  (Size-like symbols: u0, u1)\n\nconsider using data-dependent friendly APIs such as guard_or_false, guard_or_true and statically_known_trueCaused by: image_embeds = torch.stack(image_chunks, dim=0)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:244 in torch_dynamo_resume_in_get_image_features_at_228 (_refs/__init__.py:4024 in _check_stack_inputs)\nFor more information, run with TORCH_LOGS=\"dynamic\"\nFor extended logs when we create symbols, also add TORCHDYNAMO_EXTENDED_DEBUG_CREATE_SYMBOL=\"u0,u1\"\nIf you suspect the guard was triggered from C++, add TORCHDYNAMO_EXTENDED_DEBUG_CPP=1\nFor more debugging help, see https://docs.google.com/document/d/1HSuTTVvYH1pTew89Rtpeu84Ht3nQEFTYhAX3Ypa_xJs/edit?usp=sharing\n\nUser Stack (most recent call last):\n  (snipped, see stack below for prefix)\n  File \"/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py\", line 244, in torch_dynamo_resume_in_get_image_features_at_228\n    image_embeds = torch.stack(image_chunks, dim=0)\n\nFor C++ stack trace, run with TORCHDYNAMO_EXTENDED_DEBUG_CPP=1\nFor more information about this error, see: https://pytorch.org/docs/main/generated/exportdb/index.html#constrain-as-size-example": 1,
+            "Data dependent operator\n  Explanation: Operator `aten._local_scalar_dense.default` has a non-Tensor output whose value is dependent on the data of Tensor inputs.\n  Hint: Enable tracing of data-dependent output operators with `torch._dynamo.config.capture_scalar_outputs = True`\n\n  Developer debug context: aten._local_scalar_dense.default\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0033.html": 1,
+            "Skip inlining `torch.compiler.disable()`d function\n  Explanation: Skip inlining function <function preprcess_grid_thw at 0x7fae38b30cc0> since it was wrapped with `torch.compiler.disable` (reason: None)\n  Hint: Remove the `torch.compiler.disable` call\n\n  Developer debug context: <function preprcess_grid_thw at 0x7fae38b30cc0>\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0099.html": 5
+          }
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        }
+      ],
+      "stable_graph_warmups": 2,
+      "timing": {
+        "n": 10,
+        "p50_ms": 283.0638769082725,
+        "p95_ms": 300.39281849749386,
+        "p99_ms": 308.78398434259,
+        "min_ms": 270.82554111257195,
+        "max_ms": 310.881775803864,
+        "samples_ms": [
+          280.98098188638687,
+          270.82554111257195,
+          272.0497497357428,
+          278.89591408893466,
+          285.00218177214265,
+          285.5314901098609,
+          310.881775803864,
+          287.57298178970814,
+          281.12557204440236,
+          286.2039250321686
+        ]
+      },
+      "sample_dynamo_delta": [
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        }
+      ],
+      "unique_graphs_during_samples": 0,
+      "timings_graph_stable": true
+    },
+    {
+      "name": "plugin_nonzero",
+      "warmup_start_utc": "2026-11-27T03:37:12.089663+00:00",
+      "sampling_start_utc": "2026-11-27T03:37:28.010791+00:00",
+      "sampling_end_utc": "2026-11-27T03:37:35.464836+00:00",
+      "warmup_ms": [
+        14420.431592036039,
+        753.999421838671,
+        745.8826079964638
+      ],
+      "warmup_dynamo_delta": [
+        {
+          "stats": {
+            "calls_captured": 1958,
+            "unique_graphs": 44
+          },
+          "graph_break": {
+            "id() with unsupported args\n  Explanation: Dynamo doesn't know how to trace id() call with args (NestedUserFunctionVariable(),)\n  Hint: Supported args are Tensors, and functions/nn.Modules/user-defined objects from outside the compiled region.\n  Hint: It may be possible to write Dynamo tracing rules for this code. Please report an issue to PyTorch if you encounter this graph break often and it is causing performance issues.\n\n  Developer debug context: (NestedUserFunctionVariable(),)\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0191.html": 14,
+            "Could not guard on data-dependent expression Eq(u1, u0) (unhinted: Eq(u1, u0)).  (Size-like symbols: u0, u1)\n\nconsider using data-dependent friendly APIs such as guard_or_false, guard_or_true and statically_known_trueCaused by: image_embeds = torch.stack(image_chunks, dim=0)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:244 in torch_dynamo_resume_in_get_image_features_at_228 (_refs/__init__.py:4024 in _check_stack_inputs)\nFor more information, run with TORCH_LOGS=\"dynamic\"\nFor extended logs when we create symbols, also add TORCHDYNAMO_EXTENDED_DEBUG_CREATE_SYMBOL=\"u0,u1\"\nIf you suspect the guard was triggered from C++, add TORCHDYNAMO_EXTENDED_DEBUG_CPP=1\nFor more debugging help, see https://docs.google.com/document/d/1HSuTTVvYH1pTew89Rtpeu84Ht3nQEFTYhAX3Ypa_xJs/edit?usp=sharing\n\nUser Stack (most recent call last):\n  (snipped, see stack below for prefix)\n  File \"/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py\", line 244, in torch_dynamo_resume_in_get_image_features_at_228\n    image_embeds = torch.stack(image_chunks, dim=0)\n\nFor C++ stack trace, run with TORCHDYNAMO_EXTENDED_DEBUG_CPP=1\nFor more information about this error, see: https://pytorch.org/docs/main/generated/exportdb/index.html#constrain-as-size-example": 1,
+            "Data dependent operator\n  Explanation: Operator `aten._local_scalar_dense.default` has a non-Tensor output whose value is dependent on the data of Tensor inputs.\n  Hint: Enable tracing of data-dependent output operators with `torch._dynamo.config.capture_scalar_outputs = True`\n\n  Developer debug context: aten._local_scalar_dense.default\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0033.html": 1,
+            "Unsupported method call\n  Explanation: Dynamo does not know how to trace method `__call__` of class `Function`\n  Hint: Avoid calling `Function.__call__` in your code.\n  Hint: Please report an issue to PyTorch.\n\n  Developer debug context: call_method UserDefinedObjectVariable(Function) __call__ [LazyVariableTracker(), LazyVariableTracker(), LazyVariableTracker()] {}\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0156.html": 1,
+            "Unsupported method call\n  Explanation: Dynamo does not know how to trace method `__call__` of class `Function`\n  Hint: Avoid calling `Function.__call__` in your code.\n  Hint: Please report an issue to PyTorch.\n\n  Developer debug context: call_method UserDefinedObjectVariable(Function) __call__ [LazyVariableTracker(), LazyVariableTracker(), LazyVariableTracker(), LazyVariableTracker()] {}\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0156.html": 2,
+            "Dynamic shape operator\n  Explanation: Operator `aten.nonzero.default`'s output shape depends on input Tensor data.\n  Hint: Enable tracing of dynamic shape operators with `torch._dynamo.config.capture_dynamic_output_shape_ops = True`\n\n  Developer debug context: aten.nonzero.default\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0036.html": 8,
+            "Unsupported method call\n  Explanation: Dynamo does not know how to trace method `__call__` of class `Function`\n  Hint: Avoid calling `Function.__call__` in your code.\n  Hint: Please report an issue to PyTorch.\n\n  Developer debug context: call_method UserDefinedObjectVariable(Function) __call__ [TensorVariable(), LazyVariableTracker(), TensorVariable()] {}\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0156.html": 3,
+            "Unsupported method call\n  Explanation: Dynamo does not know how to trace method `__call__` of class `Function`\n  Hint: Avoid calling `Function.__call__` in your code.\n  Hint: Please report an issue to PyTorch.\n\n  Developer debug context: call_method UserDefinedObjectVariable(Function) __call__ [TensorVariable(), LazyVariableTracker(), LazyVariableTracker(), TensorVariable()] {}\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0156.html": 6,
+            "Skip inlining `torch.compiler.disable()`d function\n  Explanation: Skip inlining function <function preprcess_grid_thw at 0x7fae38b30cc0> since it was wrapped with `torch.compiler.disable` (reason: None)\n  Hint: Remove the `torch.compiler.disable` call\n\n  Developer debug context: <function preprcess_grid_thw at 0x7fae38b30cc0>\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0099.html": 5
+          }
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        }
+      ],
+      "stable_graph_warmups": 2,
+      "timing": {
+        "n": 10,
+        "p50_ms": 746.8768800608814,
+        "p95_ms": 759.5051015960053,
+        "p99_ms": 761.3450659671798,
+        "min_ms": 726.6446189023554,
+        "max_ms": 761.8050570599735,
+        "samples_ms": [
+          743.1945530697703,
+          750.5592070519924,
+          756.6940449178219,
+          732.8239637427032,
+          726.6446189023554,
+          733.1609008833766,
+          741.7915258556604,
+          750.9594839066267,
+          761.8050570599735,
+          753.4005148336291
+        ]
+      },
+      "sample_dynamo_delta": [
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        },
+        {
+          "stats": {},
+          "graph_break": {}
+        }
+      ],
+      "unique_graphs_during_samples": 0,
+      "timings_graph_stable": true
+    }
+  ],
+  "diagnostics": {
+    "baseline_aa": {
+      "max_abs": 0.015625,
+      "relative_l2": 0.003764363471418619,
+      "cosine": 0.9999933242797852,
+      "bitwise_equal": false
+    },
+    "zero_vs_baseline": {
+      "max_abs": 0.015625,
+      "relative_l2": 0.0038804977666586637,
+      "cosine": 0.9999929070472717,
+      "bitwise_equal": false
+    },
+    "read_diagnostic": {
+      "counts": {
+        "0": 10,
+        "4": 10,
+        "8": 10,
+        "12": 10,
+        "16": 10,
+        "20": 10,
+        "24": 10,
+        "28": 10,
+        "32": 10
+      },
+      "expected_each": 10,
+      "instrumented_ms": 16783.094251994044,
+      "dynamo_delta": {
+        "stats": {
+          "calls_captured": 1981,
+          "unique_graphs": 44
+        },
+        "graph_break": {
+          "Dynamic shape operator\n  Explanation: Operator `aten.nonzero.default`'s output shape depends on input Tensor data.\n  Hint: Enable tracing of dynamic shape operators with `torch._dynamo.config.capture_dynamic_output_shape_ops = True`\n\n  Developer debug context: aten.nonzero.default\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0036.html": 8,
+          "id() with unsupported args\n  Explanation: Dynamo doesn't know how to trace id() call with args (NestedUserFunctionVariable(),)\n  Hint: Supported args are Tensors, and functions/nn.Modules/user-defined objects from outside the compiled region.\n  Hint: It may be possible to write Dynamo tracing rules for this code. Please report an issue to PyTorch if you encounter this graph break often and it is causing performance issues.\n\n  Developer debug context: (NestedUserFunctionVariable(),)\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0191.html": 12,
+          "Unsupported method call\n  Explanation: Dynamo does not know how to trace method `__call__` of class `cython_function_or_method`\n  Hint: Avoid calling `cython_function_or_method.__call__` in your code.\n  Hint: Please report an issue to PyTorch.\n\n  Developer debug context: call_method UserDefinedObjectVariable(cython_function_or_method) __call__ [UserDefinedClassVariable(<class 'tvm_ffi.core.String'>), ConstantVariable(str: 'c')] {}\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0156.html": 1,
+          "Attempted to a str() method implemented in C/C++\n  Explanation: <class 'tvm_ffi._dtype.dtype'> has a C/C++ based str method. This is not supported.\n  Hint: Write the str method in Python\n\n  Developer debug context: \n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0005.html": 1,
+          "Attempted to call function marked as skipped\n  Explanation: Dynamo does not know how to trace the builtin `<unknown module>.CContainerBase.__new__.` This function is either a Python builtin (e.g. _warnings.warn) or a third-party C/C++ Python extension (perhaps created with pybind).\n  Hint: If it is a Python builtin, please file an issue on GitHub so the PyTorch team can add support for it and see the next case for a workaround.\n  Hint: If it is a third-party C/C++ Python extension, please either wrap it into a PyTorch-understood custom operator (see https://pytorch.org/tutorials/advanced/custom_ops_landing_page.html for more details) or, if it is traceable, use `torch.compiler.allow_in_graph`.\n\n  Developer debug context: module: <unknown module>, qualname: CContainerBase.__new__, skip reason: <missing reason>\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0007.html": 2,
+          "Could not guard on data-dependent expression Eq(u1, u0) (unhinted: Eq(u1, u0)).  (Size-like symbols: u0, u1)\n\nconsider using data-dependent friendly APIs such as guard_or_false, guard_or_true and statically_known_trueCaused by: image_embeds = torch.stack(image_chunks, dim=0)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:244 in torch_dynamo_resume_in_get_image_features_at_228 (_refs/__init__.py:4024 in _check_stack_inputs)\nFor more information, run with TORCH_LOGS=\"dynamic\"\nFor extended logs when we create symbols, also add TORCHDYNAMO_EXTENDED_DEBUG_CREATE_SYMBOL=\"u0,u1\"\nIf you suspect the guard was triggered from C++, add TORCHDYNAMO_EXTENDED_DEBUG_CPP=1\nFor more debugging help, see https://docs.google.com/document/d/1HSuTTVvYH1pTew89Rtpeu84Ht3nQEFTYhAX3Ypa_xJs/edit?usp=sharing\n\nUser Stack (most recent call last):\n  (snipped, see stack below for prefix)\n  File \"/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py\", line 244, in torch_dynamo_resume_in_get_image_features_at_228\n    image_embeds = torch.stack(image_chunks, dim=0)\n\nFor C++ stack trace, run with TORCHDYNAMO_EXTENDED_DEBUG_CPP=1\nFor more information about this error, see: https://pytorch.org/docs/main/generated/exportdb/index.html#constrain-as-size-example": 1,
+          "Data dependent operator\n  Explanation: Operator `aten._local_scalar_dense.default` has a non-Tensor output whose value is dependent on the data of Tensor inputs.\n  Hint: Enable tracing of data-dependent output operators with `torch._dynamo.config.capture_scalar_outputs = True`\n\n  Developer debug context: aten._local_scalar_dense.default\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0033.html": 1,
+          "Skip inlining `torch.compiler.disable()`d function\n  Explanation: Skip inlining function <function preprcess_grid_thw at 0x7fae38b30cc0> since it was wrapped with `torch.compiler.disable` (reason: None)\n  Hint: Remove the `torch.compiler.disable` call\n\n  Developer debug context: <function preprcess_grid_thw at 0x7fae38b30cc0>\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0099.html": 5
+        }
+      },
+      "note": "instrumented separately; excluded from latency"
+    },
+    "nonzero_vs_baseline": {
+      "max_abs": 0.03125,
+      "relative_l2": 0.00554864713922143,
+      "cosine": 0.9999849796295166,
+      "bitwise_equal": false
+    },
+    "state_visibility_diagnostic": {
+      "baseline_aa": {
+        "max_abs": 0.01953125,
+        "relative_l2": 0.004457852337509394,
+        "cosine": 0.9999904632568359,
+        "bitwise_equal": false
+      },
+      "zero_vs_amplified": {
+        "max_abs": 0.046875,
+        "relative_l2": 0.008501929230988026,
+        "cosine": 0.9999642968177795,
+        "bitwise_equal": false
+      },
+      "relative_signal_exceeds_3x_aa": false,
+      "zero_ms_instrumented": 993.5529627837241,
+      "amplified_ms_instrumented": 751.5511210076511,
+      "zero_dynamo_delta": {
+        "stats": {},
+        "graph_break": {}
+      },
+      "amplified_dynamo_delta": {
+        "stats": {},
+        "graph_break": {}
+      },
+      "note": "same track_reads=False compiled path as timed stage, artificial 10x bank rebinding; not task quality"
+    }
+  }
+}

@@ -1,0 +1,1318 @@
+Overwriting feature type 'VideoFrame' (VideoFrame -> VideoFrame)
+[INFO][lingbotvla.models.vla.lingbot_vla.qwen3vl_in_vla:114] 11/27/2026 03:39:35 >> apply Qwen3-VL Lingbot patch
+loading model from: /mnt/oss/liuyue/LingBotVLA_10000step_20260920/final_checkpoint/global_step_10000/hf_ckpt
+✅ Merged Qwen3-VL text: tie_word_embeddings = True
+✅ Merged Qwen3-VL text: num_attention_heads = 32
+✅ Merged Qwen3-VL text: hidden_size = 2560
+✅ Merged Qwen3-VL text: num_hidden_layers = 36
+✅ Merged Qwen3-VL text: num_key_value_heads = 8
+✅ Merged Qwen3-VL text: vocab_size = 151936
+✅ Merged Qwen3-VL text: rms_norm_eps = 1e-06
+✅ Merged Qwen3-VL text: hidden_act = silu
+✅ Merged Qwen3-VL text: rope_theta = 5000000
+✅ Merged Qwen3-VL text: intermediate_size = 9728
+✅ Merged Qwen3-VL text: max_position_embeddings = 262144
+Initializing model ... 
+=====Action Expert V2 init 36 Layers, hidden=768, q_heads=32, kv_heads=8, head_dim=128.=====
+You are attempting to use Flash Attention 2 without specifying a torch dtype. This might lead to unexpected behaviour
+=====Using Eager Attn=====
+/home/liuyue/miniconda3/envs/robottt/lib/python3.12/site-packages/torch/__init__.py:1617: UserWarning: Please use the new API settings to control TF32 behavior, such as torch.backends.cudnn.conv.fp32_precision = 'tf32' or torch.backends.cuda.matmul.fp32_precision = 'ieee'. Old settings, e.g, torch.backends.cuda.matmul.allow_tf32 = True, torch.backends.cudnn.allow_tf32 = True, allowTF32CuDNN() and allowTF32CuBLAS() will be deprecated after Pytorch 2.9. Please see https://pytorch.org/docs/main/notes/cuda.html#tensorfloat-32-tf32-on-ampere-and-later-devices (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:80.)
+  _C._set_float32_matmul_precision(precision)
+  0%|          | 0/3 [00:00<?, ?it/s]100%|██████████| 3/3 [00:00<00:00, 82.59it/s]
+Model initialized ... 
+W1127 03:40:37.160000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] Backend compiler exception
+W1127 03:40:37.160000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]   Explanation: Backend compiler `inductor` failed with aten._local_scalar_dense.default
+W1127 03:40:37.160000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:40:37.160000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     While executing %item : [num_users=8] = call_method[target=item](args = (%getitem,), kwargs = {})
+W1127 03:40:37.160000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Original traceback:
+W1127 03:40:37.160000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 238, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:40:37.160000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]         split_sizes = (image_grid_thw.prod(-1) // self.qwenvl.visual.spatial_merge_size**2).tolist()
+W1127 03:40:37.160000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:40:37.160000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Use tlparse to see full graph. (https://github.com/pytorch/tlparse?tab=readme-ov-file#tlparse-parse-structured-pt2-logs). Adding a graph break.
+W1127 03:40:37.160000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]   Hint: Report an issue to the backend compiler repo.
+W1127 03:40:37.160000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:40:37.160000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]   Developer debug context: Backend: inductor
+W1127 03:40:37.160000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Exception:aten._local_scalar_dense.default
+W1127 03:40:37.160000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:40:37.160000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     While executing %item : [num_users=8] = call_method[target=item](args = (%getitem,), kwargs = {})
+W1127 03:40:37.160000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Original traceback:
+W1127 03:40:37.160000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 238, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:40:37.160000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]         split_sizes = (image_grid_thw.prod(-1) // self.qwenvl.visual.spatial_merge_size**2).tolist()
+W1127 03:40:37.160000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:40:37.160000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Use tlparse to see full graph. (https://github.com/pytorch/tlparse?tab=readme-ov-file#tlparse-parse-structured-pt2-logs)
+W1127 03:40:37.160000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Traceback:
+W1127 03:40:37.160000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 244, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:40:37.160000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]         image_embeds = torch.stack(image_chunks, dim=0)
+W1127 03:40:37.160000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:40:37.160000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:40:37.160000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]  For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0219.html
+W1127 03:40:37.235000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] Backend compiler exception
+W1127 03:40:37.235000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]   Explanation: Backend compiler `inductor` failed with aten._local_scalar_dense.default
+W1127 03:40:37.235000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:40:37.235000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     While executing %item : [num_users=8] = call_method[target=item](args = (%getitem,), kwargs = {})
+W1127 03:40:37.235000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Original traceback:
+W1127 03:40:37.235000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 238, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:40:37.235000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]         split_sizes = (image_grid_thw.prod(-1) // self.qwenvl.visual.spatial_merge_size**2).tolist()
+W1127 03:40:37.235000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:40:37.235000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Use tlparse to see full graph. (https://github.com/pytorch/tlparse?tab=readme-ov-file#tlparse-parse-structured-pt2-logs). Adding a graph break.
+W1127 03:40:37.235000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]   Hint: Report an issue to the backend compiler repo.
+W1127 03:40:37.235000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:40:37.235000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]   Developer debug context: Backend: inductor
+W1127 03:40:37.235000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Exception:aten._local_scalar_dense.default
+W1127 03:40:37.235000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:40:37.235000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     While executing %item : [num_users=8] = call_method[target=item](args = (%getitem,), kwargs = {})
+W1127 03:40:37.235000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Original traceback:
+W1127 03:40:37.235000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 238, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:40:37.235000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]         split_sizes = (image_grid_thw.prod(-1) // self.qwenvl.visual.spatial_merge_size**2).tolist()
+W1127 03:40:37.235000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:40:37.235000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Use tlparse to see full graph. (https://github.com/pytorch/tlparse?tab=readme-ov-file#tlparse-parse-structured-pt2-logs)
+W1127 03:40:37.235000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Traceback:
+W1127 03:40:37.235000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 244, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:40:37.235000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]         image_embeds = torch.stack(image_chunks, dim=0)
+W1127 03:40:37.235000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:40:37.235000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:40:37.235000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]  For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0219.html
+V1127 03:40:38.981000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/1] [__recompiles] Recompiling function __call__ in /home/liuyue/miniconda3/envs/robottt/lib/python3.12/site-packages/transformers/modeling_layers.py:60
+V1127 03:40:38.981000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:40:38.981000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/1] [__recompiles]     - 19/0: len(args) == 1                                           # return super().__call__(*args, **kwargs)  # transformers/modeling_layers.py:94 in __call__
+V1127 03:40:39.228000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/1] [__recompiles] Recompiling function _apply_deepstack in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:298
+V1127 03:40:39.228000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:40:39.228000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/1] [__recompiles]     - 23/0: layer_idx == 0                                           # and layer_idx < len(deepstack_visual_embeds)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:302 in _apply_deepstack
+V1127 03:40:42.295000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/2] [__recompiles] Recompiling function _apply_deepstack in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:298
+V1127 03:40:42.295000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/2] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:40:42.295000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/2] [__recompiles]     - 23/1: layer_idx == 1  # deepstack_visual_embeds[layer_idx],  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:307 in _apply_deepstack (_dynamo/variables/lists.py:126 in getitem_const)
+V1127 03:40:42.295000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/2] [__recompiles]     - 23/0: layer_idx == 0                                           # and layer_idx < len(deepstack_visual_embeds)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:302 in _apply_deepstack
+V1127 03:40:42.389000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles] Recompiling function _apply_deepstack in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:298
+V1127 03:40:42.389000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:40:42.389000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles]     - 23/2: layer_idx == 2  # deepstack_visual_embeds[layer_idx],  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:307 in _apply_deepstack (_dynamo/variables/lists.py:126 in getitem_const)
+V1127 03:40:42.389000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles]     - 23/1: layer_idx == 1  # deepstack_visual_embeds[layer_idx],  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:307 in _apply_deepstack (_dynamo/variables/lists.py:126 in getitem_const)
+V1127 03:40:42.389000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles]     - 23/0: layer_idx == 0                                           # and layer_idx < len(deepstack_visual_embeds)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:302 in _apply_deepstack
+V1127 03:41:00.393000 3038185 site-packages/torch/_dynamo/guards.py:4181] [30/1] [__recompiles] Recompiling function predict_velocity in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:1004
+V1127 03:41:00.393000 3038185 site-packages/torch/_dynamo/guards.py:4181] [30/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:00.393000 3038185 site-packages/torch/_dynamo/guards.py:4181] [30/1] [__recompiles]     - 30/0: self._modules['qwenvl_with_expert']._orig_mod._modules['qwen_expert']._modules['model']._modules['layers']._modules['0']._modules['mlp']._modules['experts']._robby_moe_workspace is None  # if self._robby_moe_workspace is None or self._robby_moe_workspace_key != key:  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/qwen2_action_expert.py:164 in _get_robby_moe_workspace
+2026-11-27T03:41:12.107662+00:00 paired baseline_no_hook_before 1/10: 244.921ms graph_delta=0
+2026-11-27T03:41:12.353008+00:00 paired baseline_no_hook_before 2/10: 245.095ms graph_delta=0
+2026-11-27T03:41:12.598479+00:00 paired baseline_no_hook_before 3/10: 245.211ms graph_delta=0
+2026-11-27T03:41:12.859877+00:00 paired baseline_no_hook_before 4/10: 261.160ms graph_delta=0
+2026-11-27T03:41:13.115355+00:00 paired baseline_no_hook_before 5/10: 255.235ms graph_delta=0
+2026-11-27T03:41:13.367215+00:00 paired baseline_no_hook_before 6/10: 251.572ms graph_delta=0
+2026-11-27T03:41:13.709858+00:00 paired baseline_no_hook_before 7/10: 342.387ms graph_delta=0
+2026-11-27T03:41:13.970479+00:00 paired baseline_no_hook_before 8/10: 260.363ms graph_delta=0
+2026-11-27T03:41:14.234946+00:00 paired baseline_no_hook_before 9/10: 264.206ms graph_delta=0
+2026-11-27T03:41:14.496860+00:00 paired baseline_no_hook_before 10/10: 261.644ms graph_delta=0
+W1127 03:41:18.227000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] Backend compiler exception
+W1127 03:41:18.227000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]   Explanation: Backend compiler `inductor` failed with aten._local_scalar_dense.default
+W1127 03:41:18.227000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:41:18.227000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     While executing %item : [num_users=8] = call_method[target=item](args = (%getitem,), kwargs = {})
+W1127 03:41:18.227000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Original traceback:
+W1127 03:41:18.227000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 238, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:41:18.227000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]         split_sizes = (image_grid_thw.prod(-1) // self.qwenvl.visual.spatial_merge_size**2).tolist()
+W1127 03:41:18.227000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:41:18.227000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Use tlparse to see full graph. (https://github.com/pytorch/tlparse?tab=readme-ov-file#tlparse-parse-structured-pt2-logs). Adding a graph break.
+W1127 03:41:18.227000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]   Hint: Report an issue to the backend compiler repo.
+W1127 03:41:18.227000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:41:18.227000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]   Developer debug context: Backend: inductor
+W1127 03:41:18.227000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Exception:aten._local_scalar_dense.default
+W1127 03:41:18.227000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:41:18.227000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     While executing %item : [num_users=8] = call_method[target=item](args = (%getitem,), kwargs = {})
+W1127 03:41:18.227000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Original traceback:
+W1127 03:41:18.227000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 238, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:41:18.227000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]         split_sizes = (image_grid_thw.prod(-1) // self.qwenvl.visual.spatial_merge_size**2).tolist()
+W1127 03:41:18.227000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:41:18.227000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Use tlparse to see full graph. (https://github.com/pytorch/tlparse?tab=readme-ov-file#tlparse-parse-structured-pt2-logs)
+W1127 03:41:18.227000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Traceback:
+W1127 03:41:18.227000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 244, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:41:18.227000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]         image_embeds = torch.stack(image_chunks, dim=0)
+W1127 03:41:18.227000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:41:18.227000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:41:18.227000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]  For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0219.html
+W1127 03:41:18.303000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] Backend compiler exception
+W1127 03:41:18.303000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]   Explanation: Backend compiler `inductor` failed with aten._local_scalar_dense.default
+W1127 03:41:18.303000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:41:18.303000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     While executing %item : [num_users=8] = call_method[target=item](args = (%getitem,), kwargs = {})
+W1127 03:41:18.303000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Original traceback:
+W1127 03:41:18.303000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 238, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:41:18.303000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]         split_sizes = (image_grid_thw.prod(-1) // self.qwenvl.visual.spatial_merge_size**2).tolist()
+W1127 03:41:18.303000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:41:18.303000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Use tlparse to see full graph. (https://github.com/pytorch/tlparse?tab=readme-ov-file#tlparse-parse-structured-pt2-logs). Adding a graph break.
+W1127 03:41:18.303000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]   Hint: Report an issue to the backend compiler repo.
+W1127 03:41:18.303000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:41:18.303000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]   Developer debug context: Backend: inductor
+W1127 03:41:18.303000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Exception:aten._local_scalar_dense.default
+W1127 03:41:18.303000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:41:18.303000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     While executing %item : [num_users=8] = call_method[target=item](args = (%getitem,), kwargs = {})
+W1127 03:41:18.303000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Original traceback:
+W1127 03:41:18.303000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 238, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:41:18.303000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]         split_sizes = (image_grid_thw.prod(-1) // self.qwenvl.visual.spatial_merge_size**2).tolist()
+W1127 03:41:18.303000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:41:18.303000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Use tlparse to see full graph. (https://github.com/pytorch/tlparse?tab=readme-ov-file#tlparse-parse-structured-pt2-logs)
+W1127 03:41:18.303000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Traceback:
+W1127 03:41:18.303000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 244, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:41:18.303000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]         image_embeds = torch.stack(image_chunks, dim=0)
+W1127 03:41:18.303000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:41:18.303000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:41:18.303000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]  For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0219.html
+V1127 03:41:20.316000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/1] [__recompiles] Recompiling function __call__ in /home/liuyue/miniconda3/envs/robottt/lib/python3.12/site-packages/transformers/modeling_layers.py:60
+V1127 03:41:20.316000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:20.316000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/1] [__recompiles]     - 19/0: len(args) == 1                                           # return super().__call__(*args, **kwargs)  # transformers/modeling_layers.py:94 in __call__
+V1127 03:41:20.545000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/1] [__recompiles] Recompiling function _apply_deepstack in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:298
+V1127 03:41:20.545000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:20.545000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/1] [__recompiles]     - 23/0: layer_idx == 0                                           # and layer_idx < len(deepstack_visual_embeds)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:302 in _apply_deepstack
+V1127 03:41:20.637000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/2] [__recompiles] Recompiling function _apply_deepstack in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:298
+V1127 03:41:20.637000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/2] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:20.637000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/2] [__recompiles]     - 23/1: layer_idx == 1  # deepstack_visual_embeds[layer_idx],  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:307 in _apply_deepstack (_dynamo/variables/lists.py:126 in getitem_const)
+V1127 03:41:20.637000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/2] [__recompiles]     - 23/0: layer_idx == 0                                           # and layer_idx < len(deepstack_visual_embeds)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:302 in _apply_deepstack
+V1127 03:41:20.731000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles] Recompiling function _apply_deepstack in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:298
+V1127 03:41:20.731000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:20.731000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles]     - 23/2: layer_idx == 2  # deepstack_visual_embeds[layer_idx],  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:307 in _apply_deepstack (_dynamo/variables/lists.py:126 in getitem_const)
+V1127 03:41:20.731000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles]     - 23/1: layer_idx == 1  # deepstack_visual_embeds[layer_idx],  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:307 in _apply_deepstack (_dynamo/variables/lists.py:126 in getitem_const)
+V1127 03:41:20.731000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles]     - 23/0: layer_idx == 0                                           # and layer_idx < len(deepstack_visual_embeds)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:302 in _apply_deepstack
+2026-11-27T03:41:40.602579+00:00 paired plugin_installed_scale_zero 1/10: 265.811ms graph_delta=0
+2026-11-27T03:41:40.869032+00:00 paired plugin_installed_scale_zero 2/10: 266.189ms graph_delta=0
+2026-11-27T03:41:41.136512+00:00 paired plugin_installed_scale_zero 3/10: 267.190ms graph_delta=0
+2026-11-27T03:41:41.400514+00:00 paired plugin_installed_scale_zero 4/10: 263.740ms graph_delta=0
+2026-11-27T03:41:41.661666+00:00 paired plugin_installed_scale_zero 5/10: 260.904ms graph_delta=0
+2026-11-27T03:41:41.922443+00:00 paired plugin_installed_scale_zero 6/10: 260.534ms graph_delta=0
+2026-11-27T03:41:42.179104+00:00 paired plugin_installed_scale_zero 7/10: 256.394ms graph_delta=0
+2026-11-27T03:41:42.434030+00:00 paired plugin_installed_scale_zero 8/10: 254.679ms graph_delta=0
+2026-11-27T03:41:42.690773+00:00 paired plugin_installed_scale_zero 9/10: 256.502ms graph_delta=0
+2026-11-27T03:41:42.955422+00:00 paired plugin_installed_scale_zero 10/10: 264.373ms graph_delta=0
+W1127 03:41:46.213000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] Backend compiler exception
+W1127 03:41:46.213000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]   Explanation: Backend compiler `inductor` failed with aten._local_scalar_dense.default
+W1127 03:41:46.213000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:41:46.213000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     While executing %item : [num_users=8] = call_method[target=item](args = (%getitem,), kwargs = {})
+W1127 03:41:46.213000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Original traceback:
+W1127 03:41:46.213000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 238, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:41:46.213000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]         split_sizes = (image_grid_thw.prod(-1) // self.qwenvl.visual.spatial_merge_size**2).tolist()
+W1127 03:41:46.213000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:41:46.213000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Use tlparse to see full graph. (https://github.com/pytorch/tlparse?tab=readme-ov-file#tlparse-parse-structured-pt2-logs). Adding a graph break.
+W1127 03:41:46.213000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]   Hint: Report an issue to the backend compiler repo.
+W1127 03:41:46.213000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:41:46.213000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]   Developer debug context: Backend: inductor
+W1127 03:41:46.213000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Exception:aten._local_scalar_dense.default
+W1127 03:41:46.213000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:41:46.213000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     While executing %item : [num_users=8] = call_method[target=item](args = (%getitem,), kwargs = {})
+W1127 03:41:46.213000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Original traceback:
+W1127 03:41:46.213000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 238, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:41:46.213000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]         split_sizes = (image_grid_thw.prod(-1) // self.qwenvl.visual.spatial_merge_size**2).tolist()
+W1127 03:41:46.213000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:41:46.213000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Use tlparse to see full graph. (https://github.com/pytorch/tlparse?tab=readme-ov-file#tlparse-parse-structured-pt2-logs)
+W1127 03:41:46.213000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Traceback:
+W1127 03:41:46.213000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 244, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:41:46.213000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]         image_embeds = torch.stack(image_chunks, dim=0)
+W1127 03:41:46.213000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:41:46.213000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:41:46.213000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]  For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0219.html
+W1127 03:41:46.292000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] Backend compiler exception
+W1127 03:41:46.292000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]   Explanation: Backend compiler `inductor` failed with aten._local_scalar_dense.default
+W1127 03:41:46.292000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:41:46.292000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     While executing %item : [num_users=8] = call_method[target=item](args = (%getitem,), kwargs = {})
+W1127 03:41:46.292000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Original traceback:
+W1127 03:41:46.292000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 238, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:41:46.292000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]         split_sizes = (image_grid_thw.prod(-1) // self.qwenvl.visual.spatial_merge_size**2).tolist()
+W1127 03:41:46.292000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:41:46.292000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Use tlparse to see full graph. (https://github.com/pytorch/tlparse?tab=readme-ov-file#tlparse-parse-structured-pt2-logs). Adding a graph break.
+W1127 03:41:46.292000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]   Hint: Report an issue to the backend compiler repo.
+W1127 03:41:46.292000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:41:46.292000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]   Developer debug context: Backend: inductor
+W1127 03:41:46.292000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Exception:aten._local_scalar_dense.default
+W1127 03:41:46.292000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:41:46.292000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     While executing %item : [num_users=8] = call_method[target=item](args = (%getitem,), kwargs = {})
+W1127 03:41:46.292000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Original traceback:
+W1127 03:41:46.292000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 238, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:41:46.292000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]         split_sizes = (image_grid_thw.prod(-1) // self.qwenvl.visual.spatial_merge_size**2).tolist()
+W1127 03:41:46.292000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:41:46.292000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Use tlparse to see full graph. (https://github.com/pytorch/tlparse?tab=readme-ov-file#tlparse-parse-structured-pt2-logs)
+W1127 03:41:46.292000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Traceback:
+W1127 03:41:46.292000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 244, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:41:46.292000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]         image_embeds = torch.stack(image_chunks, dim=0)
+W1127 03:41:46.292000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:41:46.292000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:41:46.292000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]  For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0219.html
+V1127 03:41:47.751000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/1] [__recompiles] Recompiling function __call__ in /home/liuyue/miniconda3/envs/robottt/lib/python3.12/site-packages/transformers/modeling_layers.py:60
+V1127 03:41:47.751000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:47.751000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/1] [__recompiles]     - 19/0: len(args) == 1                                           # return super().__call__(*args, **kwargs)  # transformers/modeling_layers.py:94 in __call__
+V1127 03:41:47.985000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/1] [__recompiles] Recompiling function _apply_deepstack in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:298
+V1127 03:41:47.985000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:47.985000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/1] [__recompiles]     - 23/0: layer_idx == 0                                           # and layer_idx < len(deepstack_visual_embeds)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:302 in _apply_deepstack
+V1127 03:41:48.077000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/2] [__recompiles] Recompiling function _apply_deepstack in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:298
+V1127 03:41:48.077000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/2] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:48.077000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/2] [__recompiles]     - 23/1: layer_idx == 1  # deepstack_visual_embeds[layer_idx],  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:307 in _apply_deepstack (_dynamo/variables/lists.py:126 in getitem_const)
+V1127 03:41:48.077000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/2] [__recompiles]     - 23/0: layer_idx == 0                                           # and layer_idx < len(deepstack_visual_embeds)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:302 in _apply_deepstack
+V1127 03:41:48.167000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles] Recompiling function _apply_deepstack in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:298
+V1127 03:41:48.167000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:48.167000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles]     - 23/2: layer_idx == 2  # deepstack_visual_embeds[layer_idx],  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:307 in _apply_deepstack (_dynamo/variables/lists.py:126 in getitem_const)
+V1127 03:41:48.167000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles]     - 23/1: layer_idx == 1  # deepstack_visual_embeds[layer_idx],  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:307 in _apply_deepstack (_dynamo/variables/lists.py:126 in getitem_const)
+V1127 03:41:48.167000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles]     - 23/0: layer_idx == 0                                           # and layer_idx < len(deepstack_visual_embeds)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:302 in _apply_deepstack
+/home/liuyue/miniconda3/envs/robottt/lib/python3.12/site-packages/torch/_dynamo/variables/functions.py:1692: UserWarning: Dynamo detected a call to a `functools.lru_cache`-wrapped function. Dynamo ignores the cache wrapper and directly traces the wrapped function. Silent incorrectness is only a *potential* risk, not something we have observed. Enable TORCH_LOGS="+dynamo" for a DEBUG stack trace.
+  torch._dynamo.utils.warn_once(msg)
+V1127 03:41:50.591000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/2] [__recompiles] Recompiling function __call__ in /home/liuyue/miniconda3/envs/robottt/lib/python3.12/site-packages/transformers/modeling_layers.py:60
+V1127 03:41:50.591000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/2] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:50.591000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/2] [__recompiles]     - 19/1: len(args) == 4                                           # return super().__call__(*args, **kwargs)  # transformers/modeling_layers.py:94 in __call__
+V1127 03:41:50.591000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/2] [__recompiles]     - 19/0: tensor 'args[0]' size mismatch at index 1. expected 218, actual 51
+V1127 03:41:50.792000 3038185 site-packages/torch/_dynamo/guards.py:4181] [20/1] [__recompiles] Recompiling function apply_mrope in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:275
+V1127 03:41:50.792000 3038185 site-packages/torch/_dynamo/guards.py:4181] [20/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:50.792000 3038185 site-packages/torch/_dynamo/guards.py:4181] [20/1] [__recompiles]     - 20/0: tensor 'key_states' size mismatch at index 1. expected 218, actual 51
+V1127 03:41:51.115000 3038185 site-packages/torch/_dynamo/guards.py:4181] [22/1] [__recompiles] Recompiling function our_eager_attention_forward in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/utils.py:225
+V1127 03:41:51.115000 3038185 site-packages/torch/_dynamo/guards.py:4181] [22/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:51.115000 3038185 site-packages/torch/_dynamo/guards.py:4181] [22/1] [__recompiles]     - 22/0: tensor 'key_states' size mismatch at index 1. expected 218, actual 269
+W1127 03:41:51.351000 3038185 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [22/1] _maybe_guard_rel() was called on non-relation expression Eq(s49, 1) | Eq(s49, s11)
+V1127 03:41:51.507000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/3] [__recompiles] Recompiling function __call__ in /home/liuyue/miniconda3/envs/robottt/lib/python3.12/site-packages/transformers/modeling_layers.py:60
+V1127 03:41:51.507000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/3] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:51.507000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/3] [__recompiles]     - 19/2: len(args) == 1                                           # return super().__call__(*args, **kwargs)  # transformers/modeling_layers.py:94 in __call__
+V1127 03:41:51.507000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/3] [__recompiles]     - 19/1: tensor 'args[0]' size mismatch at index 1. expected 218, actual 51
+V1127 03:41:51.507000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/3] [__recompiles]     - 19/0: len(args) == 1                                           # return super().__call__(*args, **kwargs)  # transformers/modeling_layers.py:94 in __call__
+/home/liuyue/miniconda3/envs/robottt/lib/python3.12/site-packages/torch/_dynamo/variables/functions.py:1598: UserWarning: Dynamo does not know how to trace the builtin `<unknown module>.CContainerBase.__new__.` This function is either a Python builtin (e.g. _warnings.warn) or a third-party C/C++ Python extension (perhaps created with pybind).
+If it is a Python builtin, please file an issue on GitHub so the PyTorch team can add support for it and see the next case for a workaround.
+If it is a third-party C/C++ Python extension, please either wrap it into a PyTorch-understood custom operator (see https://pytorch.org/tutorials/advanced/custom_ops_landing_page.html for more details) or, if it is traceable, use `torch.compiler.allow_in_graph`.
+  torch._dynamo.utils.warn_once(explanation + "\n" + "\n".join(hints))
+V1127 03:41:52.649000 3038185 site-packages/torch/_dynamo/guards.py:4181] [35/1] [__recompiles] Recompiling function convert in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tvm_ffi/_convert.py:40
+V1127 03:41:52.649000 3038185 site-packages/torch/_dynamo/guards.py:4181] [35/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:52.649000 3038185 site-packages/torch/_dynamo/guards.py:4181] [35/1] [__recompiles]     - 35/0: ___check_type_id(value, 93916556788640)                  # if isinstance(  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tvm_ffi/_convert.py:94 in convert
+V1127 03:41:52.690000 3038185 site-packages/torch/_dynamo/guards.py:4181] [35/2] [__recompiles] Recompiling function convert in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tvm_ffi/_convert.py:40
+V1127 03:41:52.690000 3038185 site-packages/torch/_dynamo/guards.py:4181] [35/2] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:52.690000 3038185 site-packages/torch/_dynamo/guards.py:4181] [35/2] [__recompiles]     - 35/1: value == 'c'                                             # if isinstance(  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tvm_ffi/_convert.py:94 in convert
+V1127 03:41:52.690000 3038185 site-packages/torch/_dynamo/guards.py:4181] [35/2] [__recompiles]     - 35/0: ___check_type_id(value, 93916556788640)                  # if isinstance(  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tvm_ffi/_convert.py:94 in convert
+V1127 03:41:52.714000 3038185 site-packages/torch/_dynamo/guards.py:4181] [35/3] [__recompiles] Recompiling function convert in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tvm_ffi/_convert.py:40
+V1127 03:41:52.714000 3038185 site-packages/torch/_dynamo/guards.py:4181] [35/3] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:52.714000 3038185 site-packages/torch/_dynamo/guards.py:4181] [35/3] [__recompiles]     - 35/2: ___check_type_id(value, 93916556792032)                  # if isinstance(  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tvm_ffi/_convert.py:94 in convert
+V1127 03:41:52.714000 3038185 site-packages/torch/_dynamo/guards.py:4181] [35/3] [__recompiles]     - 35/1: value == 'c'                                             # if isinstance(  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tvm_ffi/_convert.py:94 in convert
+V1127 03:41:52.714000 3038185 site-packages/torch/_dynamo/guards.py:4181] [35/3] [__recompiles]     - 35/0: ___check_type_id(value, 93916556788640)                  # if isinstance(  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tvm_ffi/_convert.py:94 in convert
+V1127 03:41:53.099000 3038185 site-packages/torch/_dynamo/guards.py:4181] [37/1] [__recompiles] Recompiling function __call__ in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tilelang/jit/kernel.py:206
+V1127 03:41:53.099000 3038185 site-packages/torch/_dynamo/guards.py:4181] [37/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:53.099000 3038185 site-packages/torch/_dynamo/guards.py:4181] [37/1] [__recompiles]     - 37/0: tensor 'args[0]' rank mismatch. expected 3, actual 4
+V1127 03:41:53.578000 3038185 site-packages/torch/_dynamo/guards.py:4181] [38/1] [__recompiles] Recompiling function func in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tilelang/jit/adapter/tvm_ffi.py:353
+V1127 03:41:53.578000 3038185 site-packages/torch/_dynamo/guards.py:4181] [38/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:53.578000 3038185 site-packages/torch/_dynamo/guards.py:4181] [38/1] [__recompiles]     - 38/0: tensor 'inputs[0]' rank mismatch. expected 3, actual 4
+V1127 03:41:53.833000 3038185 site-packages/torch/_dynamo/guards.py:4181] [37/2] [__recompiles] Recompiling function __call__ in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tilelang/jit/kernel.py:206
+V1127 03:41:53.833000 3038185 site-packages/torch/_dynamo/guards.py:4181] [37/2] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:53.833000 3038185 site-packages/torch/_dynamo/guards.py:4181] [37/2] [__recompiles]     - 37/1: len(args) == 3                                           # return self.torch_function(*args, **kwds)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tilelang/jit/kernel.py:222 in __call__
+V1127 03:41:53.833000 3038185 site-packages/torch/_dynamo/guards.py:4181] [37/2] [__recompiles]     - 37/0: len(args) == 3                                           # return self.torch_function(*args, **kwds)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tilelang/jit/kernel.py:222 in __call__
+V1127 03:41:53.872000 3038185 site-packages/torch/_dynamo/guards.py:4181] [38/2] [__recompiles] Recompiling function func in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tilelang/jit/adapter/tvm_ffi.py:353
+V1127 03:41:53.872000 3038185 site-packages/torch/_dynamo/guards.py:4181] [38/2] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:53.872000 3038185 site-packages/torch/_dynamo/guards.py:4181] [38/2] [__recompiles]     - 38/1: len(inputs) == 3                                         # if len(inputs) != expected_inputs:  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tilelang/jit/adapter/tvm_ffi.py:355 in func
+V1127 03:41:53.872000 3038185 site-packages/torch/_dynamo/guards.py:4181] [38/2] [__recompiles]     - 38/0: len(inputs) == 3                                         # if len(inputs) != expected_inputs:  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tilelang/jit/adapter/tvm_ffi.py:355 in func
+V1127 03:41:54.060000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/1] [__recompiles] Recompiling function fn in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:180
+V1127 03:41:54.060000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:54.060000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/1] [__recompiles]     - 33/0: layer == 0                                               # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn
+V1127 03:41:54.189000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/1] [__recompiles] Recompiling function torch_dynamo_resume_in_fn_at_207 in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:207
+V1127 03:41:54.189000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:54.189000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/1] [__recompiles]     - 46/0: self.read_calls[0] == 0                                  # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:54.243000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/2] [__recompiles] Recompiling function fn in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:180
+V1127 03:41:54.243000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/2] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:54.243000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/2] [__recompiles]     - 33/1: layer == 4  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:54.243000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/2] [__recompiles]     - 33/0: layer == 0                                               # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn
+V1127 03:41:54.371000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/2] [__recompiles] Recompiling function torch_dynamo_resume_in_fn_at_207 in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:207
+V1127 03:41:54.371000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/2] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:54.371000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/2] [__recompiles]     - 46/1: self.read_calls[4] == 0                                  # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:54.371000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/2] [__recompiles]     - 46/0: self.read_calls[0] == 0                                  # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:54.427000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/3] [__recompiles] Recompiling function fn in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:180
+V1127 03:41:54.427000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/3] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:54.427000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/3] [__recompiles]     - 33/2: layer == 8  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:54.427000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/3] [__recompiles]     - 33/1: layer == 4  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:54.427000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/3] [__recompiles]     - 33/0: layer == 0                                               # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn
+V1127 03:41:54.558000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/3] [__recompiles] Recompiling function torch_dynamo_resume_in_fn_at_207 in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:207
+V1127 03:41:54.558000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/3] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:54.558000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/3] [__recompiles]     - 46/2: self.read_calls[8] == 0                                  # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:54.558000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/3] [__recompiles]     - 46/1: self.read_calls[4] == 0                                  # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:54.558000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/3] [__recompiles]     - 46/0: self.read_calls[0] == 0                                  # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:54.612000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/4] [__recompiles] Recompiling function fn in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:180
+V1127 03:41:54.612000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/4] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:54.612000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/4] [__recompiles]     - 33/3: layer == 12  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:54.612000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/4] [__recompiles]     - 33/2: layer == 8  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:54.612000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/4] [__recompiles]     - 33/1: layer == 4  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:54.612000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/4] [__recompiles]     - 33/0: layer == 0                                               # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn
+V1127 03:41:54.744000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/4] [__recompiles] Recompiling function torch_dynamo_resume_in_fn_at_207 in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:207
+V1127 03:41:54.744000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/4] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:54.744000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/4] [__recompiles]     - 46/3: self.read_calls[12] == 0                                 # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:54.744000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/4] [__recompiles]     - 46/2: self.read_calls[8] == 0                                  # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:54.744000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/4] [__recompiles]     - 46/1: self.read_calls[4] == 0                                  # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:54.744000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/4] [__recompiles]     - 46/0: self.read_calls[0] == 0                                  # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:54.796000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/5] [__recompiles] Recompiling function fn in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:180
+V1127 03:41:54.796000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/5] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:54.796000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/5] [__recompiles]     - 33/4: layer == 16  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:54.796000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/5] [__recompiles]     - 33/3: layer == 12  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:54.796000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/5] [__recompiles]     - 33/2: layer == 8  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:54.796000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/5] [__recompiles]     - 33/1: layer == 4  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:54.796000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/5] [__recompiles]     - 33/0: layer == 0                                               # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn
+V1127 03:41:54.926000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/5] [__recompiles] Recompiling function torch_dynamo_resume_in_fn_at_207 in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:207
+V1127 03:41:54.926000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/5] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:54.926000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/5] [__recompiles]     - 46/4: self.read_calls[16] == 0                                 # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:54.926000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/5] [__recompiles]     - 46/3: self.read_calls[12] == 0                                 # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:54.926000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/5] [__recompiles]     - 46/2: self.read_calls[8] == 0                                  # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:54.926000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/5] [__recompiles]     - 46/1: self.read_calls[4] == 0                                  # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:54.926000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/5] [__recompiles]     - 46/0: self.read_calls[0] == 0                                  # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:54.980000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/6] [__recompiles] Recompiling function fn in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:180
+V1127 03:41:54.980000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/6] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:54.980000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/6] [__recompiles]     - 33/5: layer == 20  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:54.980000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/6] [__recompiles]     - 33/4: layer == 16  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:54.980000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/6] [__recompiles]     - 33/3: layer == 12  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:54.980000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/6] [__recompiles]     - 33/2: layer == 8  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:54.980000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/6] [__recompiles]     - 33/1: layer == 4  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:54.980000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/6] [__recompiles]     - 33/0: layer == 0                                               # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn
+V1127 03:41:55.119000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/6] [__recompiles] Recompiling function torch_dynamo_resume_in_fn_at_207 in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:207
+V1127 03:41:55.119000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/6] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:55.119000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/6] [__recompiles]     - 46/5: self.read_calls[20] == 0                                 # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:55.119000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/6] [__recompiles]     - 46/4: self.read_calls[16] == 0                                 # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:55.119000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/6] [__recompiles]     - 46/3: self.read_calls[12] == 0                                 # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:55.119000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/6] [__recompiles]     - 46/2: self.read_calls[8] == 0                                  # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:55.119000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/6] [__recompiles]     - 46/1: self.read_calls[4] == 0                                  # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:55.119000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/6] [__recompiles]     - 46/0: self.read_calls[0] == 0                                  # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:55.174000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/7] [__recompiles] Recompiling function fn in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:180
+V1127 03:41:55.174000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/7] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:55.174000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/7] [__recompiles]     - 33/6: layer == 24  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:55.174000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/7] [__recompiles]     - 33/5: layer == 20  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:55.174000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/7] [__recompiles]     - 33/4: layer == 16  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:55.174000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/7] [__recompiles]     - 33/3: layer == 12  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:55.174000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/7] [__recompiles]     - 33/2: layer == 8  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:55.174000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/7] [__recompiles]     - 33/1: layer == 4  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:55.174000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/7] [__recompiles]     - 33/0: layer == 0                                               # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn
+V1127 03:41:55.300000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/7] [__recompiles] Recompiling function torch_dynamo_resume_in_fn_at_207 in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:207
+V1127 03:41:55.300000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/7] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:55.300000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/7] [__recompiles]     - 46/6: self.read_calls[24] == 0                                 # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:55.300000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/7] [__recompiles]     - 46/5: self.read_calls[20] == 0                                 # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:55.300000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/7] [__recompiles]     - 46/4: self.read_calls[16] == 0                                 # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:55.300000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/7] [__recompiles]     - 46/3: self.read_calls[12] == 0                                 # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:55.300000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/7] [__recompiles]     - 46/2: self.read_calls[8] == 0                                  # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:55.300000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/7] [__recompiles]     - 46/1: self.read_calls[4] == 0                                  # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:55.300000 3038185 site-packages/torch/_dynamo/guards.py:4181] [46/7] [__recompiles]     - 46/0: self.read_calls[0] == 0                                  # self.read_calls[layer]+=1  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:216 in torch_dynamo_resume_in_fn_at_207
+V1127 03:41:55.355000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/8] [__recompiles] Recompiling function fn in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:180
+V1127 03:41:55.355000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/8] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:41:55.355000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/8] [__recompiles]     - 33/7: layer == 28  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:55.355000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/8] [__recompiles]     - 33/6: layer == 24  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:55.355000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/8] [__recompiles]     - 33/5: layer == 20  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:55.355000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/8] [__recompiles]     - 33/4: layer == 16  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:55.355000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/8] [__recompiles]     - 33/3: layer == 12  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:55.355000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/8] [__recompiles]     - 33/2: layer == 8  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:55.355000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/8] [__recompiles]     - 33/1: layer == 4  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:41:55.355000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/8] [__recompiles]     - 33/0: layer == 0                                               # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn
+W1127 03:41:55.355000 3038185 site-packages/torch/_dynamo/convert_frame.py:1358] [33/8] torch._dynamo hit config.recompile_limit (8)
+W1127 03:41:55.355000 3038185 site-packages/torch/_dynamo/convert_frame.py:1358] [33/8]    function: 'fn' (/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:180)
+W1127 03:41:55.355000 3038185 site-packages/torch/_dynamo/convert_frame.py:1358] [33/8]    last reason: 33/7: layer == 28  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+W1127 03:41:55.355000 3038185 site-packages/torch/_dynamo/convert_frame.py:1358] [33/8] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+W1127 03:41:55.355000 3038185 site-packages/torch/_dynamo/convert_frame.py:1358] [33/8] To diagnose recompilation issues, see https://pytorch.org/docs/main/torch.compiler_troubleshooting.html
+W1127 03:41:59.352000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] Backend compiler exception
+W1127 03:41:59.352000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]   Explanation: Backend compiler `inductor` failed with aten._local_scalar_dense.default
+W1127 03:41:59.352000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:41:59.352000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     While executing %item : [num_users=8] = call_method[target=item](args = (%getitem,), kwargs = {})
+W1127 03:41:59.352000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Original traceback:
+W1127 03:41:59.352000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 238, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:41:59.352000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]         split_sizes = (image_grid_thw.prod(-1) // self.qwenvl.visual.spatial_merge_size**2).tolist()
+W1127 03:41:59.352000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:41:59.352000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Use tlparse to see full graph. (https://github.com/pytorch/tlparse?tab=readme-ov-file#tlparse-parse-structured-pt2-logs). Adding a graph break.
+W1127 03:41:59.352000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]   Hint: Report an issue to the backend compiler repo.
+W1127 03:41:59.352000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:41:59.352000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]   Developer debug context: Backend: inductor
+W1127 03:41:59.352000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Exception:aten._local_scalar_dense.default
+W1127 03:41:59.352000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:41:59.352000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     While executing %item : [num_users=8] = call_method[target=item](args = (%getitem,), kwargs = {})
+W1127 03:41:59.352000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Original traceback:
+W1127 03:41:59.352000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 238, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:41:59.352000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]         split_sizes = (image_grid_thw.prod(-1) // self.qwenvl.visual.spatial_merge_size**2).tolist()
+W1127 03:41:59.352000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:41:59.352000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Use tlparse to see full graph. (https://github.com/pytorch/tlparse?tab=readme-ov-file#tlparse-parse-structured-pt2-logs)
+W1127 03:41:59.352000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Traceback:
+W1127 03:41:59.352000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 244, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:41:59.352000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]         image_embeds = torch.stack(image_chunks, dim=0)
+W1127 03:41:59.352000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:41:59.352000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:41:59.352000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]  For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0219.html
+W1127 03:41:59.433000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] Backend compiler exception
+W1127 03:41:59.433000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]   Explanation: Backend compiler `inductor` failed with aten._local_scalar_dense.default
+W1127 03:41:59.433000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:41:59.433000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     While executing %item : [num_users=8] = call_method[target=item](args = (%getitem,), kwargs = {})
+W1127 03:41:59.433000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Original traceback:
+W1127 03:41:59.433000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 238, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:41:59.433000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]         split_sizes = (image_grid_thw.prod(-1) // self.qwenvl.visual.spatial_merge_size**2).tolist()
+W1127 03:41:59.433000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:41:59.433000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Use tlparse to see full graph. (https://github.com/pytorch/tlparse?tab=readme-ov-file#tlparse-parse-structured-pt2-logs). Adding a graph break.
+W1127 03:41:59.433000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]   Hint: Report an issue to the backend compiler repo.
+W1127 03:41:59.433000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:41:59.433000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]   Developer debug context: Backend: inductor
+W1127 03:41:59.433000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Exception:aten._local_scalar_dense.default
+W1127 03:41:59.433000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:41:59.433000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     While executing %item : [num_users=8] = call_method[target=item](args = (%getitem,), kwargs = {})
+W1127 03:41:59.433000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Original traceback:
+W1127 03:41:59.433000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 238, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:41:59.433000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]         split_sizes = (image_grid_thw.prod(-1) // self.qwenvl.visual.spatial_merge_size**2).tolist()
+W1127 03:41:59.433000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:41:59.433000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Use tlparse to see full graph. (https://github.com/pytorch/tlparse?tab=readme-ov-file#tlparse-parse-structured-pt2-logs)
+W1127 03:41:59.433000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Traceback:
+W1127 03:41:59.433000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 244, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:41:59.433000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]         image_embeds = torch.stack(image_chunks, dim=0)
+W1127 03:41:59.433000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:41:59.433000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:41:59.433000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]  For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0219.html
+V1127 03:42:01.072000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/1] [__recompiles] Recompiling function __call__ in /home/liuyue/miniconda3/envs/robottt/lib/python3.12/site-packages/transformers/modeling_layers.py:60
+V1127 03:42:01.072000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:42:01.072000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/1] [__recompiles]     - 19/0: len(args) == 1                                           # return super().__call__(*args, **kwargs)  # transformers/modeling_layers.py:94 in __call__
+V1127 03:42:01.433000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/1] [__recompiles] Recompiling function _apply_deepstack in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:298
+V1127 03:42:01.433000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:42:01.433000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/1] [__recompiles]     - 23/0: layer_idx == 0                                           # and layer_idx < len(deepstack_visual_embeds)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:302 in _apply_deepstack
+V1127 03:42:01.534000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/2] [__recompiles] Recompiling function _apply_deepstack in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:298
+V1127 03:42:01.534000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/2] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:42:01.534000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/2] [__recompiles]     - 23/1: layer_idx == 1  # deepstack_visual_embeds[layer_idx],  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:307 in _apply_deepstack (_dynamo/variables/lists.py:126 in getitem_const)
+V1127 03:42:01.534000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/2] [__recompiles]     - 23/0: layer_idx == 0                                           # and layer_idx < len(deepstack_visual_embeds)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:302 in _apply_deepstack
+V1127 03:42:01.628000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles] Recompiling function _apply_deepstack in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:298
+V1127 03:42:01.628000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:42:01.628000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles]     - 23/2: layer_idx == 2  # deepstack_visual_embeds[layer_idx],  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:307 in _apply_deepstack (_dynamo/variables/lists.py:126 in getitem_const)
+V1127 03:42:01.628000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles]     - 23/1: layer_idx == 1  # deepstack_visual_embeds[layer_idx],  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:307 in _apply_deepstack (_dynamo/variables/lists.py:126 in getitem_const)
+V1127 03:42:01.628000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles]     - 23/0: layer_idx == 0                                           # and layer_idx < len(deepstack_visual_embeds)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:302 in _apply_deepstack
+/home/liuyue/miniconda3/envs/robottt/lib/python3.12/site-packages/torch/_dynamo/variables/functions.py:1692: UserWarning: Dynamo detected a call to a `functools.lru_cache`-wrapped function. Dynamo ignores the cache wrapper and directly traces the wrapped function. Silent incorrectness is only a *potential* risk, not something we have observed. Enable TORCH_LOGS="+dynamo" for a DEBUG stack trace.
+  torch._dynamo.utils.warn_once(msg)
+V1127 03:42:03.438000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/2] [__recompiles] Recompiling function __call__ in /home/liuyue/miniconda3/envs/robottt/lib/python3.12/site-packages/transformers/modeling_layers.py:60
+V1127 03:42:03.438000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/2] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:42:03.438000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/2] [__recompiles]     - 19/1: len(args) == 4                                           # return super().__call__(*args, **kwargs)  # transformers/modeling_layers.py:94 in __call__
+V1127 03:42:03.438000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/2] [__recompiles]     - 19/0: tensor 'args[0]' size mismatch at index 1. expected 218, actual 51
+V1127 03:42:03.614000 3038185 site-packages/torch/_dynamo/guards.py:4181] [20/1] [__recompiles] Recompiling function apply_mrope in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:275
+V1127 03:42:03.614000 3038185 site-packages/torch/_dynamo/guards.py:4181] [20/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:42:03.614000 3038185 site-packages/torch/_dynamo/guards.py:4181] [20/1] [__recompiles]     - 20/0: tensor 'key_states' size mismatch at index 1. expected 218, actual 51
+V1127 03:42:03.890000 3038185 site-packages/torch/_dynamo/guards.py:4181] [22/1] [__recompiles] Recompiling function our_eager_attention_forward in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/utils.py:225
+V1127 03:42:03.890000 3038185 site-packages/torch/_dynamo/guards.py:4181] [22/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:42:03.890000 3038185 site-packages/torch/_dynamo/guards.py:4181] [22/1] [__recompiles]     - 22/0: tensor 'key_states' size mismatch at index 1. expected 218, actual 269
+W1127 03:42:04.070000 3038185 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [22/1] _maybe_guard_rel() was called on non-relation expression Eq(s49, 1) | Eq(s49, s11)
+V1127 03:42:04.204000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/3] [__recompiles] Recompiling function __call__ in /home/liuyue/miniconda3/envs/robottt/lib/python3.12/site-packages/transformers/modeling_layers.py:60
+V1127 03:42:04.204000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/3] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:42:04.204000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/3] [__recompiles]     - 19/2: len(args) == 1                                           # return super().__call__(*args, **kwargs)  # transformers/modeling_layers.py:94 in __call__
+V1127 03:42:04.204000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/3] [__recompiles]     - 19/1: tensor 'args[0]' size mismatch at index 1. expected 218, actual 51
+V1127 03:42:04.204000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/3] [__recompiles]     - 19/0: len(args) == 1                                           # return super().__call__(*args, **kwargs)  # transformers/modeling_layers.py:94 in __call__
+V1127 03:42:05.534000 3038185 site-packages/torch/_dynamo/guards.py:4181] [36/1] [__recompiles] Recompiling function __call__ in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tilelang/jit/kernel.py:206
+V1127 03:42:05.534000 3038185 site-packages/torch/_dynamo/guards.py:4181] [36/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:42:05.534000 3038185 site-packages/torch/_dynamo/guards.py:4181] [36/1] [__recompiles]     - 36/0: tensor 'args[0]' rank mismatch. expected 3, actual 4
+V1127 03:42:05.569000 3038185 site-packages/torch/_dynamo/guards.py:4181] [37/1] [__recompiles] Recompiling function func in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tilelang/jit/adapter/tvm_ffi.py:353
+V1127 03:42:05.569000 3038185 site-packages/torch/_dynamo/guards.py:4181] [37/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:42:05.569000 3038185 site-packages/torch/_dynamo/guards.py:4181] [37/1] [__recompiles]     - 37/0: tensor 'inputs[0]' rank mismatch. expected 3, actual 4
+V1127 03:42:05.608000 3038185 site-packages/torch/_dynamo/guards.py:4181] [38/1] [__recompiles] Recompiling function __call__ in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tvm_ffi/module.py:296
+V1127 03:42:05.608000 3038185 site-packages/torch/_dynamo/guards.py:4181] [38/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:42:05.608000 3038185 site-packages/torch/_dynamo/guards.py:4181] [38/1] [__recompiles]     - 38/0: tensor 'args[0]' rank mismatch. expected 3, actual 4
+V1127 03:42:05.808000 3038185 site-packages/torch/_dynamo/guards.py:4181] [36/2] [__recompiles] Recompiling function __call__ in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tilelang/jit/kernel.py:206
+V1127 03:42:05.808000 3038185 site-packages/torch/_dynamo/guards.py:4181] [36/2] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:42:05.808000 3038185 site-packages/torch/_dynamo/guards.py:4181] [36/2] [__recompiles]     - 36/1: len(args) == 3                                           # return self.torch_function(*args, **kwds)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tilelang/jit/kernel.py:222 in __call__
+V1127 03:42:05.808000 3038185 site-packages/torch/_dynamo/guards.py:4181] [36/2] [__recompiles]     - 36/0: len(args) == 3                                           # return self.torch_function(*args, **kwds)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tilelang/jit/kernel.py:222 in __call__
+V1127 03:42:05.837000 3038185 site-packages/torch/_dynamo/guards.py:4181] [37/2] [__recompiles] Recompiling function func in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tilelang/jit/adapter/tvm_ffi.py:353
+V1127 03:42:05.837000 3038185 site-packages/torch/_dynamo/guards.py:4181] [37/2] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:42:05.837000 3038185 site-packages/torch/_dynamo/guards.py:4181] [37/2] [__recompiles]     - 37/1: len(inputs) == 3                                         # if len(inputs) != expected_inputs:  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tilelang/jit/adapter/tvm_ffi.py:355 in func
+V1127 03:42:05.837000 3038185 site-packages/torch/_dynamo/guards.py:4181] [37/2] [__recompiles]     - 37/0: len(inputs) == 3                                         # if len(inputs) != expected_inputs:  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tilelang/jit/adapter/tvm_ffi.py:355 in func
+V1127 03:42:05.886000 3038185 site-packages/torch/_dynamo/guards.py:4181] [38/2] [__recompiles] Recompiling function __call__ in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tvm_ffi/module.py:296
+V1127 03:42:05.886000 3038185 site-packages/torch/_dynamo/guards.py:4181] [38/2] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:42:05.886000 3038185 site-packages/torch/_dynamo/guards.py:4181] [38/2] [__recompiles]     - 38/1: len(args) == 4                                           # return self.main(*args)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tvm_ffi/module.py:299 in __call__
+V1127 03:42:05.886000 3038185 site-packages/torch/_dynamo/guards.py:4181] [38/2] [__recompiles]     - 38/0: len(args) == 4                                           # return self.main(*args)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/.venv/lib/python3.12/site-packages/tvm_ffi/module.py:299 in __call__
+V1127 03:42:06.023000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/1] [__recompiles] Recompiling function fn in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:180
+V1127 03:42:06.023000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:42:06.023000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/1] [__recompiles]     - 33/0: layer == 0                                               # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn
+V1127 03:42:06.159000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/2] [__recompiles] Recompiling function fn in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:180
+V1127 03:42:06.159000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/2] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:42:06.159000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/2] [__recompiles]     - 33/1: layer == 4  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.159000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/2] [__recompiles]     - 33/0: layer == 0                                               # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn
+V1127 03:42:06.288000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/3] [__recompiles] Recompiling function fn in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:180
+V1127 03:42:06.288000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/3] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:42:06.288000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/3] [__recompiles]     - 33/2: layer == 8  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.288000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/3] [__recompiles]     - 33/1: layer == 4  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.288000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/3] [__recompiles]     - 33/0: layer == 0                                               # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn
+V1127 03:42:06.420000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/4] [__recompiles] Recompiling function fn in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:180
+V1127 03:42:06.420000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/4] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:42:06.420000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/4] [__recompiles]     - 33/3: layer == 12  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.420000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/4] [__recompiles]     - 33/2: layer == 8  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.420000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/4] [__recompiles]     - 33/1: layer == 4  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.420000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/4] [__recompiles]     - 33/0: layer == 0                                               # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn
+V1127 03:42:06.547000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/5] [__recompiles] Recompiling function fn in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:180
+V1127 03:42:06.547000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/5] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:42:06.547000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/5] [__recompiles]     - 33/4: layer == 16  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.547000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/5] [__recompiles]     - 33/3: layer == 12  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.547000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/5] [__recompiles]     - 33/2: layer == 8  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.547000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/5] [__recompiles]     - 33/1: layer == 4  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.547000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/5] [__recompiles]     - 33/0: layer == 0                                               # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn
+V1127 03:42:06.677000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/6] [__recompiles] Recompiling function fn in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:180
+V1127 03:42:06.677000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/6] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:42:06.677000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/6] [__recompiles]     - 33/5: layer == 20  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.677000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/6] [__recompiles]     - 33/4: layer == 16  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.677000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/6] [__recompiles]     - 33/3: layer == 12  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.677000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/6] [__recompiles]     - 33/2: layer == 8  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.677000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/6] [__recompiles]     - 33/1: layer == 4  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.677000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/6] [__recompiles]     - 33/0: layer == 0                                               # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn
+V1127 03:42:06.811000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/7] [__recompiles] Recompiling function fn in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:180
+V1127 03:42:06.811000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/7] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:42:06.811000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/7] [__recompiles]     - 33/6: layer == 24  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.811000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/7] [__recompiles]     - 33/5: layer == 20  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.811000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/7] [__recompiles]     - 33/4: layer == 16  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.811000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/7] [__recompiles]     - 33/3: layer == 12  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.811000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/7] [__recompiles]     - 33/2: layer == 8  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.811000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/7] [__recompiles]     - 33/1: layer == 4  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.811000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/7] [__recompiles]     - 33/0: layer == 0                                               # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn
+V1127 03:42:06.941000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/8] [__recompiles] Recompiling function fn in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:180
+V1127 03:42:06.941000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/8] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:42:06.941000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/8] [__recompiles]     - 33/7: layer == 28  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.941000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/8] [__recompiles]     - 33/6: layer == 24  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.941000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/8] [__recompiles]     - 33/5: layer == 20  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.941000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/8] [__recompiles]     - 33/4: layer == 16  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.941000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/8] [__recompiles]     - 33/3: layer == 12  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.941000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/8] [__recompiles]     - 33/2: layer == 8  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.941000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/8] [__recompiles]     - 33/1: layer == 4  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+V1127 03:42:06.941000 3038185 site-packages/torch/_dynamo/guards.py:4181] [33/8] [__recompiles]     - 33/0: layer == 0                                               # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn
+W1127 03:42:06.941000 3038185 site-packages/torch/_dynamo/convert_frame.py:1358] [33/8] torch._dynamo hit config.recompile_limit (8)
+W1127 03:42:06.941000 3038185 site-packages/torch/_dynamo/convert_frame.py:1358] [33/8]    function: 'fn' (/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:180)
+W1127 03:42:06.941000 3038185 site-packages/torch/_dynamo/convert_frame.py:1358] [33/8]    last reason: 33/7: layer == 28  # down,up=self.proj[layer]  # sparse-ttt-a100-20261127-ytSeTg/lingbot-e2e-probe/ttt-source-direct/sparse_ttt/integrations/lingbot_vla2.py:192 in fn (_dynamo/variables/tensor.py:1435 in evaluate_expr)
+W1127 03:42:06.941000 3038185 site-packages/torch/_dynamo/convert_frame.py:1358] [33/8] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+W1127 03:42:06.941000 3038185 site-packages/torch/_dynamo/convert_frame.py:1358] [33/8] To diagnose recompilation issues, see https://pytorch.org/docs/main/torch.compiler_troubleshooting.html
+2026-11-27T03:42:09.739698+00:00 paired plugin_nonzero 1/10: 700.302ms graph_delta=0
+2026-11-27T03:42:10.437671+00:00 paired plugin_nonzero 2/10: 697.699ms graph_delta=0
+2026-11-27T03:42:11.125444+00:00 paired plugin_nonzero 3/10: 687.523ms graph_delta=0
+2026-11-27T03:42:11.817034+00:00 paired plugin_nonzero 4/10: 691.347ms graph_delta=0
+2026-11-27T03:42:12.523466+00:00 paired plugin_nonzero 5/10: 706.188ms graph_delta=0
+2026-11-27T03:42:13.231392+00:00 paired plugin_nonzero 6/10: 707.683ms graph_delta=0
+2026-11-27T03:42:13.957461+00:00 paired plugin_nonzero 7/10: 725.789ms graph_delta=0
+2026-11-27T03:42:14.684221+00:00 paired plugin_nonzero 8/10: 726.495ms graph_delta=0
+2026-11-27T03:42:15.410804+00:00 paired plugin_nonzero 9/10: 726.333ms graph_delta=0
+2026-11-27T03:42:16.125742+00:00 paired plugin_nonzero 10/10: 714.696ms graph_delta=0
+W1127 03:42:27.611000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] Backend compiler exception
+W1127 03:42:27.611000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]   Explanation: Backend compiler `inductor` failed with aten._local_scalar_dense.default
+W1127 03:42:27.611000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:42:27.611000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     While executing %item : [num_users=8] = call_method[target=item](args = (%getitem,), kwargs = {})
+W1127 03:42:27.611000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Original traceback:
+W1127 03:42:27.611000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 238, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:42:27.611000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]         split_sizes = (image_grid_thw.prod(-1) // self.qwenvl.visual.spatial_merge_size**2).tolist()
+W1127 03:42:27.611000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:42:27.611000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Use tlparse to see full graph. (https://github.com/pytorch/tlparse?tab=readme-ov-file#tlparse-parse-structured-pt2-logs). Adding a graph break.
+W1127 03:42:27.611000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]   Hint: Report an issue to the backend compiler repo.
+W1127 03:42:27.611000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:42:27.611000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]   Developer debug context: Backend: inductor
+W1127 03:42:27.611000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Exception:aten._local_scalar_dense.default
+W1127 03:42:27.611000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:42:27.611000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     While executing %item : [num_users=8] = call_method[target=item](args = (%getitem,), kwargs = {})
+W1127 03:42:27.611000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Original traceback:
+W1127 03:42:27.611000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 238, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:42:27.611000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]         split_sizes = (image_grid_thw.prod(-1) // self.qwenvl.visual.spatial_merge_size**2).tolist()
+W1127 03:42:27.611000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:42:27.611000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Use tlparse to see full graph. (https://github.com/pytorch/tlparse?tab=readme-ov-file#tlparse-parse-structured-pt2-logs)
+W1127 03:42:27.611000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]     Traceback:
+W1127 03:42:27.611000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 244, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:42:27.611000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]         image_embeds = torch.stack(image_chunks, dim=0)
+W1127 03:42:27.611000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:42:27.611000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1] 
+W1127 03:42:27.611000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_1]  For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0219.html
+W1127 03:42:27.689000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] Backend compiler exception
+W1127 03:42:27.689000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]   Explanation: Backend compiler `inductor` failed with aten._local_scalar_dense.default
+W1127 03:42:27.689000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:42:27.689000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     While executing %item : [num_users=8] = call_method[target=item](args = (%getitem,), kwargs = {})
+W1127 03:42:27.689000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Original traceback:
+W1127 03:42:27.689000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 238, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:42:27.689000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]         split_sizes = (image_grid_thw.prod(-1) // self.qwenvl.visual.spatial_merge_size**2).tolist()
+W1127 03:42:27.689000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:42:27.689000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Use tlparse to see full graph. (https://github.com/pytorch/tlparse?tab=readme-ov-file#tlparse-parse-structured-pt2-logs). Adding a graph break.
+W1127 03:42:27.689000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]   Hint: Report an issue to the backend compiler repo.
+W1127 03:42:27.689000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:42:27.689000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]   Developer debug context: Backend: inductor
+W1127 03:42:27.689000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Exception:aten._local_scalar_dense.default
+W1127 03:42:27.689000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:42:27.689000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     While executing %item : [num_users=8] = call_method[target=item](args = (%getitem,), kwargs = {})
+W1127 03:42:27.689000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Original traceback:
+W1127 03:42:27.689000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 238, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:42:27.689000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]         split_sizes = (image_grid_thw.prod(-1) // self.qwenvl.visual.spatial_merge_size**2).tolist()
+W1127 03:42:27.689000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:42:27.689000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Use tlparse to see full graph. (https://github.com/pytorch/tlparse?tab=readme-ov-file#tlparse-parse-structured-pt2-logs)
+W1127 03:42:27.689000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]     Traceback:
+W1127 03:42:27.689000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]       File "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 244, in torch_dynamo_resume_in_get_image_features_at_228
+W1127 03:42:27.689000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]         image_embeds = torch.stack(image_chunks, dim=0)
+W1127 03:42:27.689000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:42:27.689000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2] 
+W1127 03:42:27.689000 3038185 site-packages/torch/_dynamo/exc.py:593] [8/0_2]  For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0219.html
+V1127 03:42:29.191000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/1] [__recompiles] Recompiling function __call__ in /home/liuyue/miniconda3/envs/robottt/lib/python3.12/site-packages/transformers/modeling_layers.py:60
+V1127 03:42:29.191000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:42:29.191000 3038185 site-packages/torch/_dynamo/guards.py:4181] [19/1] [__recompiles]     - 19/0: len(args) == 1                                           # return super().__call__(*args, **kwargs)  # transformers/modeling_layers.py:94 in __call__
+V1127 03:42:29.430000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/1] [__recompiles] Recompiling function _apply_deepstack in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:298
+V1127 03:42:29.430000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/1] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:42:29.430000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/1] [__recompiles]     - 23/0: layer_idx == 0                                           # and layer_idx < len(deepstack_visual_embeds)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:302 in _apply_deepstack
+V1127 03:42:29.526000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/2] [__recompiles] Recompiling function _apply_deepstack in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:298
+V1127 03:42:29.526000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/2] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:42:29.526000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/2] [__recompiles]     - 23/1: layer_idx == 1  # deepstack_visual_embeds[layer_idx],  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:307 in _apply_deepstack (_dynamo/variables/lists.py:126 in getitem_const)
+V1127 03:42:29.526000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/2] [__recompiles]     - 23/0: layer_idx == 0                                           # and layer_idx < len(deepstack_visual_embeds)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:302 in _apply_deepstack
+V1127 03:42:29.622000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles] Recompiling function _apply_deepstack in /home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:298
+V1127 03:42:29.622000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles]     triggered by the following guard failure(s):
+V1127 03:42:29.622000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles]     - 23/2: layer_idx == 2  # deepstack_visual_embeds[layer_idx],  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:307 in _apply_deepstack (_dynamo/variables/lists.py:126 in getitem_const)
+V1127 03:42:29.622000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles]     - 23/1: layer_idx == 1  # deepstack_visual_embeds[layer_idx],  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:307 in _apply_deepstack (_dynamo/variables/lists.py:126 in getitem_const)
+V1127 03:42:29.622000 3038185 site-packages/torch/_dynamo/guards.py:4181] [23/3] [__recompiles]     - 23/0: layer_idx == 0                                           # and layer_idx < len(deepstack_visual_embeds)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:302 in _apply_deepstack
+2026-11-27T03:42:48.951137+00:00 paired baseline_no_hook_after 1/10: 267.931ms graph_delta=0
+2026-11-27T03:42:49.220241+00:00 paired baseline_no_hook_after 2/10: 268.836ms graph_delta=0
+2026-11-27T03:42:49.486109+00:00 paired baseline_no_hook_after 3/10: 265.603ms graph_delta=0
+2026-11-27T03:42:49.758437+00:00 paired baseline_no_hook_after 4/10: 272.049ms graph_delta=0
+2026-11-27T03:42:50.024635+00:00 paired baseline_no_hook_after 5/10: 265.939ms graph_delta=0
+2026-11-27T03:42:50.287431+00:00 paired baseline_no_hook_after 6/10: 262.538ms graph_delta=0
+2026-11-27T03:42:50.543966+00:00 paired baseline_no_hook_after 7/10: 256.297ms graph_delta=0
+2026-11-27T03:42:50.799940+00:00 paired baseline_no_hook_after 8/10: 255.729ms graph_delta=0
+2026-11-27T03:42:51.056378+00:00 paired baseline_no_hook_after 9/10: 256.182ms graph_delta=0
+2026-11-27T03:42:51.312742+00:00 paired baseline_no_hook_after 10/10: 256.105ms graph_delta=0
+{
+  "status": "ok",
+  "mode": "paired",
+  "checkpoint": "/mnt/oss/liuyue/LingBotVLA_10000step_20260920/final_checkpoint/global_step_10000/hf_ckpt",
+  "plugin": "sparse_ttt.integrations.lingbot_vla2:attach",
+  "plugin_args": {
+    "layers": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      32
+    ],
+    "d": 128,
+    "h": 256,
+    "batch": 1,
+    "scale": 0.1,
+    "seed": 123,
+    "backend": "tilelang_direct"
+  },
+  "configured_attention": {
+    "root": "flash_attention_2",
+    "text": "flash_attention_2",
+    "vision": "flash_attention_2",
+    "joint": "eager"
+  },
+  "compile_requested": true,
+  "vision_patch": "linear",
+  "moe_implementation_modes": [
+    "fused"
+  ],
+  "robby_available": true,
+  "robby_fallback_forbidden": true,
+  "flow_steps": 10,
+  "batch": 1,
+  "images": 3,
+  "image_size": 224,
+  "image_mode": "zeros",
+  "lang_tokens": 4,
+  "pixel_shape": [
+    1,
+    3,
+    256,
+    1536
+  ],
+  "state_shape": [
+    1,
+    55
+  ],
+  "action_shape": [
+    1,
+    50,
+    55
+  ],
+  "image_sha256": "b71d4ced2797a1c29f5ea886ab72f02ac8e4be1b2f2da685126b5add072dc1cb",
+  "noise_sha256": "fa619df66c1ddef8dcf8cdb887f18e138a6bb281ec2c7b02438d57dd279e56a2",
+  "seed": 2026,
+  "torch": "2.9.0+cu128",
+  "cuda_runtime": "12.8",
+  "cudnn": 91002,
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "model_load_s": 57.425890068057925,
+  "paired": {
+    "baseline_aa": {
+      "max_abs": 0.03125,
+      "relative_l2": 0.0041231419891119,
+      "cosine": 0.9999918937683105,
+      "bitwise_equal": false
+    },
+    "zero_vs_baseline": {
+      "max_abs": 0.03125,
+      "relative_l2": 0.0038456381298601627,
+      "cosine": 0.9999930262565613,
+      "bitwise_equal": false
+    },
+    "read_diagnostic": {
+      "counts": {
+        "0": 10,
+        "4": 10,
+        "8": 10,
+        "12": 10,
+        "16": 10,
+        "20": 10,
+        "24": 10,
+        "28": 10,
+        "32": 10
+      },
+      "expected_each": 10,
+      "instrumented_ms": 13103.387895971537,
+      "dynamo_delta": {
+        "stats": {
+          "unique_graphs": 51,
+          "calls_captured": 1993
+        },
+        "graph_break": {
+          "Unsupported method call\n  Explanation: Dynamo does not know how to trace method `__call__` of class `Function`\n  Hint: Avoid calling `Function.__call__` in your code.\n  Hint: Please report an issue to PyTorch.\n\n  Developer debug context: call_method UserDefinedObjectVariable(Function) __call__ [UserDefinedObjectVariable(Module), ConstantVariable(str: 'main'), ConstantVariable(bool: False)] {}\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0156.html": 9,
+          "Attempted to call function marked as skipped\n  Explanation: Dynamo does not know how to trace the builtin `<unknown module>.CContainerBase.__new__.` This function is either a Python builtin (e.g. _warnings.warn) or a third-party C/C++ Python extension (perhaps created with pybind).\n  Hint: If it is a Python builtin, please file an issue on GitHub so the PyTorch team can add support for it and see the next case for a workaround.\n  Hint: If it is a third-party C/C++ Python extension, please either wrap it into a PyTorch-understood custom operator (see https://pytorch.org/tutorials/advanced/custom_ops_landing_page.html for more details) or, if it is traceable, use `torch.compiler.allow_in_graph`.\n\n  Developer debug context: module: <unknown module>, qualname: CContainerBase.__new__, skip reason: <missing reason>\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0007.html": 2,
+          "Dynamic shape operator\n  Explanation: Operator `aten.nonzero.default`'s output shape depends on input Tensor data.\n  Hint: Enable tracing of dynamic shape operators with `torch._dynamo.config.capture_dynamic_output_shape_ops = True`\n\n  Developer debug context: aten.nonzero.default\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0036.html": 8,
+          "id() with unsupported args\n  Explanation: Dynamo doesn't know how to trace id() call with args (NestedUserFunctionVariable(),)\n  Hint: Supported args are Tensors, and functions/nn.Modules/user-defined objects from outside the compiled region.\n  Hint: It may be possible to write Dynamo tracing rules for this code. Please report an issue to PyTorch if you encounter this graph break often and it is causing performance issues.\n\n  Developer debug context: (NestedUserFunctionVariable(),)\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0191.html": 14,
+          "Unsupported method call\n  Explanation: Dynamo does not know how to trace method `__call__` of class `cython_function_or_method`\n  Hint: Avoid calling `cython_function_or_method.__call__` in your code.\n  Hint: Please report an issue to PyTorch.\n\n  Developer debug context: call_method UserDefinedObjectVariable(cython_function_or_method) __call__ [UserDefinedClassVariable(<class 'tvm_ffi.core.String'>), ConstantVariable(str: 'c')] {}\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0156.html": 1,
+          "Skip inlining `torch.compiler.disable()`d function\n  Explanation: Skip inlining function <function preprcess_grid_thw at 0x7f690447ccc0> since it was wrapped with `torch.compiler.disable` (reason: None)\n  Hint: Remove the `torch.compiler.disable` call\n\n  Developer debug context: <function preprcess_grid_thw at 0x7f690447ccc0>\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0099.html": 5,
+          "Data dependent operator\n  Explanation: Operator `aten._local_scalar_dense.default` has a non-Tensor output whose value is dependent on the data of Tensor inputs.\n  Hint: Enable tracing of data-dependent output operators with `torch._dynamo.config.capture_scalar_outputs = True`\n\n  Developer debug context: aten._local_scalar_dense.default\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0033.html": 1,
+          "Could not guard on data-dependent expression Eq(u1, u0) (unhinted: Eq(u1, u0)).  (Size-like symbols: u1, u0)\n\nconsider using data-dependent friendly APIs such as guard_or_false, guard_or_true and statically_known_trueCaused by: image_embeds = torch.stack(image_chunks, dim=0)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:244 in torch_dynamo_resume_in_get_image_features_at_228 (_refs/__init__.py:4024 in _check_stack_inputs)\nFor more information, run with TORCH_LOGS=\"dynamic\"\nFor extended logs when we create symbols, also add TORCHDYNAMO_EXTENDED_DEBUG_CREATE_SYMBOL=\"u1,u0\"\nIf you suspect the guard was triggered from C++, add TORCHDYNAMO_EXTENDED_DEBUG_CPP=1\nFor more debugging help, see https://docs.google.com/document/d/1HSuTTVvYH1pTew89Rtpeu84Ht3nQEFTYhAX3Ypa_xJs/edit?usp=sharing\n\nUser Stack (most recent call last):\n  (snipped, see stack below for prefix)\n  File \"/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py\", line 244, in torch_dynamo_resume_in_get_image_features_at_228\n    image_embeds = torch.stack(image_chunks, dim=0)\n\nFor C++ stack trace, run with TORCHDYNAMO_EXTENDED_DEBUG_CPP=1\nFor more information about this error, see: https://pytorch.org/docs/main/generated/exportdb/index.html#constrain-as-size-example": 1
+        }
+      },
+      "note": "instrumented separately; excluded from latency"
+    },
+    "nonzero_vs_baseline": {
+      "max_abs": 0.03125,
+      "relative_l2": 0.005638675764203072,
+      "cosine": 0.9999845027923584,
+      "bitwise_equal": false
+    },
+    "state_visibility_diagnostic": {
+      "baseline_aa_max": {
+        "max_abs": 0.0234375,
+        "relative_l2": 0.00442918436601758,
+        "cosine": 0.9999904036521912,
+        "bitwise_equal": false
+      },
+      "baseline_aa_samples": [
+        {
+          "max_abs": 0.0234375,
+          "relative_l2": 0.00442918436601758,
+          "cosine": 0.9999904036521912,
+          "bitwise_equal": false
+        },
+        {
+          "max_abs": 0.0234375,
+          "relative_l2": 0.004241913091391325,
+          "cosine": 0.999991238117218,
+          "bitwise_equal": false
+        },
+        {
+          "max_abs": 0.01953125,
+          "relative_l2": 0.004304979462176561,
+          "cosine": 0.9999908208847046,
+          "bitwise_equal": false
+        },
+        {
+          "max_abs": 0.015625,
+          "relative_l2": 0.004174664616584778,
+          "cosine": 0.9999914765357971,
+          "bitwise_equal": false
+        },
+        {
+          "max_abs": 0.015625,
+          "relative_l2": 0.004301161039620638,
+          "cosine": 0.9999909400939941,
+          "bitwise_equal": false
+        }
+      ],
+      "bank_amplification": 50.0,
+      "zero_vs_amplified": {
+        "max_abs": 0.1103515625,
+        "relative_l2": 0.03416077047586441,
+        "cosine": 0.9994214177131653,
+        "bitwise_equal": false
+      },
+      "relative_signal_exceeds_3x_aa": true,
+      "zero_ms_instrumented": 695.5858669243753,
+      "amplified_ms_instrumented": 697.448642924428,
+      "zero_dynamo_delta": {
+        "stats": {},
+        "graph_break": {}
+      },
+      "amplified_dynamo_delta": {
+        "stats": {},
+        "graph_break": {}
+      },
+      "note": "same track_reads=False compiled path as timed stage, artificial 50x bank rebinding, compared with maximum of five A/A differences; not task quality"
+    },
+    "synthetic_feedback": {
+      "updates": {
+        "n": 1,
+        "p50_ms": 46.83832265436649,
+        "p95_ms": 46.83832265436649,
+        "p99_ms": 46.83832265436649,
+        "min_ms": 46.83832265436649,
+        "max_ms": 46.83832265436649,
+        "samples_ms": [
+          46.83832265436649
+        ]
+      },
+      "feedback_then_full_sampling": {
+        "n": 1,
+        "p50_ms": 755.6994459591806,
+        "p95_ms": 755.6994459591806,
+        "p99_ms": 755.6994459591806,
+        "min_ms": 755.6994459591806,
+        "max_ms": 755.6994459591806,
+        "samples_ms": [
+          755.6994459591806
+        ]
+      },
+      "lr": 0.01,
+      "baseline_aa_before_feedback": {
+        "max_abs": 0.0234375,
+        "relative_l2": 0.004179788753390312,
+        "cosine": 0.9999914169311523,
+        "bitwise_equal": false
+      },
+      "post_vs_pre_output": {
+        "max_abs": 0.0234375,
+        "relative_l2": 0.004522445145994425,
+        "cosine": 0.999989926815033,
+        "bitwise_equal": false
+      },
+      "feedback_and_sampling_dynamo_delta": [
+        {
+          "stats": {},
+          "graph_break": {}
+        }
+      ],
+      "state_delta_l2_by_event_layer": [
+        {
+          "0": {
+            "w1_l2": 0.0001690430217422545,
+            "w2_l2": 0.0001663345901761204
+          },
+          "4": {
+            "w1_l2": 0.00017708403174765408,
+            "w2_l2": 0.00017463247058913112
+          },
+          "8": {
+            "w1_l2": 0.0001630906917853281,
+            "w2_l2": 0.00016045683878473938
+          },
+          "12": {
+            "w1_l2": 0.00016841535398270935,
+            "w2_l2": 0.00016455756849609315
+          },
+          "16": {
+            "w1_l2": 0.00017692951951175928,
+            "w2_l2": 0.00017410989676136523
+          },
+          "20": {
+            "w1_l2": 0.00016413527191616595,
+            "w2_l2": 0.00016300227434840053
+          },
+          "24": {
+            "w1_l2": 0.0001723827881505713,
+            "w2_l2": 0.00016992358723655343
+          },
+          "28": {
+            "w1_l2": 0.00016481033526360989,
+            "w2_l2": 0.0001641481794649735
+          },
+          "32": {
+            "w1_l2": 0.0001582669938215986,
+            "w2_l2": 0.00015863102453295141
+          }
+        }
+      ],
+      "note": "synchronous synthetic latent feedback followed by full sampling; same prepared query; latency may include guard recompiles; output difference is not proof of task quality or absence of stale captured state"
+    },
+    "baseline_after_vs_before": {
+      "max_abs": 0.03125,
+      "relative_l2": 0.004018760751932859,
+      "cosine": 0.9999921321868896,
+      "bitwise_equal": false
+    },
+    "stages": [
+      {
+        "name": "baseline_no_hook_before",
+        "warmup_start_utc": "2026-11-27T03:40:32.485862+00:00",
+        "sampling_start_utc": "2026-11-27T03:41:11.862528+00:00",
+        "sampling_end_utc": "2026-11-27T03:41:14.496932+00:00",
+        "warmup_ms": [
+          38876.50460610166,
+          248.91204619780183,
+          249.3152441456914
+        ],
+        "warmup_dynamo_delta": [
+          {
+            "stats": {
+              "unique_graphs": 20,
+              "calls_captured": 12369
+            },
+            "graph_break": {
+              "Data dependent operator\n  Explanation: Operator `aten._local_scalar_dense.default` has a non-Tensor output whose value is dependent on the data of Tensor inputs.\n  Hint: Enable tracing of data-dependent output operators with `torch._dynamo.config.capture_scalar_outputs = True`\n\n  Developer debug context: aten._local_scalar_dense.default\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0033.html": 1,
+              "Dynamic shape operator\n  Explanation: Operator `aten.nonzero.default`'s output shape depends on input Tensor data.\n  Hint: Enable tracing of dynamic shape operators with `torch._dynamo.config.capture_dynamic_output_shape_ops = True`\n\n  Developer debug context: aten.nonzero.default\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0036.html": 8,
+              "Skip inlining `torch.compiler.disable()`d function\n  Explanation: Skip inlining function <function preprcess_grid_thw at 0x7f690447ccc0> since it was wrapped with `torch.compiler.disable` (reason: None)\n  Hint: Remove the `torch.compiler.disable` call\n\n  Developer debug context: <function preprcess_grid_thw at 0x7f690447ccc0>\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0099.html": 5,
+              "Could not guard on data-dependent expression Eq(u1, u0) (unhinted: Eq(u1, u0)).  (Size-like symbols: u1, u0)\n\nconsider using data-dependent friendly APIs such as guard_or_false, guard_or_true and statically_known_trueCaused by: image_embeds = torch.stack(image_chunks, dim=0)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:244 in torch_dynamo_resume_in_get_image_features_at_228 (_refs/__init__.py:4024 in _check_stack_inputs)\nFor more information, run with TORCH_LOGS=\"dynamic\"\nFor extended logs when we create symbols, also add TORCHDYNAMO_EXTENDED_DEBUG_CREATE_SYMBOL=\"u1,u0\"\nIf you suspect the guard was triggered from C++, add TORCHDYNAMO_EXTENDED_DEBUG_CPP=1\nFor more debugging help, see https://docs.google.com/document/d/1HSuTTVvYH1pTew89Rtpeu84Ht3nQEFTYhAX3Ypa_xJs/edit?usp=sharing\n\nUser Stack (most recent call last):\n  (snipped, see stack below for prefix)\n  File \"/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py\", line 244, in torch_dynamo_resume_in_get_image_features_at_228\n    image_embeds = torch.stack(image_chunks, dim=0)\n\nFor C++ stack trace, run with TORCHDYNAMO_EXTENDED_DEBUG_CPP=1\nFor more information about this error, see: https://pytorch.org/docs/main/generated/exportdb/index.html#constrain-as-size-example": 1
+            }
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          }
+        ],
+        "stable_graph_warmups": 2,
+        "timing": {
+          "n": 10,
+          "p50_ms": 257.799195824191,
+          "p95_ms": 307.2054902324452,
+          "p99_ms": 335.3503330470994,
+          "min_ms": 244.9207049794495,
+          "max_ms": 342.38654375076294,
+          "samples_ms": [
+            244.9207049794495,
+            245.09545462206006,
+            245.21113419905305,
+            261.1600090749562,
+            255.2351006306708,
+            251.5720259398222,
+            342.38654375076294,
+            260.36329101771116,
+            264.2064248211682,
+            261.6442898288369
+          ]
+        },
+        "sample_dynamo_delta": [
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          }
+        ],
+        "unique_graphs_during_samples": 0,
+        "timings_graph_stable": true
+      },
+      {
+        "name": "plugin_installed_scale_zero",
+        "warmup_start_utc": "2026-11-27T03:41:14.921342+00:00",
+        "sampling_start_utc": "2026-11-27T03:41:40.336495+00:00",
+        "sampling_end_utc": "2026-11-27T03:41:42.955506+00:00",
+        "warmup_ms": [
+          24864.3286828883,
+          279.101628344506,
+          270.9264848381281
+        ],
+        "warmup_dynamo_delta": [
+          {
+            "stats": {
+              "unique_graphs": 19,
+              "calls_captured": 6906
+            },
+            "graph_break": {
+              "Dynamic shape operator\n  Explanation: Operator `aten.nonzero.default`'s output shape depends on input Tensor data.\n  Hint: Enable tracing of dynamic shape operators with `torch._dynamo.config.capture_dynamic_output_shape_ops = True`\n\n  Developer debug context: aten.nonzero.default\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0036.html": 8,
+              "Skip inlining `torch.compiler.disable()`d function\n  Explanation: Skip inlining function <function preprcess_grid_thw at 0x7f690447ccc0> since it was wrapped with `torch.compiler.disable` (reason: None)\n  Hint: Remove the `torch.compiler.disable` call\n\n  Developer debug context: <function preprcess_grid_thw at 0x7f690447ccc0>\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0099.html": 5,
+              "Data dependent operator\n  Explanation: Operator `aten._local_scalar_dense.default` has a non-Tensor output whose value is dependent on the data of Tensor inputs.\n  Hint: Enable tracing of data-dependent output operators with `torch._dynamo.config.capture_scalar_outputs = True`\n\n  Developer debug context: aten._local_scalar_dense.default\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0033.html": 1,
+              "Could not guard on data-dependent expression Eq(u1, u0) (unhinted: Eq(u1, u0)).  (Size-like symbols: u1, u0)\n\nconsider using data-dependent friendly APIs such as guard_or_false, guard_or_true and statically_known_trueCaused by: image_embeds = torch.stack(image_chunks, dim=0)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:244 in torch_dynamo_resume_in_get_image_features_at_228 (_refs/__init__.py:4024 in _check_stack_inputs)\nFor more information, run with TORCH_LOGS=\"dynamic\"\nFor extended logs when we create symbols, also add TORCHDYNAMO_EXTENDED_DEBUG_CREATE_SYMBOL=\"u1,u0\"\nIf you suspect the guard was triggered from C++, add TORCHDYNAMO_EXTENDED_DEBUG_CPP=1\nFor more debugging help, see https://docs.google.com/document/d/1HSuTTVvYH1pTew89Rtpeu84Ht3nQEFTYhAX3Ypa_xJs/edit?usp=sharing\n\nUser Stack (most recent call last):\n  (snipped, see stack below for prefix)\n  File \"/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py\", line 244, in torch_dynamo_resume_in_get_image_features_at_228\n    image_embeds = torch.stack(image_chunks, dim=0)\n\nFor C++ stack trace, run with TORCHDYNAMO_EXTENDED_DEBUG_CPP=1\nFor more information about this error, see: https://pytorch.org/docs/main/generated/exportdb/index.html#constrain-as-size-example": 1
+            }
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          }
+        ],
+        "stable_graph_warmups": 2,
+        "timing": {
+          "n": 10,
+          "p50_ms": 262.3221280518919,
+          "p95_ms": 266.73942517954856,
+          "p99_ms": 267.09976772312075,
+          "min_ms": 254.67867916449904,
+          "max_ms": 267.1898533590138,
+          "samples_ms": [
+            265.81066008657217,
+            266.18890184909105,
+            267.1898533590138,
+            263.73987598344684,
+            260.904380120337,
+            260.53412398323417,
+            256.393576040864,
+            254.67867916449904,
+            256.50164065882564,
+            264.373242855072
+          ]
+        },
+        "sample_dynamo_delta": [
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          }
+        ],
+        "unique_graphs_during_samples": 0,
+        "timings_graph_stable": true
+      },
+      {
+        "name": "plugin_nonzero",
+        "warmup_start_utc": "2026-11-27T03:41:56.076454+00:00",
+        "sampling_start_utc": "2026-11-27T03:42:09.039192+00:00",
+        "sampling_end_utc": "2026-11-27T03:42:16.125803+00:00",
+        "warmup_ms": [
+          11547.21799492836,
+          697.5846579298377,
+          717.3209749162197
+        ],
+        "warmup_dynamo_delta": [
+          {
+            "stats": {
+              "unique_graphs": 44,
+              "calls_captured": 1958
+            },
+            "graph_break": {
+              "id() with unsupported args\n  Explanation: Dynamo doesn't know how to trace id() call with args (NestedUserFunctionVariable(),)\n  Hint: Supported args are Tensors, and functions/nn.Modules/user-defined objects from outside the compiled region.\n  Hint: It may be possible to write Dynamo tracing rules for this code. Please report an issue to PyTorch if you encounter this graph break often and it is causing performance issues.\n\n  Developer debug context: (NestedUserFunctionVariable(),)\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0191.html": 14,
+              "Unsupported method call\n  Explanation: Dynamo does not know how to trace method `__call__` of class `Function`\n  Hint: Avoid calling `Function.__call__` in your code.\n  Hint: Please report an issue to PyTorch.\n\n  Developer debug context: call_method UserDefinedObjectVariable(Function) __call__ [LazyVariableTracker(), LazyVariableTracker(), LazyVariableTracker(), LazyVariableTracker()] {}\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0156.html": 2,
+              "Unsupported method call\n  Explanation: Dynamo does not know how to trace method `__call__` of class `Function`\n  Hint: Avoid calling `Function.__call__` in your code.\n  Hint: Please report an issue to PyTorch.\n\n  Developer debug context: call_method UserDefinedObjectVariable(Function) __call__ [TensorVariable(), LazyVariableTracker(), LazyVariableTracker(), TensorVariable()] {}\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0156.html": 6,
+              "Unsupported method call\n  Explanation: Dynamo does not know how to trace method `__call__` of class `Function`\n  Hint: Avoid calling `Function.__call__` in your code.\n  Hint: Please report an issue to PyTorch.\n\n  Developer debug context: call_method UserDefinedObjectVariable(Function) __call__ [TensorVariable(), LazyVariableTracker(), TensorVariable()] {}\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0156.html": 3,
+              "Dynamic shape operator\n  Explanation: Operator `aten.nonzero.default`'s output shape depends on input Tensor data.\n  Hint: Enable tracing of dynamic shape operators with `torch._dynamo.config.capture_dynamic_output_shape_ops = True`\n\n  Developer debug context: aten.nonzero.default\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0036.html": 8,
+              "Unsupported method call\n  Explanation: Dynamo does not know how to trace method `__call__` of class `Function`\n  Hint: Avoid calling `Function.__call__` in your code.\n  Hint: Please report an issue to PyTorch.\n\n  Developer debug context: call_method UserDefinedObjectVariable(Function) __call__ [LazyVariableTracker(), LazyVariableTracker(), LazyVariableTracker()] {}\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0156.html": 1,
+              "Skip inlining `torch.compiler.disable()`d function\n  Explanation: Skip inlining function <function preprcess_grid_thw at 0x7f690447ccc0> since it was wrapped with `torch.compiler.disable` (reason: None)\n  Hint: Remove the `torch.compiler.disable` call\n\n  Developer debug context: <function preprcess_grid_thw at 0x7f690447ccc0>\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0099.html": 5,
+              "Data dependent operator\n  Explanation: Operator `aten._local_scalar_dense.default` has a non-Tensor output whose value is dependent on the data of Tensor inputs.\n  Hint: Enable tracing of data-dependent output operators with `torch._dynamo.config.capture_scalar_outputs = True`\n\n  Developer debug context: aten._local_scalar_dense.default\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0033.html": 1,
+              "Could not guard on data-dependent expression Eq(u1, u0) (unhinted: Eq(u1, u0)).  (Size-like symbols: u1, u0)\n\nconsider using data-dependent friendly APIs such as guard_or_false, guard_or_true and statically_known_trueCaused by: image_embeds = torch.stack(image_chunks, dim=0)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:244 in torch_dynamo_resume_in_get_image_features_at_228 (_refs/__init__.py:4024 in _check_stack_inputs)\nFor more information, run with TORCH_LOGS=\"dynamic\"\nFor extended logs when we create symbols, also add TORCHDYNAMO_EXTENDED_DEBUG_CREATE_SYMBOL=\"u1,u0\"\nIf you suspect the guard was triggered from C++, add TORCHDYNAMO_EXTENDED_DEBUG_CPP=1\nFor more debugging help, see https://docs.google.com/document/d/1HSuTTVvYH1pTew89Rtpeu84Ht3nQEFTYhAX3Ypa_xJs/edit?usp=sharing\n\nUser Stack (most recent call last):\n  (snipped, see stack below for prefix)\n  File \"/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py\", line 244, in torch_dynamo_resume_in_get_image_features_at_228\n    image_embeds = torch.stack(image_chunks, dim=0)\n\nFor C++ stack trace, run with TORCHDYNAMO_EXTENDED_DEBUG_CPP=1\nFor more information about this error, see: https://pytorch.org/docs/main/generated/exportdb/index.html#constrain-as-size-example": 1
+            }
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          }
+        ],
+        "stable_graph_warmups": 2,
+        "timing": {
+          "n": 10,
+          "p50_ms": 706.9352937396616,
+          "p95_ms": 726.4218172524124,
+          "p99_ms": 726.4800181705505,
+          "min_ms": 687.5227447599173,
+          "max_ms": 726.494568400085,
+          "samples_ms": [
+            700.3020788542926,
+            697.6994751021266,
+            687.5227447599173,
+            691.3465056568384,
+            706.1877301894128,
+            707.6828572899103,
+            725.7892163470387,
+            726.494568400085,
+            726.3328991830349,
+            714.695863891393
+          ]
+        },
+        "sample_dynamo_delta": [
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          }
+        ],
+        "unique_graphs_during_samples": 0,
+        "timings_graph_stable": true
+      },
+      {
+        "name": "baseline_no_hook_after",
+        "warmup_start_utc": "2026-11-27T03:42:23.907801+00:00",
+        "sampling_start_utc": "2026-11-27T03:42:48.682974+00:00",
+        "sampling_end_utc": "2026-11-27T03:42:51.312808+00:00",
+        "warmup_ms": [
+          24250.845772679895,
+          258.9636701159179,
+          264.67897137627006
+        ],
+        "warmup_dynamo_delta": [
+          {
+            "stats": {
+              "unique_graphs": 19,
+              "calls_captured": 6906
+            },
+            "graph_break": {
+              "Dynamic shape operator\n  Explanation: Operator `aten.nonzero.default`'s output shape depends on input Tensor data.\n  Hint: Enable tracing of dynamic shape operators with `torch._dynamo.config.capture_dynamic_output_shape_ops = True`\n\n  Developer debug context: aten.nonzero.default\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0036.html": 8,
+              "Skip inlining `torch.compiler.disable()`d function\n  Explanation: Skip inlining function <function preprcess_grid_thw at 0x7f690447ccc0> since it was wrapped with `torch.compiler.disable` (reason: None)\n  Hint: Remove the `torch.compiler.disable` call\n\n  Developer debug context: <function preprcess_grid_thw at 0x7f690447ccc0>\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0099.html": 5,
+              "Data dependent operator\n  Explanation: Operator `aten._local_scalar_dense.default` has a non-Tensor output whose value is dependent on the data of Tensor inputs.\n  Hint: Enable tracing of data-dependent output operators with `torch._dynamo.config.capture_scalar_outputs = True`\n\n  Developer debug context: aten._local_scalar_dense.default\n\n For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0033.html": 1,
+              "Could not guard on data-dependent expression Eq(u1, u0) (unhinted: Eq(u1, u0)).  (Size-like symbols: u1, u0)\n\nconsider using data-dependent friendly APIs such as guard_or_false, guard_or_true and statically_known_trueCaused by: image_embeds = torch.stack(image_chunks, dim=0)  # sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py:244 in torch_dynamo_resume_in_get_image_features_at_228 (_refs/__init__.py:4024 in _check_stack_inputs)\nFor more information, run with TORCH_LOGS=\"dynamic\"\nFor extended logs when we create symbols, also add TORCHDYNAMO_EXTENDED_DEBUG_CREATE_SYMBOL=\"u1,u0\"\nIf you suspect the guard was triggered from C++, add TORCHDYNAMO_EXTENDED_DEBUG_CPP=1\nFor more debugging help, see https://docs.google.com/document/d/1HSuTTVvYH1pTew89Rtpeu84Ht3nQEFTYhAX3Ypa_xJs/edit?usp=sharing\n\nUser Stack (most recent call last):\n  (snipped, see stack below for prefix)\n  File \"/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/lingbot-flash-probe/isolate/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py\", line 244, in torch_dynamo_resume_in_get_image_features_at_228\n    image_embeds = torch.stack(image_chunks, dim=0)\n\nFor C++ stack trace, run with TORCHDYNAMO_EXTENDED_DEBUG_CPP=1\nFor more information about this error, see: https://pytorch.org/docs/main/generated/exportdb/index.html#constrain-as-size-example": 1
+            }
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          }
+        ],
+        "stable_graph_warmups": 2,
+        "timing": {
+          "n": 10,
+          "p50_ms": 264.0704761724919,
+          "p95_ms": 270.603244099766,
+          "p99_ms": 271.75995612517,
+          "min_ms": 255.72869321331382,
+          "max_ms": 272.049134131521,
+          "samples_ms": [
+            267.9310101084411,
+            268.8360451720655,
+            265.6030962243676,
+            272.049134131521,
+            265.9385437145829,
+            262.5378561206162,
+            256.2969853170216,
+            255.72869321331382,
+            256.1816070228815,
+            256.1049349606037
+          ]
+        },
+        "sample_dynamo_delta": [
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          },
+          {
+            "stats": {},
+            "graph_break": {}
+          }
+        ],
+        "unique_graphs_during_samples": 0,
+        "timings_graph_stable": true
+      }
+    ],
+    "method": "same model and fixed input; no-hook -> attached zero scale -> attached nonzero -> removed hook; Dynamo caches reset and compiled wrappers recreated after hook installation/removal and diagnostic tracking changes",
+    "limitations": [
+      "profile does not evaluate pretrained action quality; TTT projection and fast weights are random",
+      "read diagnostic enables Python tracking separately; timed paths have tracking disabled",
+      "zero-scale stage short-circuits TTT read and is not a full computation-cost estimate",
+      "artificial amplified state rebinding is not proof the specific feedback update has task-level effect",
+      "per-sample Dynamo counters cover process-wide events and may not detect every backend fallback"
+    ]
+  }
+}

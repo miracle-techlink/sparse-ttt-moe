@@ -1,0 +1,175 @@
+{
+  "configuration": {
+    "backend": "tilelang",
+    "device": "cuda",
+    "dtype": "float32",
+    "compute_dtype": "bfloat16",
+    "valid": "none",
+    "batch": 3,
+    "experts": 2,
+    "width": 7,
+    "hidden": 9,
+    "sensor_dim": 5,
+    "warmup": 10,
+    "repeat": 30,
+    "output": "/home/liuyue/sparse-ttt-a100-20261127-ytSeTg/run-logs/final-run/update-none.json"
+  },
+  "status": "pass",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "torch": "2.9.0+cu128",
+  "torch_cuda": "12.8",
+  "python": "3.12.16",
+  "tilelang": "0.1.15",
+  "capability": [
+    8,
+    0
+  ],
+  "is_a100_name_and_sm80": true,
+  "same_rounding_oracle": "tiled torch.bmm eager",
+  "comparisons": {
+    "w1_new": {
+      "passed": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "cosine": 1.0000000000000007,
+      "reference_norm": 3.7080999377110317,
+      "candidate_norm": 3.7080999377110317
+    },
+    "w2_new": {
+      "passed": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "cosine": 1.0000000000000002,
+      "reference_norm": 3.8867433515055327,
+      "candidate_norm": 3.8867433515055327
+    },
+    "prediction": {
+      "passed": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "cosine": 1.0,
+      "reference_norm": 0.6449598331919232,
+      "candidate_norm": 0.6449598331919232
+    },
+    "loss": {
+      "passed": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "cosine": null,
+      "reference_norm": 0.0,
+      "candidate_norm": 0.0
+    },
+    "vjp_q": {
+      "passed": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "cosine": null,
+      "reference_norm": 0.0,
+      "candidate_norm": 0.0
+    },
+    "vjp_w1": {
+      "passed": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "cosine": 1.0000000000000002,
+      "reference_norm": 19.395050252728137,
+      "candidate_norm": 19.395050252728137
+    },
+    "vjp_w2": {
+      "passed": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "cosine": 1.0000000000000002,
+      "reference_norm": 19.18623137126532,
+      "candidate_norm": 19.18623137126532
+    },
+    "vjp_gates": {
+      "passed": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "cosine": null,
+      "reference_norm": 0.0,
+      "candidate_norm": 0.0
+    },
+    "vjp_head": {
+      "passed": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "cosine": null,
+      "reference_norm": 0.0,
+      "candidate_norm": 0.0
+    },
+    "vjp_bias": {
+      "passed": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "cosine": 1.0000000000000002,
+      "reference_norm": 4.995926927707712,
+      "candidate_norm": 4.995926927707712
+    },
+    "vjp_lr": {
+      "passed": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "cosine": null,
+      "reference_norm": 0.0,
+      "candidate_norm": 0.0
+    }
+  },
+  "fp64_finite_difference": {
+    "q": {
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "absolute_error": 0.0,
+      "passed": true
+    },
+    "w1": {
+      "autograd": 0.5224056984525521,
+      "finite_difference": 0.5224056984109993,
+      "absolute_error": 4.1552872254158046e-11,
+      "passed": true
+    },
+    "w2": {
+      "autograd": -0.45463382312028844,
+      "finite_difference": -0.45463382309929296,
+      "absolute_error": 2.0995483129837567e-11,
+      "passed": true
+    },
+    "gates": {
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "absolute_error": 0.0,
+      "passed": true
+    },
+    "head": {
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "absolute_error": 0.0,
+      "passed": true
+    },
+    "bias": {
+      "autograd": -0.8020499222700055,
+      "finite_difference": -0.8020499222771703,
+      "absolute_error": 7.164824289418448e-12,
+      "passed": true
+    },
+    "lr": {
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "absolute_error": 0.0,
+      "passed": true
+    }
+  },
+  "limitations": [
+    "FP64 finite difference is reference-only",
+    "short synthetic already-selected routes; not a VLA",
+    "mixed precision analytic gradients approximate full-precision update; cast semantics differ from old layer"
+  ],
+  "isolated_host_ms": {
+    "p50": 6.378148216754198,
+    "p95": 6.716123782098293,
+    "warmup": 10,
+    "repeat": 30,
+    "includes": "update + outer VJP; synchronization"
+  }
+}

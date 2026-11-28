@@ -1,0 +1,6 @@
+Time (%),Total Time (ns),Instances,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Style,Range
+36.6,984009376,26,37846514.5,20555580.5,18807350,396792153,73741595.0,PushPop,:ttt_outer_meta_backward
+27.4,736680458,52,14166931.9,596466.0,504226,706245126,97855835.8,PushPop,:ttt_router_and_begin
+24.6,661084656,52,12713166.5,3462836.0,3264874,484337099,66684977.8,PushPop,:ttt_physical_inner_grad_and_commit
+10.8,289778087,26,11145311.0,8093908.0,7950959,87428382,15558959.8,PushPop,:ttt_action_flow_all_steps
+0.5,13643581,26,524753.1,209665.5,188742,8368655,1599890.8,PushPop,:ttt_state_init

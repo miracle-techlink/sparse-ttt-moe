@@ -1,0 +1,13 @@
+test_cuda_exact_route_matches_reconstructed_token_ttt (test_lingbot_reuse_route.RouteReuseTests.test_cuda_exact_route_matches_reconstructed_token_ttt) ... ok
+test_cuda_opaque_route_matches_direct (test_lingbot_reuse_route.RouteReuseTests.test_cuda_opaque_route_matches_direct) ... ok
+test_existing_false_flag_restored_after_close (test_lingbot_reuse_route.RouteReuseTests.test_existing_false_flag_restored_after_close) ... ok
+test_opaque_branch_uses_exported_route_without_reconstruct (test_lingbot_reuse_route.RouteReuseTests.test_opaque_branch_uses_exported_route_without_reconstruct) ... ok
+test_reconstruct_matches_export_for_sigmoid_softmax_bias_ties (test_lingbot_reuse_route.RouteReuseTests.test_reconstruct_matches_export_for_sigmoid_softmax_bias_ties) ... ok
+test_repeated_attach_rejected_without_removing_first_hook (test_lingbot_reuse_route.RouteReuseTests.test_repeated_attach_rejected_without_removing_first_hook) ... ok
+test_unpatched_fails_loudly (test_lingbot_reuse_route.RouteReuseTests.test_unpatched_fails_loudly) ... ok
+test_zero_and_nonzero_no_reconstruct_and_close (test_lingbot_reuse_route.RouteReuseTests.test_zero_and_nonzero_no_reconstruct_and_close) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.230s
+
+OK

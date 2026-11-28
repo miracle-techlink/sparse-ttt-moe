@@ -1,0 +1,292 @@
+[
+  {
+    "source": "reports/a100-2026-11-27/nsys-meta.sqlite",
+    "rollouts": 20,
+    "skipped": 6,
+    "ranges": {
+      "ttt_state_init": {
+        "range_count": 20,
+        "kernel_count_per_range_p50": 3.0,
+        "kernel_service_ms_per_range_p50": 0.018464,
+        "host_range_ms_p50": 0.1745315,
+        "kernel_count_per_rollout": 3.0,
+        "categories_per_range_mean": {
+          "direct_copy": {
+            "kernel_count": 2.0,
+            "kernel_service_ms": 0.016808
+          },
+          "fill": {
+            "kernel_count": 1.0,
+            "kernel_service_ms": 0.0016432
+          }
+        }
+      },
+      "ttt_router_and_begin": {
+        "range_count": 40,
+        "kernel_count_per_range_p50": 7.0,
+        "kernel_service_ms_per_range_p50": 0.029696,
+        "host_range_ms_p50": 0.5702735,
+        "kernel_count_per_rollout": 14.0,
+        "categories_per_range_mean": {
+          "other": {
+            "kernel_count": 2.0,
+            "kernel_service_ms": 0.0042423999999999995
+          },
+          "tilelang_main_kernel": {
+            "kernel_count": 5.0,
+            "kernel_service_ms": 0.025569599999999998
+          }
+        }
+      },
+      "ttt_physical_inner_grad_and_commit": {
+        "range_count": 40,
+        "kernel_count_per_range_p50": 77.0,
+        "kernel_service_ms_per_range_p50": 0.2571675,
+        "host_range_ms_p50": 4.143948,
+        "kernel_count_per_rollout": 154.0,
+        "categories_per_range_mean": {
+          "other": {
+            "kernel_count": 5.0,
+            "kernel_service_ms": 0.0134168
+          },
+          "tilelang_main_kernel": {
+            "kernel_count": 48.0,
+            "kernel_service_ms": 0.173311075
+          },
+          "gemm": {
+            "kernel_count": 1.0,
+            "kernel_service_ms": 0.0051512
+          },
+          "direct_copy": {
+            "kernel_count": 13.0,
+            "kernel_service_ms": 0.045371175
+          },
+          "fill": {
+            "kernel_count": 9.0,
+            "kernel_service_ms": 0.018095975
+          },
+          "add": {
+            "kernel_count": 1.0,
+            "kernel_service_ms": 0.0021176
+          }
+        }
+      },
+      "ttt_action_flow_all_steps": {
+        "range_count": 20,
+        "kernel_count_per_range_p50": 166.0,
+        "kernel_service_ms_per_range_p50": 0.5057115000000001,
+        "host_range_ms_p50": 9.3350555,
+        "kernel_count_per_rollout": 166.0,
+        "categories_per_range_mean": {
+          "other": {
+            "kernel_count": 13.0,
+            "kernel_service_ms": 0.0349726
+          },
+          "tilelang_main_kernel": {
+            "kernel_count": 101.0,
+            "kernel_service_ms": 0.3112477
+          },
+          "fill": {
+            "kernel_count": 12.0,
+            "kernel_service_ms": 0.0235872
+          },
+          "gemm": {
+            "kernel_count": 12.0,
+            "kernel_service_ms": 0.0547007
+          },
+          "direct_copy": {
+            "kernel_count": 20.0,
+            "kernel_service_ms": 0.06548635
+          },
+          "add": {
+            "kernel_count": 8.0,
+            "kernel_service_ms": 0.0157968
+          }
+        }
+      },
+      "ttt_outer_meta_backward": {
+        "range_count": 20,
+        "kernel_count_per_range_p50": 520.0,
+        "kernel_service_ms_per_range_p50": 1.9673915000000002,
+        "host_range_ms_p50": 22.682369,
+        "kernel_count_per_rollout": 520.0,
+        "categories_per_range_mean": {
+          "add": {
+            "kernel_count": 59.0,
+            "kernel_service_ms": 0.1767694
+          },
+          "other": {
+            "kernel_count": 20.0,
+            "kernel_service_ms": 0.04518875
+          },
+          "reduce": {
+            "kernel_count": 19.0,
+            "kernel_service_ms": 0.09706225
+          },
+          "fill": {
+            "kernel_count": 94.0,
+            "kernel_service_ms": 0.2133629
+          },
+          "tilelang_main_kernel": {
+            "kernel_count": 213.0,
+            "kernel_service_ms": 0.948762
+          },
+          "gemm": {
+            "kernel_count": 24.0,
+            "kernel_service_ms": 0.12720610000000002
+          },
+          "direct_copy": {
+            "kernel_count": 91.0,
+            "kernel_service_ms": 0.35867645000000004
+          }
+        }
+      }
+    },
+    "note": "GPU kernels attributed by launch-API start timestamp and process, not GPU execution time; kernels may execute outside the NVTX range. Service times are sums that can overlap CPU, other streams or each other and do not imply a critical-path duration. Background launches in the same process may be included; the named categories are narrow."
+  },
+  {
+    "source": "reports/a100-optimization-2026-11-27/nsys-combined-meta.sqlite",
+    "rollouts": 20,
+    "skipped": 6,
+    "ranges": {
+      "ttt_state_init": {
+        "range_count": 20,
+        "kernel_count_per_range_p50": 3.0,
+        "kernel_service_ms_per_range_p50": 0.016544,
+        "host_range_ms_p50": 0.190417,
+        "kernel_count_per_rollout": 3.0,
+        "categories_per_range_mean": {
+          "direct_copy": {
+            "kernel_count": 2.0,
+            "kernel_service_ms": 0.0150975
+          },
+          "fill": {
+            "kernel_count": 1.0,
+            "kernel_service_ms": 0.0014624
+          }
+        }
+      },
+      "ttt_router_and_begin": {
+        "range_count": 40,
+        "kernel_count_per_range_p50": 7.0,
+        "kernel_service_ms_per_range_p50": 0.026383999999999998,
+        "host_range_ms_p50": 0.575664,
+        "kernel_count_per_rollout": 14.0,
+        "categories_per_range_mean": {
+          "other": {
+            "kernel_count": 2.0,
+            "kernel_service_ms": 0.0037856
+          },
+          "tilelang_main_kernel": {
+            "kernel_count": 5.0,
+            "kernel_service_ms": 0.022617525000000003
+          }
+        }
+      },
+      "ttt_physical_inner_grad_and_commit": {
+        "range_count": 40,
+        "kernel_count_per_range_p50": 55.0,
+        "kernel_service_ms_per_range_p50": 0.173759,
+        "host_range_ms_p50": 3.4357245,
+        "kernel_count_per_rollout": 110.0,
+        "categories_per_range_mean": {
+          "other": {
+            "kernel_count": 5.0,
+            "kernel_service_ms": 0.0118616
+          },
+          "tilelang_main_kernel": {
+            "kernel_count": 43.0,
+            "kernel_service_ms": 0.143558875
+          },
+          "gemm": {
+            "kernel_count": 1.0,
+            "kernel_service_ms": 0.004511175
+          },
+          "direct_copy": {
+            "kernel_count": 3.0,
+            "kernel_service_ms": 0.00929275
+          },
+          "fill": {
+            "kernel_count": 2.0,
+            "kernel_service_ms": 0.0030208
+          },
+          "add": {
+            "kernel_count": 1.0,
+            "kernel_service_ms": 0.0018855999999999999
+          }
+        }
+      },
+      "ttt_action_flow_all_steps": {
+        "range_count": 20,
+        "kernel_count_per_range_p50": 138.0,
+        "kernel_service_ms_per_range_p50": 0.3774075,
+        "host_range_ms_p50": 8.210504499999999,
+        "kernel_count_per_rollout": 138.0,
+        "categories_per_range_mean": {
+          "other": {
+            "kernel_count": 13.0,
+            "kernel_service_ms": 0.030712
+          },
+          "tilelang_main_kernel": {
+            "kernel_count": 97.0,
+            "kernel_service_ms": 0.26887940000000005
+          },
+          "fill": {
+            "kernel_count": 4.0,
+            "kernel_service_ms": 0.0061183999999999995
+          },
+          "gemm": {
+            "kernel_count": 12.0,
+            "kernel_service_ms": 0.0482607
+          },
+          "direct_copy": {
+            "kernel_count": 4.0,
+            "kernel_service_ms": 0.0093408
+          },
+          "add": {
+            "kernel_count": 8.0,
+            "kernel_service_ms": 0.0141855
+          }
+        }
+      },
+      "ttt_outer_meta_backward": {
+        "range_count": 20,
+        "kernel_count_per_range_p50": 392.0,
+        "kernel_service_ms_per_range_p50": 1.4090544999999999,
+        "host_range_ms_p50": 20.4081135,
+        "kernel_count_per_rollout": 392.0,
+        "categories_per_range_mean": {
+          "add": {
+            "kernel_count": 59.0,
+            "kernel_service_ms": 0.15781555
+          },
+          "other": {
+            "kernel_count": 20.0,
+            "kernel_service_ms": 0.0400128
+          },
+          "reduce": {
+            "kernel_count": 19.0,
+            "kernel_service_ms": 0.08525105000000001
+          },
+          "fill": {
+            "kernel_count": 44.0,
+            "kernel_service_ms": 0.09612635
+          },
+          "tilelang_main_kernel": {
+            "kernel_count": 207.0,
+            "kernel_service_ms": 0.83216695
+          },
+          "gemm": {
+            "kernel_count": 24.0,
+            "kernel_service_ms": 0.11308955
+          },
+          "direct_copy": {
+            "kernel_count": 19.0,
+            "kernel_service_ms": 0.0849822
+          }
+        }
+      }
+    },
+    "note": "GPU kernels attributed by launch-API start timestamp and process, not GPU execution time; kernels may execute outside the NVTX range. Service times are sums that can overlap CPU, other streams or each other and do not imply a critical-path duration. Background launches in the same process may be included; the named categories are narrow."
+  }
+]

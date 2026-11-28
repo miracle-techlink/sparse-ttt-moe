@@ -1,0 +1,9 @@
+test_endpoint_inner_and_outer_meta_for_ttt_and_linear_ablation (test_lingbot_e2e_reference.ReferenceTests.test_endpoint_inner_and_outer_meta_for_ttt_and_linear_ablation) ... ok
+test_endpoints_mask_invalid_and_do_not_differentiate_labels (test_lingbot_e2e_reference.ReferenceTests.test_endpoints_mask_invalid_and_do_not_differentiate_labels) ... ok
+test_native_gdn_event_capture_is_one_replay_and_graph_connected (test_lingbot_e2e_reference.ReferenceTests.test_native_gdn_event_capture_is_one_replay_and_graph_connected) ... ok
+test_routed_read_is_double_differentiable (test_lingbot_e2e_reference.ReferenceTests.test_routed_read_is_double_differentiable) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.377s
+
+OK

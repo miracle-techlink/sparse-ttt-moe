@@ -1,0 +1,1054 @@
+{
+  "status": "pass",
+  "failed_checks": [],
+  "purpose": "synthetic sequential-event differential verification, not training or speed",
+  "configuration": {
+    "device": "cpu",
+    "backend": "emulated",
+    "dtype": "float64",
+    "compute_dtype": "none",
+    "batch": 2,
+    "experts": 4,
+    "topk": 2,
+    "width": 8,
+    "hidden": 16,
+    "sensor_dim": 3,
+    "flow_steps": 2,
+    "events": 2,
+    "min_route_margin": 0.0,
+    "seed": 123,
+    "atol": 0.005,
+    "rtol": 0.01,
+    "grad_max_rel_l2": 0.1,
+    "grad_min_cos": 0.98,
+    "grad_norm_floor": 1e-06,
+    "fd_atol": 1e-07,
+    "fd_rtol": 0.0001,
+    "output": "reports/cpu-emulated-fp64.json"
+  },
+  "environment": {
+    "python": "3.11.17",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "torch": "2.8.0",
+    "torch_cuda": null,
+    "tilelang": null,
+    "device": "cpu",
+    "gpu": null,
+    "compute_capability": null,
+    "gpu_total_bytes": null,
+    "driver": null,
+    "is_a100_name_and_sm80": false
+  },
+  "route_margins": {
+    "same_dtype_eager": {
+      "has_boundary": true,
+      "values_per_event_session": [
+        [
+          0.06666666666666665,
+          0.06666666666666665
+        ],
+        [
+          0.06666666666666665,
+          0.06666666666666665
+        ],
+        [
+          0.06666666666666665,
+          0.06666666666666665
+        ]
+      ],
+      "scope": "event write routes followed by final action read route",
+      "minimum": 0.06666666666666665,
+      "required_exclusive": 0.0,
+      "valid": true
+    },
+    "candidate": {
+      "has_boundary": true,
+      "values_per_event_session": [
+        [
+          0.06666666666666665,
+          0.06666666666666665
+        ],
+        [
+          0.06666666666666665,
+          0.06666666666666665
+        ],
+        [
+          0.06666666666666665,
+          0.06666666666666665
+        ]
+      ],
+      "scope": "event write routes followed by final action read route",
+      "minimum": 0.06666666666666665,
+      "required_exclusive": 0.0,
+      "valid": true
+    },
+    "fp64_diagnostic": {
+      "has_boundary": true,
+      "values_per_event_session": [
+        [
+          0.06666666666666665,
+          0.06666666666666665
+        ],
+        [
+          0.06666666666666665,
+          0.06666666666666665
+        ],
+        [
+          0.06666666666666665,
+          0.06666666666666665
+        ]
+      ],
+      "scope": "event write routes followed by final action read route",
+      "minimum": 0.06666666666666665,
+      "required_exclusive": 0.0,
+      "valid": true
+    }
+  },
+  "fixed_route_match": true,
+  "fp64_diagnostic_routes_match": true,
+  "candidate_vs_same_state_and_compute_dtype_eager": {
+    "action_before": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 4.0679704623238475,
+      "candidate_l2": 4.0679704623238475,
+      "cosine": 1.0
+    },
+    "event0:gate": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 1.557243126296528,
+      "candidate_l2": 1.557243126296528,
+      "cosine": 1.0
+    },
+    "event0:physical_prediction": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.7290700588281074,
+      "candidate_l2": 0.7290700588281074,
+      "cosine": 0.9999999999999998
+    },
+    "event0:physical_loss": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 1.2424123366167217,
+      "candidate_l2": 1.2424123366167217,
+      "cosine": 1.0000000000000002
+    },
+    "event0:state1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 11.794400865177373,
+      "candidate_l2": 11.794400865177373,
+      "cosine": 1.0000000000000009
+    },
+    "event0:state2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 7.8815761891104605,
+      "candidate_l2": 7.8815761891104605,
+      "cosine": 1.0000000000000009
+    },
+    "event0:delta1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.027798005486832426,
+      "candidate_l2": 0.027798005486832426,
+      "cosine": 1.0
+    },
+    "event0:delta2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.05113896208519829,
+      "candidate_l2": 0.05113896208519829,
+      "cosine": 1.0000000000000002
+    },
+    "event0:inner_grad1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.5559601097366483,
+      "candidate_l2": 0.5559601097366483,
+      "cosine": 1.0
+    },
+    "event0:inner_grad2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 1.0227792417039658,
+      "candidate_l2": 1.0227792417039658,
+      "cosine": 1.0000000000000004
+    },
+    "event0:inner_hvp1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 1.734723475976807e-18,
+      "relative_l2": 6.463057812510049e-17,
+      "reference_l2": 0.06350491130870774,
+      "candidate_l2": 0.06350491130870774,
+      "cosine": 1.0000000000000004
+    },
+    "event0:inner_hvp2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.06721090373424725,
+      "candidate_l2": 0.06721090373424725,
+      "cosine": 0.9999999999999997
+    },
+    "event1:gate": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 1.5595273177472466,
+      "candidate_l2": 1.5595273177472466,
+      "cosine": 1.0
+    },
+    "event1:physical_prediction": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.7427497396146842,
+      "candidate_l2": 0.7427497396146842,
+      "cosine": 1.0
+    },
+    "event1:physical_loss": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 1.1682273161303216,
+      "candidate_l2": 1.1682273161303216,
+      "cosine": 1.0
+    },
+    "event1:state1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 2.168404344971009e-19,
+      "relative_l2": 2.05540603261506e-20,
+      "reference_l2": 11.794991941062268,
+      "candidate_l2": 11.794991941062268,
+      "cosine": 1.0000000000000002
+    },
+    "event1:state2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 2.7755575615628914e-17,
+      "relative_l2": 3.96123251424262e-18,
+      "reference_l2": 7.882653304322049,
+      "candidate_l2": 7.882653304322049,
+      "cosine": 1.0000000000000009
+    },
+    "event1:delta1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 2.168404344971009e-19,
+      "relative_l2": 9.057619286594263e-18,
+      "reference_l2": 0.026765860678409182,
+      "candidate_l2": 0.026765860678409182,
+      "cosine": 0.9999999999999997
+    },
+    "event1:delta2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 2.7755575615628914e-17,
+      "relative_l2": 6.339559588648336e-16,
+      "reference_l2": 0.049254245710529,
+      "candidate_l2": 0.04925424571052899,
+      "cosine": 1.0000000000000016
+    },
+    "event1:inner_grad1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.5353172135681836,
+      "candidate_l2": 0.5353172135681836,
+      "cosine": 1.0
+    },
+    "event1:inner_grad2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.9850849142105811,
+      "candidate_l2": 0.9850849142105811,
+      "cosine": 0.9999999999999998
+    },
+    "event1:inner_hvp1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 1.734723475976807e-18,
+      "relative_l2": 6.002290174209944e-17,
+      "reference_l2": 0.06123932982597652,
+      "candidate_l2": 0.06123932982597652,
+      "cosine": 1.0000000000000013
+    },
+    "event1:inner_hvp2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.06486400203192985,
+      "candidate_l2": 0.06486400203192985,
+      "cosine": 0.9999999999999996
+    },
+    "action_after": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 4.06891826989541,
+      "candidate_l2": 4.06891826989541,
+      "cosine": 0.9999999999999998
+    },
+    "outer_loss": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.917457391853125,
+      "candidate_l2": 0.917457391853125,
+      "cosine": 1.0
+    },
+    "outer_grad:w0_1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 6.938893903907228e-18,
+      "relative_l2": 9.005613033628053e-17,
+      "reference_l2": 0.21964244893145718,
+      "candidate_l2": 0.21964244893145718,
+      "cosine": 0.9999999999999997
+    },
+    "outer_grad:w0_2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 6.938893903907228e-18,
+      "relative_l2": 5.469129540833489e-17,
+      "reference_l2": 0.4217444128212371,
+      "candidate_l2": 0.4217444128212371,
+      "cosine": 0.9999999999999999
+    },
+    "outer_grad:router.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.03248664966861266,
+      "candidate_l2": 0.03248664966861266,
+      "cosine": 1.0000000000000002
+    },
+    "outer_grad:router.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.012472750348295005,
+      "candidate_l2": 0.012472750348295005,
+      "cosine": 1.0
+    },
+    "outer_grad:query_action.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 5.551115123125783e-17,
+      "relative_l2": 1.9271660347988966e-16,
+      "reference_l2": 0.5626529015374749,
+      "candidate_l2": 0.5626529015374749,
+      "cosine": 1.0000000000000002
+    },
+    "outer_grad:query_action.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 2.7755575615628914e-17,
+      "relative_l2": 1.8600030725431628e-16,
+      "reference_l2": 0.16133688728637713,
+      "candidate_l2": 0.16133688728637716,
+      "cosine": 1.0
+    },
+    "outer_grad:query_physical.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 8.673617379884035e-19,
+      "relative_l2": 1.6750237725337284e-16,
+      "reference_l2": 0.013042251753257537,
+      "candidate_l2": 0.013042251753257536,
+      "cosine": 1.0
+    },
+    "outer_grad:query_physical.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 4.336808689942018e-19,
+      "relative_l2": 2.454036301093045e-16,
+      "reference_l2": 0.0029575280819479567,
+      "candidate_l2": 0.002957528081947956,
+      "cosine": 1.0
+    },
+    "outer_grad:base_action.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 2.7755575615628914e-17,
+      "relative_l2": 2.6503850717862526e-17,
+      "reference_l2": 1.416466671321066,
+      "candidate_l2": 1.416466671321066,
+      "cosine": 1.0000000000000004
+    },
+    "outer_grad:base_action.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 3.469446951953614e-18,
+      "relative_l2": 1.6284168228388783e-17,
+      "reference_l2": 0.21305644250869388,
+      "candidate_l2": 0.21305644250869388,
+      "cosine": 1.0000000000000002
+    },
+    "outer_grad:action_head.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 6.938893903907228e-18,
+      "relative_l2": 4.457237044382909e-17,
+      "reference_l2": 0.29063493177871647,
+      "candidate_l2": 0.29063493177871647,
+      "cosine": 1.0000000000000002
+    },
+    "outer_grad:physical_head.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 1.734723475976807e-18,
+      "relative_l2": 1.1946602818955096e-16,
+      "reference_l2": 0.02645060177892371,
+      "candidate_l2": 0.02645060177892371,
+      "cosine": 1.0
+    },
+    "outer_grad:physical_head.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 2.168404344971009e-19,
+      "relative_l2": 3.178112561290639e-16,
+      "reference_l2": 0.0009982545321128875,
+      "candidate_l2": 0.0009982545321128877,
+      "cosine": 0.9999999999999998
+    }
+  },
+  "candidate_vs_quantized_inputs_full_fp64_compute_diagnostic": {
+    "action_before": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 4.0679704623238475,
+      "candidate_l2": 4.0679704623238475,
+      "cosine": 1.0
+    },
+    "event0:gate": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 1.557243126296528,
+      "candidate_l2": 1.557243126296528,
+      "cosine": 1.0
+    },
+    "event0:physical_prediction": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.7290700588281074,
+      "candidate_l2": 0.7290700588281074,
+      "cosine": 0.9999999999999998
+    },
+    "event0:physical_loss": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 1.2424123366167217,
+      "candidate_l2": 1.2424123366167217,
+      "cosine": 1.0000000000000002
+    },
+    "event0:state1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 11.794400865177373,
+      "candidate_l2": 11.794400865177373,
+      "cosine": 1.0000000000000009
+    },
+    "event0:state2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 7.8815761891104605,
+      "candidate_l2": 7.8815761891104605,
+      "cosine": 1.0000000000000009
+    },
+    "event0:delta1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.027798005486832426,
+      "candidate_l2": 0.027798005486832426,
+      "cosine": 1.0
+    },
+    "event0:delta2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.05113896208519829,
+      "candidate_l2": 0.05113896208519829,
+      "cosine": 1.0000000000000002
+    },
+    "event0:inner_grad1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.5559601097366483,
+      "candidate_l2": 0.5559601097366483,
+      "cosine": 1.0
+    },
+    "event0:inner_grad2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 1.0227792417039658,
+      "candidate_l2": 1.0227792417039658,
+      "cosine": 1.0000000000000004
+    },
+    "event0:inner_hvp1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 1.734723475976807e-18,
+      "relative_l2": 6.463057812510049e-17,
+      "reference_l2": 0.06350491130870774,
+      "candidate_l2": 0.06350491130870774,
+      "cosine": 1.0000000000000004
+    },
+    "event0:inner_hvp2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.06721090373424725,
+      "candidate_l2": 0.06721090373424725,
+      "cosine": 0.9999999999999997
+    },
+    "event1:gate": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 1.5595273177472466,
+      "candidate_l2": 1.5595273177472466,
+      "cosine": 1.0
+    },
+    "event1:physical_prediction": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.7427497396146842,
+      "candidate_l2": 0.7427497396146842,
+      "cosine": 1.0
+    },
+    "event1:physical_loss": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 1.1682273161303216,
+      "candidate_l2": 1.1682273161303216,
+      "cosine": 1.0
+    },
+    "event1:state1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 2.168404344971009e-19,
+      "relative_l2": 2.05540603261506e-20,
+      "reference_l2": 11.794991941062268,
+      "candidate_l2": 11.794991941062268,
+      "cosine": 1.0000000000000002
+    },
+    "event1:state2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 2.7755575615628914e-17,
+      "relative_l2": 3.96123251424262e-18,
+      "reference_l2": 7.882653304322049,
+      "candidate_l2": 7.882653304322049,
+      "cosine": 1.0000000000000009
+    },
+    "event1:delta1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 2.168404344971009e-19,
+      "relative_l2": 9.057619286594263e-18,
+      "reference_l2": 0.026765860678409182,
+      "candidate_l2": 0.026765860678409182,
+      "cosine": 0.9999999999999997
+    },
+    "event1:delta2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 2.7755575615628914e-17,
+      "relative_l2": 6.339559588648336e-16,
+      "reference_l2": 0.049254245710529,
+      "candidate_l2": 0.04925424571052899,
+      "cosine": 1.0000000000000016
+    },
+    "event1:inner_grad1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.5353172135681836,
+      "candidate_l2": 0.5353172135681836,
+      "cosine": 1.0
+    },
+    "event1:inner_grad2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.9850849142105811,
+      "candidate_l2": 0.9850849142105811,
+      "cosine": 0.9999999999999998
+    },
+    "event1:inner_hvp1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 1.734723475976807e-18,
+      "relative_l2": 6.002290174209944e-17,
+      "reference_l2": 0.06123932982597652,
+      "candidate_l2": 0.06123932982597652,
+      "cosine": 1.0000000000000013
+    },
+    "event1:inner_hvp2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.06486400203192985,
+      "candidate_l2": 0.06486400203192985,
+      "cosine": 0.9999999999999996
+    },
+    "action_after": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 4.06891826989541,
+      "candidate_l2": 4.06891826989541,
+      "cosine": 0.9999999999999998
+    },
+    "outer_loss": {
+      "passed": true,
+      "checks": {
+        "elementwise": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.917457391853125,
+      "candidate_l2": 0.917457391853125,
+      "cosine": 1.0
+    },
+    "outer_grad:w0_1": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 6.938893903907228e-18,
+      "relative_l2": 9.005613033628053e-17,
+      "reference_l2": 0.21964244893145718,
+      "candidate_l2": 0.21964244893145718,
+      "cosine": 0.9999999999999997
+    },
+    "outer_grad:w0_2": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 6.938893903907228e-18,
+      "relative_l2": 5.469129540833489e-17,
+      "reference_l2": 0.4217444128212371,
+      "candidate_l2": 0.4217444128212371,
+      "cosine": 0.9999999999999999
+    },
+    "outer_grad:router.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.03248664966861266,
+      "candidate_l2": 0.03248664966861266,
+      "cosine": 1.0000000000000002
+    },
+    "outer_grad:router.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 0.0,
+      "relative_l2": 0.0,
+      "reference_l2": 0.012472750348295005,
+      "candidate_l2": 0.012472750348295005,
+      "cosine": 1.0
+    },
+    "outer_grad:query_action.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 5.551115123125783e-17,
+      "relative_l2": 1.9271660347988966e-16,
+      "reference_l2": 0.5626529015374749,
+      "candidate_l2": 0.5626529015374749,
+      "cosine": 1.0000000000000002
+    },
+    "outer_grad:query_action.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 2.7755575615628914e-17,
+      "relative_l2": 1.8600030725431628e-16,
+      "reference_l2": 0.16133688728637713,
+      "candidate_l2": 0.16133688728637716,
+      "cosine": 1.0
+    },
+    "outer_grad:query_physical.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 8.673617379884035e-19,
+      "relative_l2": 1.6750237725337284e-16,
+      "reference_l2": 0.013042251753257537,
+      "candidate_l2": 0.013042251753257536,
+      "cosine": 1.0
+    },
+    "outer_grad:query_physical.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 4.336808689942018e-19,
+      "relative_l2": 2.454036301093045e-16,
+      "reference_l2": 0.0029575280819479567,
+      "candidate_l2": 0.002957528081947956,
+      "cosine": 1.0
+    },
+    "outer_grad:base_action.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 2.7755575615628914e-17,
+      "relative_l2": 2.6503850717862526e-17,
+      "reference_l2": 1.416466671321066,
+      "candidate_l2": 1.416466671321066,
+      "cosine": 1.0000000000000004
+    },
+    "outer_grad:base_action.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 3.469446951953614e-18,
+      "relative_l2": 1.6284168228388783e-17,
+      "reference_l2": 0.21305644250869388,
+      "candidate_l2": 0.21305644250869388,
+      "cosine": 1.0000000000000002
+    },
+    "outer_grad:action_head.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 6.938893903907228e-18,
+      "relative_l2": 4.457237044382909e-17,
+      "reference_l2": 0.29063493177871647,
+      "candidate_l2": 0.29063493177871647,
+      "cosine": 1.0000000000000002
+    },
+    "outer_grad:physical_head.weight": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 1.734723475976807e-18,
+      "relative_l2": 1.1946602818955096e-16,
+      "reference_l2": 0.02645060177892371,
+      "candidate_l2": 0.02645060177892371,
+      "cosine": 1.0
+    },
+    "outer_grad:physical_head.bias": {
+      "passed": true,
+      "checks": {
+        "elementwise": true,
+        "relative_l2": true,
+        "cosine": true
+      },
+      "max_absolute": 2.168404344971009e-19,
+      "relative_l2": 3.178112561290639e-16,
+      "reference_l2": 0.0009982545321128875,
+      "candidate_l2": 0.0009982545321128877,
+      "cosine": 0.9999999999999998
+    }
+  },
+  "float64_meta_directional_finite_difference_diagnostic": {
+    "directional_autograd": 0.006601414842250281,
+    "central_difference": 0.006601414836993057,
+    "absolute_error": 5.25722347599622e-12,
+    "relative_error": 7.963782925041693e-10,
+    "reference": "FP64 eager; fixed route away from top-k ties",
+    "passed": true
+  },
+  "semantic_checks": {
+    "no_feedback_noop": true,
+    "unselected_experts_unchanged": true,
+    "independent_sessions": true,
+    "replay_rejected": true,
+    "session_isolation_exercised": true
+  },
+  "coverage_warnings": [],
+  "limitations": [
+    "finite difference tests FP64 eager, not TileLang kernel directly",
+    "short fixed-route synthetic chain; no route ties, long rollout, distributed or real robot",
+    "diagnostic tolerances must be set and agreed for the actual workload"
+  ]
+}
