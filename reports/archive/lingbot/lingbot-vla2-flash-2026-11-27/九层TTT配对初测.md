@@ -50,4 +50,4 @@ hook安装/删除与Python跟踪标记变化时均 `torch._dynamo.reset()` 再�
 
 2秒间隔 NVML 进程轮询中，GPU0 的阶段窗口（每段采样起止外各加2秒）只观察到一个 NVML 宿主 PID 970851，其出现时段及约13GiB显存与本模型进程相符；没有完成与远端 shell PID 的直接 namespace 映射。采样盲区内的短时任务不能排除。四个窗口及具体日志在 [监控](gpu-monitor-paired9-v1.log)。
 
-[完整 JSON](paired-9-v1.json)、[原始日志](paired-9-v1.log)、[本次配对脚本快照](paired_lingbot_sampling-v9.py)、[主 benchmark 脚本](../../benchmarks/benchmark_lingbot_sampling.py)、[TTT sidecar](../../sparse_ttt/integrations/lingbot_vla2.py)。此前两层实验的硬件条件与编译状态可不同，见 [两层报告](两层TTT配对初测.md)。
+[完整 JSON](paired-9-v1.json)、[原始日志](paired-9-v1.log)、[本次配对脚本快照](paired_lingbot_sampling-v9.py)、[主 benchmark 脚本](../../../../benchmarks/benchmark_lingbot_sampling.py)、[TTT sidecar](../../../../sparse_ttt/integrations/lingbot_vla2.py)。此前两层实验的硬件条件与编译状态可不同，见 [两层报告](两层TTT配对初测.md)。

@@ -17,4 +17,4 @@
 
 参考在更早实现中用 BF16 累加 expert 输出时，两个种子的 forward 相对 L2 差约 0.00301 / 0.00303；改为 FP32 累加后下降到上表数值。hidden 梯度仍有约 0.49% 相对 L2 差，具体原因未隔离；BF16 cast / 累加顺序只是可能原因，不能宣称已精确定位。该实验未设置可推断全模型质量的误差阈值，不应以“逐位一致”描述。
 
-GPU 进程监控为约一秒轮询；此次 GPU6 仅在部分采样点看到测试 PID，短时并发仍有盲区。见 [最终数值 JSON](compare-final.json)、[最终日志](compare-final.log)、[GPU 监控](gpu-monitor-final.log)、[对照脚本](../../benchmarks/verify_eager_vs_lingbot_fused_moe.py)；早期 BF16 累加结果见 [历史 JSON](compare.json)。
+GPU 进程监控为约一秒轮询；此次 GPU6 仅在部分采样点看到测试 PID，短时并发仍有盲区。见 [最终数值 JSON](compare-final.json)、[最终日志](compare-final.log)、[GPU 监控](gpu-monitor-final.log)、[对照脚本](../../../../benchmarks/verify_eager_vs_lingbot_fused_moe.py)；早期 BF16 累加结果见 [历史 JSON](compare.json)。

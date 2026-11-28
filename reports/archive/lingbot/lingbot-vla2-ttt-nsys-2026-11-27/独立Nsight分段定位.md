@@ -2,7 +2,7 @@
 
 这是**单独的插桩诊断**，不能用来代替无 profiler 的夹心 E2E 计时。与已测九层配置一致：同一 10000-step checkpoint，A100、B1、3×224 合成图、BF16、10 次去噪、36层 fused MoE、九层 `[0,4,...,32]` TTT direct bank、视觉 linear 适配、vision FA2 配置、joint eager 和 deploy compile 入口。另一个进程以相同配置采集无 TTT 对照。均 warmup 3 次，使用 CUDA profiler capture range 仅采集随后的 2 次完整采样，不含模型加载及热身。
 
-分段使用 [独立 sidecar 插桩](../../benchmarks/lingbot_ttt_trace_plugin.py) 加 NVTX，并刻意用 `torch._dynamo.disable` 使 hook 保留可观察的 Python 分段；因此它**改变编译图和调度**，不能与未插桩路径作精确性能归因。nSys 实测插桩下 baseline 393/410ms、TTT 840/838ms，并非正式性能数字；真实无 profiler 夹心见 [九层重编译上限消融](../lingbot-vla2-flash-2026-11-27/九层direct重编译上限消融.md)。
+分段使用 [独立 sidecar 插桩](../../../../benchmarks/lingbot_ttt_trace_plugin.py) 加 NVTX，并刻意用 `torch._dynamo.disable` 使 hook 保留可观察的 Python 分段；因此它**改变编译图和调度**，不能与未插桩路径作精确性能归因。nSys 实测插桩下 baseline 393/410ms、TTT 840/838ms，并非正式性能数字；真实无 profiler 夹心见 [九层重编译上限消融](../lingbot-vla2-flash-2026-11-27/九层direct重编译上限消融.md)。
 
 以 CUDA API 发射开始时间、进程和 NVTX 范围关联 GPU kernel。两个采样中四种范围均出现180次，即2×9层×10步。
 
@@ -17,11 +17,11 @@
 
 该 trace 确认本实现重算路由会引入每次约10个 kernel launch，值得以复用真实MoE indices/gates做受控消融；直接 TTT 三个kernel与两次投影、residual加法也是明确可见的独立任务。但 trace 不能证明哪一项独自造成了全部~463ms E2E增量；需要只修改某一项的非 profiler 同进程配对和状态正确性回归。基线也已有大量API launch，TTT 强制图断开导致全模型图结构变化，不应直接把两个进程的 API 总量差归因于某个组件。
 
-来源：[逐段原始结果](nvtx-analysis.json)、[TTT CUDA API](ttt-stats_cuda_api_sum.csv)、[TTT GPU kernel](ttt-stats_cuda_gpu_kern_sum.csv)、[TTT NVTX](ttt-stats_nvtx_sum.csv)、[baseline CUDA API](baseline-stats_cuda_api_sum.csv)、[TTT trace](ttt.nsys-rep)、[baseline trace](baseline.nsys-rep)、[分析脚本](../../benchmarks/analyze_lingbot_ttt_trace.py)。总路径只记录 GPU-ready tensor 到 GPU结果；无真实传感器、机器人通信或训练。TTT 仍是随机权重，不作为机器人质量证据。
+来源：[逐段原始结果](nvtx-analysis.json)、[TTT CUDA API](ttt-stats_cuda_api_sum.csv)、[TTT GPU kernel](ttt-stats_cuda_gpu_kern_sum.csv)、[TTT NVTX](ttt-stats_nvtx_sum.csv)、[baseline CUDA API](baseline-stats_cuda_api_sum.csv)、[TTT trace](ttt.nsys-rep)、[baseline trace](baseline.nsys-rep)、[分析脚本](../../../../benchmarks/analyze_lingbot_ttt_trace.py)。总路径只记录 GPU-ready tensor 到 GPU结果；无真实传感器、机器人通信或训练。TTT 仍是随机权重，不作为机器人质量证据。
 
 ## 范围内外配对分析（两次采样各自合计）
 
-将 GPU kernel 按对应 runtime launch 发起时间归属到四种TTT NVTX范围，未落入范围的均记为“范围外”（见 [逐名差异](之外内对照.txt)、[脚本](../../benchmarks/compare_lingbot_nsys_outside.py)）。仅在本次插桩条件下：
+将 GPU kernel 按对应 runtime launch 发起时间归属到四种TTT NVTX范围，未落入范围的均记为“范围外”（见 [逐名差异](之外内对照.txt)、[脚本](../../../../benchmarks/compare_lingbot_nsys_outside.py)）。仅在本次插桩条件下：
 
 | 指标 | baseline | TTT trace |
 |---|---:|---:|
