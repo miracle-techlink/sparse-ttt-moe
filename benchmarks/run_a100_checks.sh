@@ -2,7 +2,7 @@
 # Synthetic verification + profiling only; this script does not pretrain a model.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-output_dir="${1:-reports/a100-$(date +%Y%m%d-%H%M%S)}"
+output_dir="${1:-artifacts/a100-$(date +%Y%m%d-%H%M%S)}"
 mkdir -p "$output_dir"
 
 if [[ -n "${TTT_PYTHON:-}" ]]; then
