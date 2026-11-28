@@ -1,8 +1,9 @@
 """Experimental LingBot MoE exact-route export sidecar.
 
-Requires patches/lingbot_vla2_export_route.patch applied only to an isolated
-LingBot checkout. Top-k indices and weights come directly from the MoE that
-actually executed; no second route selection or dispatch is assumed free.
+Requires a custom route-export change in an isolated LingBot checkout. When
+`_ttt_export_route` is enabled, the MoE must return its output, router logits,
+selected expert indices and routing weights. The indices and weights come from
+the MoE that actually executed; no second route selection is assumed free.
 Inference only; fast-state updates and their concurrency follow the base handle.
 """
 from types import SimpleNamespace
@@ -19,7 +20,7 @@ class ReuseRouteHandle(LingBotTTTHandle):
                 raise ValueError('invalid action MoE layer')
             forward=getattr(type(blocks[idx]),'forward',None)
             if forward is None or '_ttt_export_route' not in forward.__code__.co_consts:
-                raise RuntimeError('isolated LingBot MoE lacks explicit route-export patch')
+                raise RuntimeError('isolated LingBot MoE requires custom route export')
             if getattr(blocks[idx],'_ttt_export_route',False):
                 raise RuntimeError('MoE block is already exporting a route')
         self._export_blocks=[]

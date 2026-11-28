@@ -1,6 +1,6 @@
 """Compose exact LingBot route reuse with staged inference-only feedback.
 
-Requires the isolated LingBot route-export patch; see lingbot_reuse_route.
+Requires custom route export in an isolated LingBot checkout; see lingbot_reuse_route.
 Read backend and feedback backend are independent. The latter defaults to
 PyTorch; TileLang must be requested explicitly. Callers must serialize all
 reads and writes and supply correctly aligned latent feedback observations.

@@ -1,6 +1,6 @@
 """Differentiable LingBot action-MoE sidecar: experimental eager reference.
 
-Requires the isolated LingBot route-export patch. This is not the optimized
+Requires custom route export in an isolated LingBot checkout. This is not the optimized
 TileLang inference operator. Fast states are functional tensors, no values are
 detached between inner and outer objectives, and top-k indices are piecewise
 constant while the exported gate values remain differentiable. The sidecar is
@@ -64,7 +64,7 @@ class DifferentiableTTT(nn.Module):
         for i in self.layers:
             block = blocks[i]
             if '_ttt_export_route' not in type(block).forward.__code__.co_consts:
-                raise RuntimeError('isolated LingBot MoE route-export patch is required')
+                raise RuntimeError('isolated LingBot MoE requires custom route export')
             if getattr(block, '_ttt_export_route', False):
                 raise RuntimeError('MoE block already has a route-export consumer')
         if kind not in ('ttt', 'gdn'):
