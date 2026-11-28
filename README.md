@@ -1,6 +1,6 @@
 # Sparse TTT-MoE：物理反馈算子原型
 
-**先看 [数学方案对比](docs/数学方案对比.md)**：了解物理反馈更新、元梯度与 GDN 的对照，以及现有推导的适用范围。首版是研究假设，尚未证明物理任务优于 GDN。
+**先看 [数学证明与 GDN 对照](docs/数学证明与GDN对照.md)**：了解物理反馈更新、元梯度与 GDN 的对照，以及现有推导的适用范围。首版是研究假设，尚未证明物理任务优于 GDN。
 
 项目按 FLA 风格将数学参考、模型层、后端、测试和 benchmark 分开；并没有修改或依赖 FLA 上游代码，也尚未接入 π0 / GR00T。**没有启动联合预训练。**
 
@@ -13,7 +13,7 @@
 动作执行 + 真实反馈 → 物理预测误差 → 快权重更新
 ```
 
-选中专家共同构成预测、共享残差；各自单独计算 MSE 是不同算法。硬 top-k 的选中集合不连续，选中 gate 仅在固定路由区间可微。chunk 端点冻结状态的批量更新与逐事件更新一般不等价。[数学文档](docs/数学方案对比.md)给出详细定义与局限。
+选中专家共同构成预测、共享残差；各自单独计算 MSE 是不同算法。硬 top-k 的选中集合不连续，选中 gate 仅在固定路由区间可微。chunk 端点冻结状态的批量更新与逐事件更新一般不等价。[数学文档](docs/数学证明与GDN对照.md)给出详细定义与局限。
 
 **当前状态接口的使用约束：**一个 `FastState` 固定对应同一组 batch lane 和单条状态演化链；调用方必须把每个 `pending` 交回产生它的同一条状态链，不能重排 lane、跨机器人或跨独立 `initial_state` 提交。现有数字 version 能检查该状态链内的过期和 reset，但不能验证两个独立 state 的身份。`begin_transition` 和 `commit` 之间也必须保持模型慢参数不变；当前没有参数版本检查。校验和提交期间调用方不得在其他线程或 CUDA stream 并发修改状态、pending 或反馈张量；索引有私有快照，但其余事件输入没有。并发 session 管理和参数版本守卫尚未实现。
 
@@ -74,9 +74,9 @@ python benchmarks/verify_a100.py --device cpu --backend emulated_native --dtype 
 
 ## 文档导航
 
-- [数学推导](docs/TTT统一推导与物理更新.md)、[数学方案](docs/数学方案对比.md)和[与 GDN 对照](docs/具身TTT-E2E_反馈元梯度与GDN公平对照.md)。
-- [A100 验证](docs/A100全路径验证.md)。
-- [LingBot 推理原型](docs/LingBot_TTT推理原型.md)和[时延总账](docs/LingBot-VLA2_TTT-MoE端到端时延总账.md)。
+- [Kernel 逻辑、benchmark 与 profiling](docs/A100全路径验证.md)
+- [数学证明与 GDN 对照](docs/数学证明与GDN对照.md)
+- [实验记录](docs/实验记录.md)
 
 ## A100 验证与对照
 
