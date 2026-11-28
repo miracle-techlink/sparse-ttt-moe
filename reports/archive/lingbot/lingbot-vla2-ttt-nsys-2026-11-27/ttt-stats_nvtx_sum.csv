@@ -1,8 +1,0 @@
-Time (%),Total Time (ns),Instances,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Style,Range
-42.1,40916768,180,227315.4,219082.0,200912,357809,26245.7,PushPop,:ttt_route
-26.9,26151212,180,145284.5,139031.5,123660,253982,22289.6,PushPop,:ttt_direct_bank_read
-22.1,21448012,180,119155.6,112846.5,102198,203256,18219.6,PushPop,:ttt_up_projection_and_add
-8.1,7858410,180,43657.8,40074.5,37522,100889,9659.4,PushPop,:ttt_down_projection
-0.4,393009,26,15115.7,14387.5,11690,27807,3672.0,PushPop,CCCL:cub::DeviceSelect::Flagged
-0.4,368745,26,14182.5,8795.5,5593,88580,16244.8,PushPop,CCCL:cub::DeviceReduce::Sum
-0.1,83694,4,20923.5,20376.5,16969,25972,3730.5,PushPop,CCCL:cub::DeviceScan::InclusiveScan

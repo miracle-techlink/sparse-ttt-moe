@@ -1,5 +1,0 @@
-Generating SQLite file baseline.sqlite from baseline.nsys-rep
-Processing [baseline.sqlite] with [/opt/nvidia/nsight-systems/2025.1.3/host-linux-x64/reports/cuda_gpu_kern_sum.py] to [baseline-stats_cuda_gpu_kern_sum.csv]... PROCESSED
-
-Processing [baseline.sqlite] with [/opt/nvidia/nsight-systems/2025.1.3/host-linux-x64/reports/cuda_api_sum.py] to [baseline-stats_cuda_api_sum.csv]... PROCESSED
-

@@ -1,7 +1,0 @@
-Generating SQLite file nsys-meta.sqlite from nsys-meta.nsys-rep
-Processing [nsys-meta.sqlite] with [/opt/nvidia/nsight-systems/2025.1.3/host-linux-x64/reports/cuda_gpu_kern_sum.py] to [nsys-summary_cuda_gpu_kern_sum.csv]... PROCESSED
-
-Processing [nsys-meta.sqlite] with [/opt/nvidia/nsight-systems/2025.1.3/host-linux-x64/reports/cuda_api_sum.py] to [nsys-summary_cuda_api_sum.csv]... PROCESSED
-
-Processing [nsys-meta.sqlite] with [/opt/nvidia/nsight-systems/2025.1.3/host-linux-x64/reports/nvtx_sum.py] to [nsys-summary_nvtx_sum.csv]... PROCESSED
-
