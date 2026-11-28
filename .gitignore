@@ -7,3 +7,6 @@ dist/
 reports/a100-*.json
 *.trace.json
 .DS_Store
+
+# Generated benchmark data and profiler traces
+artifacts/
